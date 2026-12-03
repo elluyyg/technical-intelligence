@@ -1,0 +1,13 @@
+# Runtime logs
+logs/
+_backup/
+
+# Caches
+indexes/*-cache.json
+indexes/_backup/
+
+# OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

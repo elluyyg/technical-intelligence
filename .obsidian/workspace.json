@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "5a7ce74d6a877656",
+    "type": "split",
+    "children": [
+      {
+        "id": "4144dc3fa2144ba6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32325d0ff11bb64f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "01adf3492af36bca",
+    "type": "split",
+    "children": [
+      {
+        "id": "bb95f9492c9daa71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "45132a4ec0d4803a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "064fb5a7ab11f6db",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "e8ee05c2ca1de9ac",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fae547d1c7f5348c",
+    "type": "split",
+    "children": [
+      {
+        "id": "f1c11dde579c059e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "87b7c77f9778a62f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "bd68d8eebd42566b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "1ea25cbe584bd885",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "38fe625cc53a24ac",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "23e4159c7a980002",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "32325d0ff11bb64f",
+  "lastOpenFiles": [
+    "logs/tic-daily-2026-12-03.runlog.json",
+    "indexes/daily/2026/tic-daily-2026-12-03.json",
+    "daily/2026/tic-daily-2026-12-03.md",
+    "TIC-WEEKLY-TEST-LEAK-REPORT.md",
+    "logs/tic-daily-2026-12-02.runlog.json",
+    "indexes/daily/2026/tic-daily-2026-12-02.json",
+    "daily/2026/tic-daily-2026-12-02.md",
+    "indexes/_backup/marker-clean/posted-memos.before-clean-9.json",
+    "indexes/_backup/marker-clean",
+    "indexes/_backup",
+    "_backup/20261201-165315/local-test-artifacts/tic-weekly-2026-11-16-to-2026-11-22-TEST200610.json",
+    "_backup/20261201-165315/local-test-artifacts/tic-weekly-2026-11-16-to-2026-11-22-TEST200608.json",
+    "_backup/20261201-165315/local-test-artifacts/tic-weekly-2026-11-16-to-2026-11-22-TEST200610.md",
+    "_backup/20261201-165315/local-test-artifacts/tic-weekly-2026-11-16-to-2026-11-22-TEST200608.md",
+    "_backup/20261201-165315/posted-memos.json.before",
+    "_backup/20261201-165315/memos-leaked/NkQxehHenYs3M7xhVn6FSG.json",
+    "monthly/2026/tic-monthly-research-2026-12.md",
+    "daily/2026/tic-daily-2026-12-01.md",
+    "weekly/2026/tic-weekly-2026-11-23-to-2026-11-29.md",
+    "daily/2026/tic-daily-2026-11-30.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST200610.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST200608.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST200409.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST200407.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST193650.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST193648.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST193217.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST193215.md",
+    "TIC-MEMO-DAILY-CONTENT-COMPRESSION-REPORT.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST105651.md",
+    "weekly/2026/tic-weekly-2026-11-16-to-2026-11-22-TEST105649.md",
+    "QUALITY-IMPROVEMENT-REPORT.md",
+    "PROJECT-ACCEPTANCE.md",
+    "MEMO-FORMAT-FIX-REPORT.md",
+    "DATA-PIPELINE-REPAIR-REPORT.md",
+    "daily/2026/tic-daily-2026-11-29.md"
+  ]
+}

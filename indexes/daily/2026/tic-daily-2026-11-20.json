@@ -1,0 +1,154 @@
+{
+  "tic_id": "TIC-D-20261120",
+  "run_date": "2026-11-20",
+  "selected": {
+    "AI": [
+      {
+        "title": "Microsoft AI Agent开发框架遭遇供应链攻击，被植入恶意代码 - 安全内参",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXZmdPaFRGa3RiYi1ZbTNaNEU0STJadnpaeGxTb3ZVLWhCSnY1OGxkR1FfaTYtb2lIOVA2NnlseEdyUnBuNkJFQmtpSGRvQQ?oc=5",
+        "score": 85.0,
+        "breakdown": {
+          "R": 90,
+          "I": 85,
+          "T": 90,
+          "A": 85,
+          "C": 60
+        },
+        "core_conclusion": "从公开标题/摘要看，围绕大模型、Agent、MCP、RAG、推理/部署相关主题；可见要点：<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXZmdPaFRGa3RiYi1ZbTNaNEU0STJadnpaeGxTb3ZVLWhCSnY1OGxkR1FfaTYtb2lIOVA2NnlseEdyUnBuNkJFQmtpSGRvQQ? （建议后续点击原始链接核对细节）。"
+      },
+      {
+        "title": "苹果悄然布局AI Agent，Meta Muse迎来新对手 - 华尔街见闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CemxmSVd3WnJIOHFUcmVETXo0SDNXNlBOeDNnWTBock5TTjlWMHY4SDFPWlZqX2FaaXF0R3JGcWd6eWhvQTY2Q1ljRVBKRUtZZ3Iw?oc=5",
+        "score": 81.0,
+        "breakdown": {
+          "R": 90,
+          "I": 75,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        },
+        "core_conclusion": "从公开标题/摘要看，围绕大模型、Agent、MCP、RAG、推理/部署相关主题；可见要点：<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CemxmSVd3WnJIOHFUcmVETXo0SDNXNlBOeDNnWTBock5TTjlWMHY4SDFPWlZqX2FaaXF0R3JGcWd6eWhvQTY2Q1ljRVBKRUtZZ3Iw? （建议后续点击原始链接核对细节）。"
+      }
+    ],
+    "FinTech": [
+      {
+        "title": "B. Riley Securities维持普拉格能源(PLUG.US)买入评级，下调目标价至3.5美元 - Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVFPOUttYmZlS05RUzBIeVhiU2xRckVlTVZZVktVY05sTk15dGhZQ3pEempfMXdTSkt5MnRPdWtET1REcEJMSUN6TlAtUnA5MzhBZFdYallzdGRIYmdLWTRGSTB6bHRVMWp5OG52ZGJVTGVsX1Q3VVFhNkZFWEQ0WlFGSkk2UkVBTXJCeGptSXUwWXhwMm9iMGVNSEZMSnJubS1Ncml2WXJXOG42WTFwSQ?oc=5",
+        "score": 80.5,
+        "breakdown": {
+          "R": 90,
+          "I": 85,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        },
+        "core_conclusion": "从公开标题/摘要看，围绕交易系统、支付清算、合规/监管、数据平台相关主题；可见要点：<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVFPOUttYmZlS05RUzBIeVhiU2xRckVlTVZZVktVY05sTk15dGhZQ3pEempfMXdTSkt5MnRPdWtET1REcEJMSUN6TlAtUnA5MzhBZFdYallzdGRIYmdLWTRGSTB6bHRVMWp5OG52ZGJVTGVsX1Q3VVFhNkZFWE （建议后续点击原始链接核对细节）。"
+      },
+      {
+        "title": "Global Payments股价因GTCR潜在500亿美元收购传闻大涨逾10% 提供者 Investing.com - 英为财情 Investing.com",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNYW1wNkgzTHZFeDZIcUx0SWtYbGdCMVdVcEtkaVlLeWFfXzBwZW93clMwdUN2elNmRlVzU1FaODg2a0lMSXhrX3BxekRqdjQ1RnU0bHhpNDh3Y0x6TmotcXNGUEdzQXhxS2I5RHROUWo?oc=5",
+        "score": 78.0,
+        "breakdown": {
+          "R": 90,
+          "I": 75,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        },
+        "core_conclusion": "从公开标题/摘要看，围绕交易系统、支付清算、合规/监管、数据平台相关主题；可见要点：<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBNYW1wNkgzTHZFeDZIcUx0SWtYbGdCMVdVcEtkaVlLeWFfXzBwZW93clMwdUN2elNmRlVzU1FaODg2a0lMSXhrX3BxekRqdjQ1RnU0bHhpNDh3Y0x6TmotcXNGUEdzQXhxS2I5RHROUWo? （建议后续点击原始链接核对细节）。"
+      }
+    ],
+    "Java": [
+      {
+        "title": "黑客在 Rackspace Spot 数据泄露事件中访问了 Kubernetes Secrets - Mezha.net",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMG94U3NOZjdXOXNHRmdVcEhPS0ktd0NWQVYxSGQxMy1jSUlCeWI4SWVzd2JoMzZGNE5WNzBXa1ZkZUdjM2pZV1pydjdTOWZMZ3hZNGlhOWlaVEQwTDY5RU4wSFlhVjhPVzVDdzVIaVhBY0Z6S1hIUXNyNnJyMHBpN2tqY08wMkNTbjlJbVZHLXBPc1c0SXdsem9NVlZpdW9jUXdxVkJweWJRdw?oc=5",
+        "score": 80.5,
+        "breakdown": {
+          "R": 90,
+          "I": 85,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        },
+        "core_conclusion": "从公开标题/摘要看，围绕Spring Boot/Cloud、JVM、Nacos/Seata、消息中间件、K8s相关主题；可见要点：<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMG94U3NOZjdXOXNHRmdVcEhPS0ktd0NWQVYxSGQxMy1jSUlCeWI4SWVzd2JoMzZGNE5WNzBXa1ZkZUdjM2pZV1pydjdTOWZMZ3hZNGlhOWlaVEQwTDY5RU4wSFlhVjhPVzVDdzVIaVhBY0Z6S1hIUXNyNnJyMH （建议后续点击原始链接核对细节）。"
+      },
+      {
+        "title": "Spring ACN 通报 5 个严重漏洞和 24 个高危漏洞 - Meteora Web",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdENoZmpDY25CN0dnVmZYUWdINjV3em5ZTEp6WG5YSlhfWl9XdER3MEF1dFdzWUJZT01HRUtUM0dZVmx5Uy0yU3dGOXE0Uk5mQ1VmTVhMQVljMFZuMFE2dHVZVjdpbWE1eW9zTG1ZNXBrUkpIZEZrdFl0QklzdlRDLUVCeUthbzdjWEE?oc=5",
+        "score": 80.5,
+        "breakdown": {
+          "R": 90,
+          "I": 85,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        },
+        "core_conclusion": "从公开标题/摘要看，围绕Spring Boot/Cloud、JVM、Nacos/Seata、消息中间件、K8s相关主题；可见要点：<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNdENoZmpDY25CN0dnVmZYUWdINjV3em5ZTEp6WG5YSlhfWl9XdER3MEF1dFdzWUJZT01HRUtUM0dZVmx5Uy0yU3dGOXE0Uk5mQ1VmTVhMQVljMFZuMFE2dHVZVjdpbWE1eW9zTG1ZNXBrUkpIZEZrdFl0Qklzdl （建议后续点击原始链接核对细节）。"
+      }
+    ],
+    "Industry": [
+      {
+        "title": "GitHub 试点项目将 AI 安全发现转化为 55 项开源修复 - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalFUaFNCM3YwaHc3NTZncmo1YkR5SlFxWlJCejE1QUlKa3JoNVpvRmRySHJEQkcwNGpsUjFobjNjQ1U4Z0xjcm8yUHBZbUJ0TElQMUxWUDRRbDFIM0JZOTN5eE9nRG1fWjVCdGYyaTVoVTVRazZNT2tZTVJpNXdXMWJhZUtXY2JOLWktbnZCT1lhVHgyc3NldA?oc=5",
+        "score": 75.0,
+        "breakdown": {
+          "R": 90,
+          "I": 75,
+          "T": 75,
+          "A": 55,
+          "C": 60
+        },
+        "core_conclusion": "从公开标题/摘要看，围绕云/企业战略、开源社区、政策/产业变化相关主题；可见要点：<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQalFUaFNCM3YwaHc3NTZncmo1YkR5SlFxWlJCejE1QUlKa3JoNVpvRmRySHJEQkcwNGpsUjFobjNjQ1U4Z0xjcm8yUHBZbUJ0TElQMUxWUDRRbDFIM0JZOTN5eE9nRG1fWjVCdGYyaTVoVTVRazZNT2tZTVJpNX （建议后续点击原始链接核对细节）。"
+      },
+      {
+        "title": "Open-Source Autonomous Driving Software Platforms: Comparison of Autoware and Apollo - alphaXiv",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aZEtUeENCWEFJT2w3d3ZlZlRnZ182ZHZfQXZEdUcxcE10MXgycWRvYm5xR2ZCLWFUc0J3X2RYOHoyUVRXZGNpeWF1TlR2N1g2LWFSdm9zaUg?oc=5",
+        "score": 75.0,
+        "breakdown": {
+          "R": 90,
+          "I": 75,
+          "T": 75,
+          "A": 55,
+          "C": 60
+        },
+        "core_conclusion": "从公开标题/摘要看，围绕云/企业战略、开源社区、政策/产业变化相关主题；可见要点：<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aZEtUeENCWEFJT2w3d3ZlZlRnZ182ZHZfQXZEdUcxcE10MXgycWRvYm5xR2ZCLWFUc0J3X2RYOHoyUVRXZGNpeWF1TlR2N1g2LWFSdm9zaUg? （建议后续点击原始链接核对细节）。"
+      }
+    ]
+  },
+  "meta": {
+    "run_date": "2026-11-20",
+    "total_collected": 17,
+    "total_effective": 8,
+    "total_focus": 8,
+    "distribution": {
+      "AI": 2,
+      "FinTech": 2,
+      "Java": 2,
+      "Industry": 2
+    },
+    "keyword_freq": {
+      "Agent": 2,
+      "多智能体": 2,
+      "Agent 微服务": 2,
+      "支付": 1
+    },
+    "debug": {
+      "AI": {
+        "candidates": 4,
+        "picked": 2
+      },
+      "FinTech": {
+        "candidates": 4,
+        "picked": 2
+      },
+      "Java": {
+        "candidates": 6,
+        "picked": 2
+      },
+      "Industry": {
+        "candidates": 3,
+        "picked": 2
+      }
+    }
+  }
+}

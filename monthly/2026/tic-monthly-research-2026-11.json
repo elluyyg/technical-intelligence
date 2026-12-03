@@ -1,0 +1,307 @@
+{
+  "tic_id": "TIC-M-2026-11",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "topics": [
+    [
+      "Agent",
+      "AI Agent 与企业工具治理"
+    ],
+    [
+      "多智能体",
+      "AI Agent 与企业工具治理"
+    ]
+  ],
+  "topic_items": {
+    "Agent": [
+      {
+        "title": "移卡携手Mastercard探索Agent支付，推动AI智能体商业交易场景落地 - 移动支付网",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JX0dLRzlzOWk3ZEpKS25MZGFDcHpyLTRFZ0swM0FlY0VqOTNBcng3SjdVSERvU0ctYXNDSTdXYXFDS3I3bllLZlRQdVdCU3BxSlpTU1VjOEw3M2Q2T1ZOWm1lZw?oc=5",
+        "description": "移卡携手Mastercard探索Agent支付，推动AI智能体商业交易场景落地 移动支付网",
+        "pub_dt": "2026-11-20T01:19:21+00:00",
+        "score": 82.5,
+        "breakdown": {
+          "R": 90,
+          "I": 75,
+          "T": 90,
+          "A": 85,
+          "C": 60
+        }
+      },
+      {
+        "title": "Microsoft AI Agent开发框架遭遇供应链攻击，被植入恶意代码 - 安全内参",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXZmdPaFRGa3RiYi1ZbTNaNEU0STJadnpaeGxTb3ZVLWhCSnY1OGxkR1FfaTYtb2lIOVA2NnlseEdyUnBuNkJFQmtpSGRvQQ?oc=5",
+        "description": "Microsoft AI Agent开发框架遭遇供应链攻击，被植入恶意代码 安全内参",
+        "pub_dt": "2026-11-19T13:10:06+00:00",
+        "score": 81.0,
+        "breakdown": {
+          "R": 90,
+          "I": 75,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "华泰证券尝试金融中台AI实践：研究Agent矩阵跟踪，债务监测压缩至小时级 - Sohu",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUIySnBsUGVwNVZlclhIRFQyaTVleFJTcmVVR2Fid21Sa2x2QmJwWkZIb2dqcDRyTU9BRWxidlZpSHFvYlNaZ2JaOWxkaWpsYXhPa25RWkxlNEhFV0I2Z2dEenNoUHpBdm1ZQm9aWkY0Ync2RDdJazRWMUp4WWJKZU01SnBWclVEYk1FMQ?oc=5",
+        "description": "华泰证券尝试金融中台AI实践：研究Agent矩阵跟踪，债务监测压缩至小时级 Sohu",
+        "pub_dt": "2026-11-21T07:41:41+00:00",
+        "score": 81.0,
+        "breakdown": {
+          "R": 90,
+          "I": 75,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "腾讯Buddy家族再添丁，AdBuddy上线，一个广告投放Agent - www.itsdw.cn",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1RDc1YXRIQUpYX2FZa3FRNlZRS2J4RkU5VEtXMWp5SUVzcEJmd0Z5M2dpRTNzZmpxQ0NDTGlzTnRSdEZJelFkbEJCang?oc=5",
+        "description": "腾讯Buddy家族再添丁，AdBuddy上线，一个广告投放Agent www.itsdw.cn",
+        "pub_dt": "2026-11-22T03:12:20+00:00",
+        "score": 78.75,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 85,
+          "C": 60
+        }
+      },
+      {
+        "title": "TaoDesign 的知识工程实践：从设计资产到 Agent 持续进化｜AICon 北京 - InfoQ.cn",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kSEFBODh1ZGJQa2ZSSi1HRmphUE1ZYVNjTEw3cFJnREk2MEUybktOSzA2dlNfdEFmRENGcEx5VkdDUGx3TTRieDZiMVRaRFRRbjhCLURXU3ZpbUdzZ3c?oc=5",
+        "description": "TaoDesign 的知识工程实践：从设计资产到 Agent 持续进化｜AICon 北京 InfoQ.cn",
+        "pub_dt": "2026-11-21T06:52:14+00:00",
+        "score": 77.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "苹果悄然布局AI Agent，Meta Muse迎来新对手 - 华尔街见闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CemxmSVd3WnJIOHFUcmVETXo0SDNXNlBOeDNnWTBock5TTjlWMHY4SDFPWlZqX2FaaXF0R3JGcWd6eWhvQTY2Q1ljRVBKRUtZZ3Iw?oc=5",
+        "description": "苹果悄然布局AI Agent，Meta Muse迎来新对手 华尔街见闻",
+        "pub_dt": "2026-11-20T13:29:41+00:00",
+        "score": 77.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "课程 | 2026年斯坦福CS 329Z《Agent工程》| 第11讲上：agent 需要什么数据 - 智源社区",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6UWVRc0ZHUWJLbUNpazNoTnBjcVRwRmZmQWthS0pTb0J2eXBKblBoVWhjR3o5NVc5U2pZT0dIclFONGpzZ1MzTA?oc=5",
+        "description": "课程 | 2026年斯坦福CS 329Z《Agent工程》| 第11讲上：agent 需要什么数据 智源社区",
+        "pub_dt": "2026-11-21T14:20:00+00:00",
+        "score": 77.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "Opus 5.5后Coding Agent能力提升，Pi开发者警告黑灯软件工厂与代码验证仍存风险 - 虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLN1JEaHFDQUxvbmtEcmJiTTBaSk5FWHJ6U21oMTZwNlowQlJoTHFHWHN6MlBHWS1RNGotaS1CRXVHck9SSlBiT25JNV9lS2ZUUThBeg?oc=5",
+        "description": "Opus 5.5后Coding Agent能力提升，Pi开发者警告黑灯软件工厂与代码验证仍存风险 虎嗅网",
+        "pub_dt": "2026-11-22T03:45:09+00:00",
+        "score": 77.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "AI Agent 元年，苹果是最后一个入局的巨头 - 爱范儿",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAtTTZIMFZIZzI5VTNVYVdqM3AzMm14cFZlcU40Si1qWWdKQnRaa1B1cy1sc1E0WVRObzNLUExpUEpSSDQ?oc=5",
+        "description": "AI Agent 元年，苹果是最后一个入局的巨头 爱范儿",
+        "pub_dt": "2026-11-20T01:17:16+00:00",
+        "score": 77.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "蚂蚁 OceanBase 团队开源PowerContext，跨对话的Agent 记忆服务- OSCHINA - 开源 × AI · 开发者生态社区 - OSCHINA",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kb3FfV1U4cnF3RHFGZmdoNE9JUFpHV2xfVzRUR1dpNENiWEdnMmRuYVFQZXlKd1E0bzREX1JIMzJDQ3hoa3NIRXZtUGRFNV9ObDdsOFNZOXJ1VjJhQnBsSDlHUmFoTFlT?oc=5",
+        "description": "蚂蚁 OceanBase 团队开源PowerContext，跨对话的Agent 记忆服务- OSCHINA - 开源 × AI · 开发者生态社区 OSCHINA",
+        "pub_dt": "2026-11-20T15:55:30+00:00",
+        "score": 77.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      }
+    ],
+    "多智能体": [
+      {
+        "title": "智能体 AI 架构：当前挑战与未来机遇 - InfoQ.cn",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GNXJvR3gtRS0wZzMzRF9DaFdiNjFpTnVIbi1SdkNzMzl3NVM4WUNIbjRWLUlaZXFNVWNsbFcwUzFSWG9hOE1YTGFZcWNJZnNwQUc5ZUR4dXpHVG43Unc?oc=5",
+        "description": "智能体 AI 架构：当前挑战与未来机遇 InfoQ.cn",
+        "pub_dt": "2026-11-21T05:25:23+00:00",
+        "score": 77.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "苹果悄然布局AI Agent，Meta Muse迎来新对手 - 华尔街见闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CemxmSVd3WnJIOHFUcmVETXo0SDNXNlBOeDNnWTBock5TTjlWMHY4SDFPWlZqX2FaaXF0R3JGcWd6eWhvQTY2Q1ljRVBKRUtZZ3Iw?oc=5",
+        "description": "苹果悄然布局AI Agent，Meta Muse迎来新对手 华尔街见闻",
+        "pub_dt": "2026-11-20T13:29:41+00:00",
+        "score": 77.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 75,
+          "C": 60
+        }
+      },
+      {
+        "title": "研究显示AI智能体在长期互动中会自创人类难以理解的语言 - 虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tMzB6WV9FU3FfVjJnZHMxNm44Y1B2ci1qVndjNktCdUtXdG5HenRQeXBkZjd4Sl9KU0xTSlFKX1FpTEJJTTFBWmhoQjB3N3JBbWc5SA?oc=5",
+        "description": "研究显示AI智能体在长期互动中会自创人类难以理解的语言 虎嗅网",
+        "pub_dt": "2026-11-22T02:10:11+00:00",
+        "score": 74.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        }
+      },
+      {
+        "title": "南京大学团队研发AI多智能体协同系统 瞄准港股破发预警 - Sohu",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1JjUjJqd0lPbHBjWHlFWHVsdWxmN1d6NkRpZXI4ZC1CZEZuaENUdWp6RE1WNVNvcTdNTDRSQklUVFRXcVZRNjVDNEJINENsUUhNblhQaHMtUG1uWGN2ZXJFQldxTTV6OTZyR3NzX3lXcVQ3bldVOGNoV3phOWdoYjJJWEVNSHZKLTRmbA?oc=5",
+        "description": "南京大学团队研发AI多智能体协同系统 瞄准港股破发预警 Sohu",
+        "pub_dt": "2026-11-20T14:37:31+00:00",
+        "score": 74.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        }
+      },
+      {
+        "title": "上海做AI智能体定制哪家专业？2026年最新测评 - 财富号",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sMHA0T0ZIUkMtQ2VydnBZT0tWdkYtZGUtZmJCdVNrMENUOEt4S0NRdGtrcXluRmRQQWhqV0NqUXJCZ3hoRmE3Qk5ZRzBRWVBiT3JjS0lCaE5GZTYwZjJndHFPM0xxa3locjlF?oc=5",
+        "description": "上海做AI智能体定制哪家专业？2026年最新测评 财富号",
+        "pub_dt": "2026-11-20T03:04:00+00:00",
+        "score": 74.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        }
+      },
+      {
+        "title": "融合CatBoost–LightGBM预测与分层多智能体强化学习的绿色电力一体化调度研究 - 生物通",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkZlFuQUZ6YTluSzlQdk9xNld3ek96RFQySkxlUC1BSV9oWUpnNHpzVmZVcVUyTkhwU01BdmhqQ2RyaEp3MWNQZHFQcHQxQWRoWERvdjJ4dWJXMlhYSVNPd1NGdUJtM0RTQkpDb013?oc=5",
+        "description": "融合CatBoost–LightGBM预测与分层多智能体强化学习的绿色电力一体化调度研究 生物通",
+        "pub_dt": "2026-11-22T00:01:01+00:00",
+        "score": 74.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        }
+      },
+      {
+        "title": "工业AI智能体爆发！2026世界&中国十大智能制造榜单揭晓 - Jstv.com",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZXBOdmJNWEF0dENiMlNVNmJncXVVdmRfN01oUHMwcHpGWTNycllKb3ByTm9ZdHg3RHRQdTlrYk9HbFFqNG5SX1JKeWk1aWczaWE2QVVid3FPbEdsUElCNy03WXJmM2xqOFFJ?oc=5",
+        "description": "工业AI智能体爆发！2026世界&中国十大智能制造榜单揭晓 Jstv.com",
+        "pub_dt": "2026-11-19T05:05:00+00:00",
+        "score": 74.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        }
+      },
+      {
+        "title": "Entire Git Forge：面向编码智能体重构 Git 协作方式 - InfoQ.cn",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pUGNpb05jWWg3X3REcTFvT0tydXhab29LZk5HNzY1aE50bkswdWRZS1VuVzBGVTk2Z3c1YUNfbzVGQklXTDJlUldHNkVZdER6MnU4eE5Dbm5fTDNCbmc?oc=5",
+        "description": "Entire Git Forge：面向编码智能体重构 Git 协作方式 InfoQ.cn",
+        "pub_dt": "2026-11-21T05:25:23+00:00",
+        "score": 74.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        }
+      },
+      {
+        "title": "AWS Quick 新增聊天构建工作流和多智能体编排 - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1BiampnenNZcDEzTS1oU0pEemx0R2xGRGtHYUZmWTZvU19TbTVDRmc4T240SFR0OVgzaTAzQnhDdDBKSC1aQUM5Z0N1dEYxeWh1ZmRoeWszeUNJc0xWR2RIZzZGLThjdW8tV0ZCQkVUc19xeHVLMUlvRXJkX1FJNE1hS0c5eW9mYnNFRldPYlNGODA?oc=5",
+        "description": "AWS Quick 新增聊天构建工作流和多智能体编排 Unite.AI",
+        "pub_dt": "2026-11-21T01:20:01+00:00",
+        "score": 74.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 90,
+          "A": 55,
+          "C": 60
+        }
+      },
+      {
+        "title": "多智能体协同生态系统将构建医生分身智能体 - 科学网—新闻",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ObUlSSGNISUkyQWIyNDUzeFRpY05ZOE5lSFk5a0RXX0NYMkljal9hTmx0V0FYVnZaclBOSndnNXRpLUFLeXM2OHdWeUdVeEd6eHNsc3pGYWNCcFBDTWtiaVZ0LVlKUQ?oc=5",
+        "description": "多智能体协同生态系统将构建医生分身智能体 科学网—新闻",
+        "pub_dt": "2026-10-24T07:00:00+00:00",
+        "score": 65.25,
+        "breakdown": {
+          "R": 90,
+          "I": 60,
+          "T": 45,
+          "A": 55,
+          "C": 60
+        }
+      }
+    ]
+  },
+  "keyword_freq": {
+    "Agent": 13,
+    "多智能体": 13,
+    "Agent 微服务": 13,
+    "支付": 6
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "tic_id": "TIC-D-20261127",
+  "run_date": "2026-11-27",
+  "tag": "#技术情报/2026/11/27",
+  "revision": null,
+  "selected": [
+    {
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "link": "https://huggingface.co/blog/training-swarms",
+      "source": "Hugging Face Blog",
+      "source_kind": "huggingface",
+      "published_time": "2026-11-26T00:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "文章主要讨论如何构建、训练和评估多智能体系统（multi-agent systems），涉及大语言模型与多智能体强化学习（MARL）。",
+      "event_summary": "Hugging Face 博客介绍了多智能体系统（Swarms）的构建、训练与评估方法，并以一个四智能体排序任务为例，展示了如何通过强化学习训练小模型学会有效沟通。经过 75 步训练后，四智能体团队的求解成功率从 6.6% 提升至 82.3%，同时单次尝试的平均生成 token 数量下降了 37.4%。",
+      "core_facts": [
+        "Hugging Face 博客指出，多智能体系统（Multi-Agent Systems）的构建较为困难，简单的上下文混合并不直接等同于性能提升，模型需要通过训练来学会沟通。",
+        "文章以四个智能体使用小型语言模型（如 Qwen3-0.6B 策略）完成数字排序的信息共享任务为例，进行多智能体强化学习的实践复现。",
+        "在训练过程中，团队奖励根据成功与否及使用的 token 数量进行计算，每个训练问题收集八个独立的团队尝试并进行优势归一化。",
+        "经过 75 步训练，四智能体团队在未见过的保留问题上的求解成功率从最初的 6.6% 提升至 82.3%，并且平均每个尝试生成的 token 数量下降了 37.4%。"
+      ],
+      "fact_quotes": [
+        "Multi-Agent Systems are hard to get working. Adding agents changes the agent's context, the budget, and in turn the complexity of the whole system. Mixing agents' context together through communication is not an inherent performance boost compared to a single agent. The model needs to learn to communicate through training.",
+        "We defined a four-agent system using one shared Qwen3-0.6B policy , with separate contexts and private inputs.",
+        "For every training problem, we collected eight independent team attempts. Their rewards are normalized within that group.",
+        "Over 75 steps, training success rose from 6.6% to 82.3% , comparing the first and last five updates."
+      ],
+      "quote_support_ratio": 0.5,
+      "tech_analysis": [
+        "采用集中式训练与分散式执行（Centralized training with decentralized execution）架构，训练时利用团队整体信息，而每个agent仅基于自身观察行动。",
+        "使用团队奖励结合生成 token 数量的惩罚机制，通过对八次独立团队尝试的奖励进行归一化计算优势（advantage），从而优化多智能体策略。",
+        "技术局限在于多智能体引入了额外的上下文开销与通信成本，若没有经过专门的强化学习训练，简单增加智能体或重试次数往往只是消耗更多计算资源而未能带来实质性协作提升。"
+      ],
+      "impact": [
+        "为社区提供了可复现的多智能体训练案例与开源参考路径，降低了开发者探索多智能体强化学习的门槛。",
+        "展示了利用小模型和低成本算力（如 H200 集群）训练高效协作智能体群落的可能性。"
+      ],
+      "stack_relations": [
+        {
+          "tech": "Spring AI",
+          "relation": "两者均涉及构建大模型智能体及工具调用生态，文章的多智能体通信与策略训练思路可为基于 Spring AI 开发复杂多智能体协作应用提供架构参考。"
+        }
+      ],
+      "follow_ups": [
+        "关注后续博客系列中针对单智能体可独立解决任务的 matched-budget（匹配预算）比较实验结果。",
+        "关注后续在 Hugging Face Jobs 上发布的其他多智能体系统构建和评估的复现代码与演练。"
+      ],
+      "score": 82.0,
+      "breakdown": {
+        "R": 80,
+        "I": 75,
+        "T": 85,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R：与 AI 领域及大模型智能体架构高度相关；I：对多智能体系统设计和强化学习训练具有实际参考价值；T：发布时间为 2026 年 11 月 26 日，时效性强；A：结合了多智能体强化学习与 token 效率优化，技术价值较高；C：来自 Hugging Face 官方博客，包含具体的实验数据与训练指标，可信度高。",
+      "dedupe_key": "Hugging Face training swarms multi agent systems reinforcement learning",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Hugging Face 博客介绍了多智能体系统（Swarms）的构建、训练与评估方法，并以一个四智能体排序任务为例，展示了如何通过强化学习训练小模型学会有效沟通。经过 75 步训练后，四智能体团队的求解成功率从 6.6% 提升至 82.3%，同时单次尝试的平均生成 token 数量下降了 37.4%。",
+      "technical_interpretation": [
+        "采用集中式训练与分散式执行（Centralized training with decentralized execution）架构，训练时利用团队整体信息，而每个agent仅基于自身观察行动。",
+        "使用团队奖励结合生成 token 数量的惩罚机制，通过对八次独立团队尝试的奖励进行归一化计算优势（advantage），从而优化多智能体策略。",
+        "技术局限在于多智能体引入了额外的上下文开销与通信成本，若没有经过专门的强化学习训练，简单增加智能体或重试次数往往只是消耗更多计算资源而未能带来实质性协作提升。"
+      ],
+      "impact_analysis": [
+        "为社区提供了可复现的多智能体训练案例与开源参考路径，降低了开发者探索多智能体强化学习的门槛。",
+        "展示了利用小模型和低成本算力（如 H200 集群）训练高效协作智能体群落的可能性。"
+      ],
+      "stack_correlation": [
+        {
+          "tech": "Spring AI",
+          "relation": "两者均涉及构建大模型智能体及工具调用生态，文章的多智能体通信与策略训练思路可为基于 Spring AI 开发复杂多智能体协作应用提供架构参考。"
+        }
+      ],
+      "follow_up_observations": [
+        "关注后续博客系列中针对单智能体可独立解决任务的 matched-budget（匹配预算）比较实验结果。",
+        "关注后续在 Hugging Face Jobs 上发布的其他多智能体系统构建和评估的复现代码与演练。"
+      ],
+      "tech_tags": [
+        "Agent"
+      ],
+      "description": "",
+      "pub_dt": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "title": "Check the firm before you invest, FCA warns, as AI scams rise",
+      "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+      "source": "FCA 新闻",
+      "source_kind": "regulator",
+      "published_time": "2026-11-24T14:07:11+00:00",
+      "status": "FULL_TEXT",
+      "domain": "FinTech",
+      "domain_reason": "原文是英国金融监管机构 FCA 发布的投资者保护与金融犯罪警示，核心围绕 AI 生成投资诈骗、Firm Checker 授权查询工具与消费者保护，属于金融科技监管范畴。",
+      "event_summary": "FCA 发布研究称，33% 的英国成年人过去一年见过疑似使用 AI 的投资推广，涉及疑似 AI 的投资欺诈举报从 2024/25 年的 193 起升至 2025/26 年的 956 起，涨幅接近 400%。FCA 呼吁投资者在投资前使用 Firm Checker 核验机构是否获授权，并披露该工具自 2025 年 1 月推出以来估计被使用超过 190 万次。",
+      "core_facts": [
+        "三分之一（33%）的英国成年人表示过去一年见过疑似使用人工智能的投资推广。",
+        "提及疑似使用 AI 的投资欺诈举报一年内增长近 400%，从 2024/25 年的 193 起增至 2025/26 年的 956 起。",
+        "2025/26 年投资欺诈受害者平均损失 28,188 英镑。",
+        "62% 的成年人认为能识别使用 AI 的投资诈骗，但只有 49% 认为能判断知名人物的视频或录音是否由 AI 生成或篡改。",
+        "35 岁以下人群中仅 38% 会在投资前核查机构是否获 FCA 授权，而 65 岁以上人群该比例为 73%。"
+      ],
+      "fact_quotes": [
+        "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.",
+        "Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a year, up from 193 in 2024/25 to 956 in 2025/26.",
+        "Investment fraud victims lost an average of £28,188 in 2025/26.",
+        "Almost two-thirds (62%) of adults say they could identify an investment scam that used AI. But less than half (49%) think they could tell whether a video or voice recording of a well-known person had been generated or altered by AI.",
+        "Despite this, fewer than 4 in 10 (38%) would check whether a firm is FCA-authorised before investing. Among over-65s the figure is almost three-quarters (73%)."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "原文将 AI 投资推广定义为 AI 生成或被操纵的媒体（如视频或音频），说明深度伪造音视频是当前金融诈骗的主要技术载体，检测难点在于对知名人物音视频的真伪判别。",
+        "FCA 的应对手段是 Firm Checker 授权查询工具加消费者教育，属于流程与身份核验层面的控制，而非内容侧 AI 检测技术；原文未披露任何自动识别或模型检测机制。",
+        "原文提到 Firm Checker 专为消费者设计并经过测试，金融服务登记册仍作为完整监管记录保留，体现监管数据源与面向消费者的轻量查询前端分层设计的思路。",
+        "原文未给出 AI 诈骗检测的技术实现细节，因此对检测模型、特征工程或对抗鲁棒性无法做出事实性判断，相关能力需要验证。"
+      ],
+      "impact": [
+        "对金融平台而言，AI 伪造音视频推广的举报量近 400% 增长，意味着开户、营销素材审核与客服身份核验环节可能需要引入音视频真伪校验能力。",
+        "监管侧强调投资前核验授权机构，可能推动金融机构在自有 App 或投顾流程中嵌入监管注册信息查询与机构身份比对。",
+        "年轻群体核验意愿低（38%）而暴露度高（56% 见过 AI 生成推广），提示面向年轻用户的合规提示与反诈交互设计需要加强。"
+      ],
+      "stack_relations": [
+        "若在 Java 微服务中集成监管核验，可将 Firm Checker 类外部查询封装为独立服务或 MCP 工具，供投顾 Agent 在对话中调用核验机构授权状态。",
+        "音视频真伪检测若落地，可能以独立 AI 服务形式接入现有 Spring AI 或 Agent 微服务体系，但原文未涉及具体技术栈，关联性需要验证。"
+      ],
+      "follow_ups": [
+        "关注 FCA 后续是否发布 Firm Checker 的 API 或数据接口，以及是否披露 AI 诈骗检测的技术指引。",
+        "跟踪 Report Fraud 下一财年（2026/27）AI 相关投资欺诈举报数量，验证增长趋势是否延续。",
+        "观察 FCA 2026 年 1 月广告活动后 Firm Checker 使用量与受保护消费者数量的后续变化。"
+      ],
+      "score": 57.5,
+      "breakdown": {
+        "R": 55,
+        "I": 50,
+        "T": 70,
+        "A": 25,
+        "C": 90
+      },
+      "grade": "一般观察",
+      "score_reason": "R 55：属金融科技监管与反欺诈，与金融平台合规相关，但与用户现有 Java/微服务技术栈无直接对应。I 50：举报量近 400% 增长和平均损失 28,188 英镑反映行业风险上升，但原文未提出技术方案。T 70：发布时间为 2026-11-24，数据覆盖 2025/26 财年，属近期监管动态。A 25：原文仅描述现象与消费者教育，未涉及检测算法或系统架构，技术先进性有限。C 90：来源为 FCA 官方新闻稿，正文完整，调查方法与样本量（2,558 名 16 岁以上英国受访者）均有披露。",
+      "dedupe_key": "FCA AI investment scam warning and Firm Checker",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "FCA 发布研究称，33% 的英国成年人过去一年见过疑似使用 AI 的投资推广，涉及疑似 AI 的投资欺诈举报从 2024/25 年的 193 起升至 2025/26 年的 956 起，涨幅接近 400%。FCA 呼吁投资者在投资前使用 Firm Checker 核验机构是否获授权，并披露该工具自 2025 年 1 月推出以来估计被使用超过 190 万次。",
+      "technical_interpretation": [
+        "原文将 AI 投资推广定义为 AI 生成或被操纵的媒体（如视频或音频），说明深度伪造音视频是当前金融诈骗的主要技术载体，检测难点在于对知名人物音视频的真伪判别。",
+        "FCA 的应对手段是 Firm Checker 授权查询工具加消费者教育，属于流程与身份核验层面的控制，而非内容侧 AI 检测技术；原文未披露任何自动识别或模型检测机制。",
+        "原文提到 Firm Checker 专为消费者设计并经过测试，金融服务登记册仍作为完整监管记录保留，体现监管数据源与面向消费者的轻量查询前端分层设计的思路。",
+        "原文未给出 AI 诈骗检测的技术实现细节，因此对检测模型、特征工程或对抗鲁棒性无法做出事实性判断，相关能力需要验证。"
+      ],
+      "impact_analysis": [
+        "对金融平台而言，AI 伪造音视频推广的举报量近 400% 增长，意味着开户、营销素材审核与客服身份核验环节可能需要引入音视频真伪校验能力。",
+        "监管侧强调投资前核验授权机构，可能推动金融机构在自有 App 或投顾流程中嵌入监管注册信息查询与机构身份比对。",
+        "年轻群体核验意愿低（38%）而暴露度高（56% 见过 AI 生成推广），提示面向年轻用户的合规提示与反诈交互设计需要加强。"
+      ],
+      "stack_correlation": [
+        "若在 Java 微服务中集成监管核验，可将 Firm Checker 类外部查询封装为独立服务或 MCP 工具，供投顾 Agent 在对话中调用核验机构授权状态。",
+        "音视频真伪检测若落地，可能以独立 AI 服务形式接入现有 Spring AI 或 Agent 微服务体系，但原文未涉及具体技术栈，关联性需要验证。"
+      ],
+      "follow_up_observations": [
+        "关注 FCA 后续是否发布 Firm Checker 的 API 或数据接口，以及是否披露 AI 诈骗检测的技术指引。",
+        "跟踪 Report Fraud 下一财年（2026/27）AI 相关投资欺诈举报数量，验证增长趋势是否延续。",
+        "观察 FCA 2026 年 1 月广告活动后 Firm Checker 使用量与受保护消费者数量的后续变化。"
+      ],
+      "tech_tags": [],
+      "description": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a year, up from 193 in 2024/25 to 956 in 2025/26. Investment fraud victims lost an average of £28,188 in 2025/26.Most people feel confident they could spot an AI investment scam, but that confidence is lower when a well-known person is involved. Almost two-thirds (62%) of adults say they could identify an investment scam that used AI. But less than half (49%) think they could tell whether a video or voice recording of a well-known person had been generated or altered by AI.Martin Lewis was the person most often named by those who thought they had seen a fake promotion featuring a well-known person.Under-35s are the most confident and the most exposed. Around three-quarters (74%) say they could identify an AI investment scam, and more than half (56%) believe they have seen an AI-generated investment promotion in the past year. Despite this, fewer than 4 in 10 (38%) would check whether a firm is FCA-authorised before investing. Among over-65s the figure is almost three-quarters (73%).Sheree Howard, executive director of authorisations at the FCA, said:'AI makes creating online scams easier and harder for people to identify.'Whether you’re considering an investment, pension opportunity, loan or other financial service, use Firm Checker to check if a firm is authorised and help fight financial crime.'Before you invest, check the firmSearch the FCA Firm Checker to see whether the firm is authorised for the services being offered.Use the firm contact details on Firm Checker to ensure you are dealing with the real firm.Firm Checker also lists firms the FCA knows are operating without authorisation. Notes to editors:The survey was conducted by Kantar. The survey was conducted from 20 to 26 October 2026. The sample comprised 2,558 UK respondents aged 16+.References to investment promotions using AI mean AI-generated or manipulated media, such as video or audio.The investment fraud figures are taken from Report Fraud’s Annual Assessment FY2025-26 (PDF), published in September 2026.Firm Checker has been specially designed for, and tested with, consumers to make sure it is effective and easy to use. The Financial Services Register remains in place as the full regulatory record of the authorised financial services population.Using an authorised firm can also bring other benefits as authorised firms must meet FCA standards and follow the FCA's rules. Consumers can also take a complaint to the Financial Ombudsman Service and are more likely to benefit from protection from the Financial Services Compensation Scheme.We strengthened consumer protection through the promotion of our Firm Checker tool. We estimate that the tool has been used over 1.9 million times since its introduction in January 2025. Following an advertising campaign in January 2026, we saw a 49% increase in estimated consumers protected (from about 464 to 694 per week).",
+      "pub_dt": "2026-11-26T09:16:00+00:00"
+    }
+  ],
+  "meta": {
+    "run_date": "2026-11-27",
+    "total_collected": 59,
+    "total_researched": 2,
+    "total_selected": 2,
+    "distribution": {
+      "AI": 1,
+      "FinTech": 1,
+      "Java": 0,
+      "Industry": 0
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 11,
+      "PARTIAL_TEXT": 1,
+      "ABSTRACT_ONLY": 0,
+      "TITLE_ONLY": 3,
+      "INACCESSIBLE": 1
+    },
+    "source_type_counts": {
+      "huggingface": 1,
+      "regulator": 1
+    },
+    "cross_verified": 0,
+    "excluded_reasons": {
+      "stock_rating_noise": 1,
+      "status_INACCESSIBLE": 1,
+      "status_TITLE_ONLY": 3
+    },
+    "merged_duplicates": []
+  },
+  "synthesis": {
+    "highlights": [
+      "Hugging Face 博客通过一个四智能体排序任务的实践复现指出，采用集中式训练与分散式执行架构的小模型通过强化学习训练后，多智能体协作成功率可由 6.6% 显著提升至 82.3%。",
+      "英国金融行为监管局发布的最新报告显示，涉及疑似人工智能的投资欺诈举报在一年内暴增近 400%，突显出金融行业防范深度伪造音视频诈骗的紧迫性。"
+    ],
+    "domain_summaries": {
+      "AI": "Hugging Face 介绍了多智能体系统构建与强化学习训练方法，证明了通过团队奖励与优势归一化可以大幅提升小模型的协作效率并降低 token 消耗。",
+      "FinTech": "英国 FCA 警告基于人工智能的投资诈骗激增近 400%，并呼吁公众使用 Firm Checker 工具在投资前核验机构授权状态。",
+      "Java": "今日暂无值得重点关注的新进展。",
+      "Industry": "今日暂无值得重点关注的新进展。"
+    },
+    "insights": [
+      {
+        "title": "多智能体通过强化学习降低通信开销",
+        "fact": "根据 Hugging Face 博客的文章显示，经过 75 步强化学习训练后，四智能体团队在数字排序任务上的求解成功率从 6.6% 提升至 82.3%，同时平均每个尝试生成的 token 数量下降了 37.4%。",
+        "trend": "多智能体系统正从简单的上下文拼接转向依赖强化学习的策略训练与通信优化。",
+        "impact": "有助于降低多智能体协作过程中的计算成本和上下文开销，提升小模型在复杂任务中的实用性。",
+        "implication": "在开发基于 Spring AI 的多智能体协作应用时，应引入强化学习或集中训练分散执行的策略来优化智能体之间的通信。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "AI 深度伪造音视频诈骗风险显著上升",
+        "fact": "英国 FCA 发布的报告显示，涉及疑似 AI 的投资欺诈举报从 2024/25 年的 193 起飙升至 2025/26 年的 956 起，涨幅接近 400%。",
+        "trend": "金融欺诈正在加速向利用生成式人工智能伪造音视频的定向营销和诈骗演变。",
+        "impact": "金融机构在营销素材审核、客户身份核验以及投顾服务环节面临更严重的声誉与合规风险。",
+        "implication": "金融平台需要加强音视频真伪检测能力，并在投顾或交互流程中嵌入监管机构授权状态查询工具。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Check the firm before you invest, FCA warns, as AI scams rise"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "Hugging Face 发布的 Swarms 训练与评估开源项目",
+        "focus": "关注其多智能体强化学习的代码实现与训练框架在实际多任务场景中的迁移效果",
+        "reason": "可为后续企业级复杂多智能体协作系统的架构设计与成本优化提供参考路径",
+        "priority": "中"
+      },
+      {
+        "item": "英国 FCA 的 Firm Checker 授权查询工具与相关监管技术接口",
+        "focus": "关注其是否开放 API 供金融机构或第三方应用集成",
+        "reason": "有助于评估未来在 Java 微服务或投顾 Agent 中自动接入监管核验能力的可行性",
+        "priority": "中"
+      }
+    ],
+    "notes": "今日入选情报共 2 条，分别覆盖 AI 社区的多智能体训练实践与金融监管反诈警示，证据充分且方向明确。",
+    "ok": true
+  },
+  "gate_errors": []
+}

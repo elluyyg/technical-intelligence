@@ -1,0 +1,186 @@
+{
+  "posted": {
+    "TIC-D-20261122": {
+      "memo": "memos/jnZHQGRGhhPrrYiMjk3CrY",
+      "url": "http://47.80.8.135:5230/m/jnZHQGRGhhPrrYiMjk3CrY",
+      "extra": {
+        "run_date": "2026-11-22"
+      },
+      "ts": "2026-11-22T16:03:17"
+    },
+    "TIC-D-20261122-TR1": {
+      "memo": "memos/E2WTqcLSdmikU5XU2zSyNf",
+      "url": "http://47.80.8.135:5230/m/E2WTqcLSdmikU5XU2zSyNf",
+      "extra": {
+        "run_date": "2026-11-22",
+        "translation_revision": "TR1"
+      },
+      "ts": "2026-11-22T16:14:15"
+    },
+    "TIC-D-20261122-R1": {
+      "memo": "memos/3kgC3h46HjuPwbrbZoc88S",
+      "url": "http://47.80.8.135:5230/m/3kgC3h46HjuPwbrbZoc88S",
+      "extra": {
+        "run_date": "2026-11-22",
+        "tag": "#技术情报/2026/11/22",
+        "url": "http://47.80.8.135:5230/m/3kgC3h46HjuPwbrbZoc88S"
+      },
+      "ts": "2026-11-23T07:51:47"
+    },
+    "TIC-D-20261122-R2": {
+      "memo": "memos/EPTUZckDjdw5oE6PtvowYg",
+      "url": "http://47.80.8.135:5230/m/EPTUZckDjdw5oE6PtvowYg",
+      "extra": {
+        "run_date": "2026-11-22",
+        "tag": "#技术情报/2026/11/22",
+        "url": "http://47.80.8.135:5230/m/EPTUZckDjdw5oE6PtvowYg"
+      },
+      "ts": "2026-11-23T07:57:44"
+    },
+    "TIC-D-20261123": {
+      "memo": "memos/bNMHhPpCNCPFom8YZ5R4XN",
+      "url": "http://47.80.8.135:5230/m/bNMHhPpCNCPFom8YZ5R4XN",
+      "extra": {
+        "run_date": "2026-11-23",
+        "tag": "#技术情报/2026/11/23",
+        "url": "http://47.80.8.135:5230/m/bNMHhPpCNCPFom8YZ5R4XN"
+      },
+      "ts": "2026-11-23T08:03:11"
+    },
+    "TIC-D-20261123-R1": {
+      "memo": "memos/TYpwKPF2qVnMsRjDMDZnwa",
+      "url": "http://47.80.8.135:5230/m/TYpwKPF2qVnMsRjDMDZnwa",
+      "extra": {
+        "run_date": "2026-11-23",
+        "tag": "#技术情报/2026/11/23",
+        "url": "http://47.80.8.135:5230/m/TYpwKPF2qVnMsRjDMDZnwa",
+        "revision_of": "TIC-D-20261123",
+        "rerendered_from": "/home/liuyang/文档/hermes/technical-intelligence/indexes/daily/2026/tic-daily-2026-11-23.json"
+      },
+      "ts": "2026-11-23T12:01:11"
+    },
+    "TIC-D-20261124": {
+      "memo": "memos/DVQgocXqpZXpdx8Znv6Rvp",
+      "url": "http://47.80.8.135:5230/m/DVQgocXqpZXpdx8Znv6Rvp",
+      "extra": {
+        "run_date": "2026-11-24",
+        "tag": "#技术情报/2026/11/24",
+        "url": "http://47.80.8.135:5230/m/DVQgocXqpZXpdx8Znv6Rvp"
+      },
+      "ts": "2026-11-24T09:15:25"
+    },
+    "TIC-D-20261125": {
+      "memo": "memos/3gg5pGgDacuAHY6rgBa2DV",
+      "url": "http://47.80.8.135:5230/m/3gg5pGgDacuAHY6rgBa2DV",
+      "extra": {
+        "run_date": "2026-11-25",
+        "tag": "#技术情报/2026/11/25",
+        "url": "http://47.80.8.135:5230/m/3gg5pGgDacuAHY6rgBa2DV"
+      },
+      "ts": "2026-11-25T09:14:37"
+    },
+    "TIC-D-20261126": {
+      "memo": "memos/gWeTmWfSUw3nDJdhRGXSho",
+      "url": "http://47.80.8.135:5230/m/gWeTmWfSUw3nDJdhRGXSho",
+      "extra": {
+        "run_date": "2026-11-26",
+        "tag": "#技术情报/2026/11/26",
+        "url": "http://47.80.8.135:5230/m/gWeTmWfSUw3nDJdhRGXSho"
+      },
+      "ts": "2026-11-26T09:14:09"
+    },
+    "TIC-D-20261127": {
+      "memo": "memos/5WYpu8jSogKXPS9icjcfuQ",
+      "url": "http://47.80.8.135:5230/m/5WYpu8jSogKXPS9icjcfuQ",
+      "extra": {
+        "run_date": "2026-11-27",
+        "tag": "#技术情报/2026/11/27",
+        "url": "http://47.80.8.135:5230/m/5WYpu8jSogKXPS9icjcfuQ"
+      },
+      "ts": "2026-11-27T00:33:45"
+    },
+    "TIC-D-20261128": {
+      "memo": "memos/MfvzevbWdoHCmEMMvUi8RU",
+      "url": "http://47.80.8.135:5230/m/MfvzevbWdoHCmEMMvUi8RU",
+      "extra": {
+        "run_date": "2026-11-28",
+        "tag": "#技术情报/2026/11/28",
+        "url": "http://47.80.8.135:5230/m/MfvzevbWdoHCmEMMvUi8RU"
+      },
+      "ts": "2026-11-28T00:34:00"
+    },
+    "TIC-D-20261129": {
+      "memo": "memos/By4p5zha7ANzRd7pYygTvE",
+      "url": "http://47.80.8.135:5230/m/By4p5zha7ANzRd7pYygTvE",
+      "extra": {
+        "run_date": "2026-11-29",
+        "tag": "#技术情报/2026/11/29",
+        "url": "http://47.80.8.135:5230/m/By4p5zha7ANzRd7pYygTvE"
+      },
+      "ts": "2026-11-29T00:33:27"
+    },
+    "TIC-D-20261130": {
+      "memo": "memos/7PrNP44r84DAgdqHpHX35x",
+      "url": "http://47.80.8.135:5230/m/7PrNP44r84DAgdqHpHX35x",
+      "extra": {
+        "run_date": "2026-11-30",
+        "tag": "#技术情报/2026/11/30",
+        "url": "http://47.80.8.135:5230/m/7PrNP44r84DAgdqHpHX35x"
+      },
+      "ts": "2026-11-30T00:33:25"
+    },
+    "TIC-W-2026-W48": {
+      "memo": "memos/UEP5aBtDsjd9ZEiPWLL5Mo",
+      "url": "http://47.80.8.135:5230/m/UEP5aBtDsjd9ZEiPWLL5Mo",
+      "extra": {
+        "start": "2026-11-23",
+        "end": "2026-11-29",
+        "week_tag": "2026-W48"
+      },
+      "ts": "2026-11-30T01:00:55"
+    },
+    "TIC-D-20261201": {
+      "memo": "memos/592qdReusKtYY9KA7bxBUr",
+      "url": "http://47.80.8.135:5230/m/592qdReusKtYY9KA7bxBUr",
+      "extra": {
+        "run_date": "2026-12-01",
+        "tag": "#技术情报/2026/12/01",
+        "url": "http://47.80.8.135:5230/m/592qdReusKtYY9KA7bxBUr"
+      },
+      "ts": "2026-12-01T00:33:51"
+    },
+    "TIC-M-2026-12": {
+      "memo": "memos/TLSq6KTuTspfPoQYuJ4hd3",
+      "url": "http://47.80.8.135:5230/m/TLSq6KTuTspfPoQYuJ4hd3",
+      "extra": {
+        "start": "2026-12-01",
+        "end": "2026-12-31",
+        "topics": [
+          "Spring Boot",
+          "JDK"
+        ]
+      },
+      "ts": "2026-12-01T01:31:37"
+    },
+    "TIC-D-20261202": {
+      "memo": "memos/eiQqpmgaAnUJuX6XFFR2Y5",
+      "url": "http://47.80.8.135:5230/m/eiQqpmgaAnUJuX6XFFR2Y5",
+      "extra": {
+        "run_date": "2026-12-02",
+        "tag": "#技术情报/2026/12/02",
+        "url": "http://47.80.8.135:5230/m/eiQqpmgaAnUJuX6XFFR2Y5"
+      },
+      "ts": "2026-12-02T00:33:50"
+    },
+    "TIC-D-20261203": {
+      "memo": "memos/i6YrvqZPELuqGW5spNNnWD",
+      "url": "http://47.80.8.135:5230/m/i6YrvqZPELuqGW5spNNnWD",
+      "extra": {
+        "run_date": "2026-12-03",
+        "tag": "#技术情报/2026/12/03",
+        "url": "http://47.80.8.135:5230/m/i6YrvqZPELuqGW5spNNnWD"
+      },
+      "ts": "2026-12-03T00:34:46"
+    }
+  }
+}

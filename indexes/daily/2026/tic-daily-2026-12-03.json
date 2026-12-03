@@ -1,0 +1,580 @@
+{
+  "tic_id": "TIC-D-20261203",
+  "run_date": "2026-12-03",
+  "tag": "#技术情报/2026/12/03",
+  "revision": null,
+  "selected": [
+    {
+      "title": "云计算的客户，正在从人变成 Agent",
+      "link": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh",
+      "source": "InfoQ 中文",
+      "source_kind": "infoq_cn",
+      "published_time": "2026-12-02T19:39:57+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文聚焦于 AI 时代核心范式向 Agent 与云服务转向，详细报道了亚马逊云科技 re:Invent 2026 发布的涵盖算力、数据、模型、治理等面向 Agent 的云基础设施技术。",
+      "event_summary": "亚马逊云科技在 re:Invent 2026 期间发布了多项面向 Agent 的云基础设施与技术，包括专用 AI 芯片 Trainium3SR、嵌入式数据分析引擎 DuckDB 的集成及 Scales 扩展、业务上下文管理能力 Amazon Context、开放权重模型 Amazon Ergo、Amazon Bedrock Gateway 及行为约束框架 Trust in Depth 与 Greenlight，同时宣布与 OpenAI 进一步扩大长期战略合作。",
+      "core_facts": [
+        "亚马逊云科技推出针对大模型推理不同计算阶段进行优化的 Trainium3SR，由 Trainium3 负责 Prefill，再通过专用 SRAM 芯片承担 Decode 阶段的计算。",
+        "亚马逊云科技将 DuckDB 引入 Amazon Athena，采用 DuckDB 后查询速度最高提升至原 Engine 3 的 2 倍，对于 100GB 及以上的查询，成本最高可降低 50%。",
+        "BBVA 的贷款风险评估 Agent 在引入 Amazon Context 后，准确率从 54% 提升至 89%，经过专家持续校正后，进一步提升至 97%。",
+        "Amazon Ergo 是一款面向软件工程和 Agent 工作流的开放权重模型，采用 MoE 架构，总参数量为 1.1 万亿，每个 Token 激活 550 亿参数，上下文窗口达到 100 万 Token。",
+        "OpenAI 的网络安全模型 GPT-6 Cyber 即日起向符合条件的 Amazon Bedrock 客户开放，双方的合作范围进一步延伸到网络安全、Agent 开发和企业工程交付。"
+      ],
+      "fact_quotes": [
+        "Trainium3SR 采用分阶段处理的设计，由 Trainium3 负责 Prefill，再通过专用 SRAM 芯片承担 Decode 阶段的计算。",
+        "采用 DuckDB 后，Amazon Athena 的查询速度最高提升至原 Engine 3 的 2 倍；对于 100GB 及以上的查询，成本最高可降低 50%。",
+        "BBVA 的贷款风险评估 Agent 在引入 Amazon Context 后，准确率从 54% 提升至 89%，经过专家持续校正后，进一步提升至 97%。",
+        "Amazon Ergo，是一款面向软件工程和 Agent 工作流的开放权重模型。它采用 MoE 架构，总参数量为 1.1 万亿，每个 Token 激活 550 亿参数，上下文窗口达到 100 万 Token，最大输出长度为 128K Token。",
+        "Sam Altman 宣布， OpenAI 的网络安全模型 GPT-6 Cyber 即日起向符合条件的 Amazon Bedrock 客户开放"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "Trainium3SR 采用分阶段处理设计，通过 Trainium3 处理 Prefill、专用 SRAM 芯片承担 Decode 阶段，针对性解决了大模型解码阶段的内存带宽访问瓶颈，提高 Token 生成效率。",
+        "Amazon Context 通过 Context Graph 将企业术语、指标定义、数据来源和业务关系组织起来，使 Agent 在查询分散数据时能够获取具体的业务上下文与语义定义。",
+        "Amazon Greenlight 基于自动化推理技术，将业务规则转化为可验证策略，在 Agent 运行环境之外（如通过 Amazon Bedrock AgentCore Gateway 或 Strands Box）拦截未经批准的操作，实现了独立于模型的行为约束机制。"
+      ],
+      "impact": [
+        "云基础设施服务形态正从主要面向人类和传统软件应用，快速向满足 Agent 动态、高并发、连续性的自主任务执行需求演进。",
+        "通过自动化推理和安全治理框架的引入，企业在推进 Agent 自主化落地时，能够建立独立的权限边界和合规检查机制，降低真实业务受损风险。"
+      ],
+      "stack_relations": [
+        "相关云上大模型网关与路由机制（Amazon Bedrock Gateway 及 Smart Routing）可为企业构建 Agent 微服务及多模型治理体系提供参考。"
+      ],
+      "follow_ups": [
+        "观察 Trainium3SR 及 Trainium4 的实际量产表现及其对大模型推理成本的长期影响。",
+        "验证 Amazon Greenlight 与 Amazon Context 在生产环境中的实际落地效果与普及程度。",
+        "跟进 Amazon Bedrock Managed Agents for OpenAI 与企业前沿部署工程服务的后续进展。"
+      ],
+      "score": 89.8,
+      "breakdown": {
+        "R": 85,
+        "I": 90,
+        "T": 95,
+        "A": 90,
+        "C": 90
+      },
+      "grade": "重点情报",
+      "score_reason": "R(85)：内容聚焦于 Agent 时代云基础设施的演进，与 AI 架构技术紧密相关。I(90)：亚马逊云科技 re:Invent 2026 的多项重磅发布及与 OpenAI 的合作扩展对整个云计算与 AI 行业具有深远影响。T(95)：报道的是 2026 年 12 月发布的最新技术与大会动态，时效性极强。A(90)：涵盖了芯片级硬件优化、嵌入式分析、上下文图谱和自动化推理安全治理等前沿技术实现。C(90)：来源于 InfoQ 中文并引用了亚马逊云科技官方高管演讲及具体测试数据，可信度高。",
+      "dedupe_key": "AWS reInvent 2026 Agent cloud infrastructure and OpenAI partnership",
+      "cross_verified_publishers": 8,
+      "cross_publishers": [
+        "InfoQ.cn",
+        "至顶网",
+        "钛媒体",
+        "新华网客户端",
+        "ThePaper.cn"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "亚马逊云科技在 re:Invent 2026 期间发布了多项面向 Agent 的云基础设施与技术，包括专用 AI 芯片 Trainium3SR、嵌入式数据分析引擎 DuckDB 的集成及 Scales 扩展、业务上下文管理能力 Amazon Context、开放权重模型 Amazon Ergo、Amazon Bedrock Gateway 及行为约束框架 Trust in Depth 与 Greenlight，同时宣布与 OpenAI 进一步扩大长期战略合作。",
+      "technical_interpretation": [
+        "Trainium3SR 采用分阶段处理设计，通过 Trainium3 处理 Prefill、专用 SRAM 芯片承担 Decode 阶段，针对性解决了大模型解码阶段的内存带宽访问瓶颈，提高 Token 生成效率。",
+        "Amazon Context 通过 Context Graph 将企业术语、指标定义、数据来源和业务关系组织起来，使 Agent 在查询分散数据时能够获取具体的业务上下文与语义定义。",
+        "Amazon Greenlight 基于自动化推理技术，将业务规则转化为可验证策略，在 Agent 运行环境之外（如通过 Amazon Bedrock AgentCore Gateway 或 Strands Box）拦截未经批准的操作，实现了独立于模型的行为约束机制。"
+      ],
+      "impact_analysis": [
+        "云基础设施服务形态正从主要面向人类和传统软件应用，快速向满足 Agent 动态、高并发、连续性的自主任务执行需求演进。",
+        "通过自动化推理和安全治理框架的引入，企业在推进 Agent 自主化落地时，能够建立独立的权限边界和合规检查机制，降低真实业务受损风险。"
+      ],
+      "stack_correlation": [
+        "相关云上大模型网关与路由机制（Amazon Bedrock Gateway 及 Smart Routing）可为企业构建 Agent 微服务及多模型治理体系提供参考。"
+      ],
+      "follow_up_observations": [
+        "观察 Trainium3SR 及 Trainium4 的实际量产表现及其对大模型推理成本的长期影响。",
+        "验证 Amazon Greenlight 与 Amazon Context 在生产环境中的实际落地效果与普及程度。",
+        "跟进 Amazon Bedrock Managed Agents for OpenAI 与企业前沿部署工程服务的后续进展。"
+      ],
+      "tech_tags": [
+        "Agent"
+      ],
+      "description": "点击查看原文>",
+      "pub_dt": "2026-12-02T19:39:57+00:00"
+    },
+    {
+      "title": "ECB publishes new digital euro progress report",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "source": "欧洲央行新闻",
+      "source_kind": "regulator",
+      "published_time": "2026-12-02T10:00:00+01:00",
+      "status": "FULL_TEXT",
+      "domain": "FinTech",
+      "domain_reason": "欧洲央行发布了关于数字欧元项目进展的报告，涉及支付服务提供商、结算规则手册以及技术服务平台建设。",
+      "event_summary": "欧洲央行发布了数字欧元项目当前阶段的第一份进展报告，涵盖2025年11月至2026年10月期间的成果。报告宣布计划在2027年下半年启动测试版数字欧元试点，更新了临时规则手册，并推进了数字欧元服务平台与开放技术标准等技术基础建设。",
+      "core_facts": [
+        "欧洲央行发布了数字欧元项目当前阶段的第一份进展报告，报告涵盖自2025年11月1日至2026年10月31日期间的项目进展。",
+        "数字欧元试点计划于2027年下半年开始，将涉及欧洲央行和19家国家中央银行的Eurosystem员工作为最终用户，并与36家支付服务提供商及商户合作使用测试版进行实际运作测试。",
+        "欧洲央行完成了数字欧元临时规则手册的更新版本，该版本在Rulebook Development Group与市场参与者广泛协商后对4000多条意见进行了评估。",
+        "Eurosystem推进了数字欧元的底层技术建设，包括继续开发数字欧元服务平台作为支持发行、分发和运营的共同基础设施，并完成了连接网络服务商的选择。"
+      ],
+      "fact_quotes": [
+        "The European Central Bank (ECB) has published the first progress report on the current phase of the digital euro project , which was launched in November 2025.",
+        "Preparing for the upcoming digital euro pilot : starting in the second half of 2027, the pilot will involve Eurosystem staff as end users and will take place at the ECB and 19 national central banks.",
+        "the ECB completed an updated version of the digital euro Interim Rulebook following extensive consultation with market participants in the Rulebook Development Group.",
+        "The ECB continued developing the digital euro service platform, the common infrastructure that would support the issuance, distribution and operation of the digital euro."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "数字欧元服务平台被设计为支持数字欧元发行、分发和运营的共同基础设施，倾向于采用高可用、标准化的分布式或中心化支撑架构，以满足欧元区大规模实时清算与一致性要求。",
+        "项目通过与欧洲标准制定组织签署协议，使用现有的开放技术标准处理数字欧元支付，并提出具备高无障碍标准的应用设计，这要求底层支付接口和上层客户端设计具备良好的开放性与扩展性。",
+        "临时规则手册经历了多轮市场咨询并评估了4000多条意见，在技术实现上表现为需要将复杂的业务规则、清算逻辑与合规要求转化为可执行的规范与系统契约。"
+      ],
+      "impact": [
+        "数字欧元试点计划的推进将为欧洲金融机构、支付服务提供商以及商户系统带来重大的架构调整需求，以兼容未来央行数字货币的接入与清算流程。",
+        "开放技术标准的应用和连接网络服务商的选择，有助于推动欧洲跨境支付基础设施的技术演进与标准化进程。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "2027年下半年启动的包含36家支付服务提供商和商户参与的数字欧元试点项目执行情况。",
+        "欧盟理事会和欧洲 Parliament 之间针对数字欧元立法框架的三方谈判进展及最终法案落地情况。"
+      ],
+      "score": 89.0,
+      "breakdown": {
+        "R": 90,
+        "I": 85,
+        "T": 95,
+        "A": 80,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R(90): 属于核心 FinTech 领域及央行数字货币基础设施建设；I(85): 涉及欧洲央行层面的数字货币试点与规则制定，对金融科技行业影响深远；T(95): 2026年12月最新发布的情报，时效性极强；A(80): 包含服务平台架构、开放技术标准和规则手册演进；C(95): 来源于欧洲央行官方新闻稿，信息绝对权威且可信。",
+      "dedupe_key": "ECB digital euro progress report 2026",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "欧洲央行发布了数字欧元项目当前阶段的第一份进展报告，涵盖2025年11月至2026年10月期间的成果。报告宣布计划在2027年下半年启动测试版数字欧元试点，更新了临时规则手册，并推进了数字欧元服务平台与开放技术标准等技术基础建设。",
+      "technical_interpretation": [
+        "数字欧元服务平台被设计为支持数字欧元发行、分发和运营的共同基础设施，倾向于采用高可用、标准化的分布式或中心化支撑架构，以满足欧元区大规模实时清算与一致性要求。",
+        "项目通过与欧洲标准制定组织签署协议，使用现有的开放技术标准处理数字欧元支付，并提出具备高无障碍标准的应用设计，这要求底层支付接口和上层客户端设计具备良好的开放性与扩展性。",
+        "临时规则手册经历了多轮市场咨询并评估了4000多条意见，在技术实现上表现为需要将复杂的业务规则、清算逻辑与合规要求转化为可执行的规范与系统契约。"
+      ],
+      "impact_analysis": [
+        "数字欧元试点计划的推进将为欧洲金融机构、支付服务提供商以及商户系统带来重大的架构调整需求，以兼容未来央行数字货币的接入与清算流程。",
+        "开放技术标准的应用和连接网络服务商的选择，有助于推动欧洲跨境支付基础设施的技术演进与标准化进程。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "2027年下半年启动的包含36家支付服务提供商和商户参与的数字欧元试点项目执行情况。",
+        "欧盟理事会和欧洲 Parliament 之间针对数字欧元立法框架的三方谈判进展及最终法案落地情况。"
+      ],
+      "tech_tags": [],
+      "description": "",
+      "pub_dt": "2026-12-02T10:00:00+01:00"
+    },
+    {
+      "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+      "link": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/",
+      "source": "InfoQ Java",
+      "source_kind": "infoq",
+      "published_time": "2026-11-30T17:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文正文主要报道了 Java 生态圈中的多项进展，包括 Vector API、Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10 和 Lottie4J 等技术更新。",
+      "event_summary": "近期 Java 生态发布了一系列重要更新。其中，JDK 28 的 Vector API 经十二轮孵化后被提升为 Proposed to Target；同时，Quarkus 4.0、Hibernate Reactive 5.0 和 Apache Juneau 10.0 实现了 GA 发布，并伴随有 Lottie4J 动画渲染性能提升等动态。",
+      "core_facts": [
+        "JEP 548 提出的 Vector API（第十三次孵化）已从 Candidate 提升为 JDK 28 的 Proposed to Target，并新增了对 Vector<Float16> 向量的支持。",
+        "历时两年开发的 Quarkus 4.0 GA 版本发布，其基线调整为 JDK 21、Vert.x 5、Netty 4.2 和 Jackson 3，并引入了 Quarkus HTTP/3 扩展、支持 Jakarta Contexts & Dependency Injection 5.0 规范以及默认对 REST 端点启用虚拟线程。",
+        "Hibernate Reactive 版本 5.1.0.CR3 和 5.0.0.Final 均已发布，其中 5.0.0.Final 被声明为终结版本（end-of-life），并将 JBang Templates 扩展到了 Oracle 和 SQL Server。",
+        "Apache Juneau 10.0.0 发布，带来了视图投影支持、支持 CBOR、Hjson、HOCON、JSONL 和 Protobuf 文本格式，并引入了受 Spring Boot @ConfigurationProperties 启发的新 @ConfigProperties 注解。"
+      ],
+      "fact_quotes": [
+        "JEP 548, Vector API (Thirteenth Incubator) , has been elevated from Candidate to Proposed to Target for JDK 28.",
+        "Two years in the making, the GA release of Quarkus 4.0 delivers bug fixes, documentation improvements, dependency upgrades and new features such as: a baseline of JDK 21, Vert.x 5, Netty 4.2 and Jackson 3; a new Quarkus HTTP/3 extension for opt-in HTTP/3 support for both the HTTP server and the REST Client; support for the Jakarta Contexts & Dependency Injection 5.0 specification; and the ability to enable virtual threads by default for REST endpoints.",
+        "The release of versions 5.1.0.CR3 and 5.0.0.Final of Hibernate Reactive both ship with notable changes such as: expansion of the JBang Templates , a utility to write reproducers on every supported database, to include Oracle and SQL Server; and a change to the hibernate.jdbc.time_zone property that now uses the time column in LocalTime , java.sql.Time , and Date mapped with the @Temporal(TemporalType.TIME) annotation to align with Hibernate ORM. Version 5.0.0.Final is the last release and has been declared as end-of-life.",
+        "The release of Apache Juneau 10.0.0 provides bug fixes and new features such as: support for view-based projection where declared named views on bean properties allow for selecting an active view per serialize/parse call so that only the in-view properties are emitted or consumed; support for CBOR, Hjson, HOCON, JSONL and Protobuf text formats; and a new @ConfigProperties annotation, inspired by the Spring Boot @ConfigurationProperies , that resolves an entire prefix onto every field of a POJO in one pass."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "Vector API 在 JDK 28 中处于第十三次孵化阶段，旨在通过提供在支持的 CPU 架构上能稳定编译为最优向量指令的 API，来提升向量计算性能，但其完全转正仍依赖于 Project Valhalla 预览特性的成熟。",
+        "Quarkus 4.0 将基线提升至 JDK 21 并默认对 REST 端点启用虚拟线程，这有助于企业在现代高并发场景下更好地发挥 Project Loom 的轻量级线程优势。",
+        "Apache Juneau 10.0.0 引入了受 Spring Boot @ConfigurationProperties 启发的新 @ConfigProperties 注解，简化了将配置前缀批量映射到 POJO 字段的操作模式。"
+      ],
+      "impact": [
+        "JDK 28 引入的 Vector API 升级为 Proposed to Target 表明 Java 平台在高性能计算和 AI 底层向量运算方面的持续演进取得了阶段性进展。",
+        "Quarkus 4.0 的 GA 发布和 JDK 21 基线的确立，将推动云原生 Java 应用加速向现代 LTS 运行环境及虚拟线程架构迁移。"
+      ],
+      "stack_relations": [
+        "Quarkus 4.0 引入的类似 Spring Boot 的 @ConfigProperties 模式与既有 Spring Boot 3.x/4.x 演进中的配置管理设计理念存在互通参考价值。"
+      ],
+      "follow_ups": [
+        "持续追踪 JDK 28 围绕 Vector API 的后续发布进展以及 Project Valhalla 项目的集成情况。",
+        "观察 Quarkus 4.0 在生产环境落地时虚拟线程默认启用带来的性能表现及潜在兼容性问题。"
+      ],
+      "score": 86.2,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 90,
+        "A": 85,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R：聚焦于 Java 生态的多个核心技术演进，与 Java 平台高度相关；I：涵盖了 JDK 28 Vector API 进展与 Quarkus 4.0 GA 等重要行业动态；T：发布时间为 2026 年 11 月 30 日，紧跟当周最新技术动态；A：涉及 Vector API、虚拟线程默认启用等前沿技术点；C：来源于 InfoQ 官方新闻综述，事实明确可核验。",
+      "dedupe_key": "java-news-roundup-quarkus-4-vector-api-jep-548",
+      "cross_verified_publishers": 1,
+      "cross_publishers": [
+        "news.lavx.hu"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "近期 Java 生态发布了一系列重要更新。其中，JDK 28 的 Vector API 经十二轮孵化后被提升为 Proposed to Target；同时，Quarkus 4.0、Hibernate Reactive 5.0 和 Apache Juneau 10.0 实现了 GA 发布，并伴随有 Lottie4J 动画渲染性能提升等动态。",
+      "technical_interpretation": [
+        "Vector API 在 JDK 28 中处于第十三次孵化阶段，旨在通过提供在支持的 CPU 架构上能稳定编译为最优向量指令的 API，来提升向量计算性能，但其完全转正仍依赖于 Project Valhalla 预览特性的成熟。",
+        "Quarkus 4.0 将基线提升至 JDK 21 并默认对 REST 端点启用虚拟线程，这有助于企业在现代高并发场景下更好地发挥 Project Loom 的轻量级线程优势。",
+        "Apache Juneau 10.0.0 引入了受 Spring Boot @ConfigurationProperties 启发的新 @ConfigProperties 注解，简化了将配置前缀批量映射到 POJO 字段的操作模式。"
+      ],
+      "impact_analysis": [
+        "JDK 28 引入的 Vector API 升级为 Proposed to Target 表明 Java 平台在高性能计算和 AI 底层向量运算方面的持续演进取得了阶段性进展。",
+        "Quarkus 4.0 的 GA 发布和 JDK 21 基线的确立，将推动云原生 Java 应用加速向现代 LTS 运行环境及虚拟线程架构迁移。"
+      ],
+      "stack_correlation": [
+        "Quarkus 4.0 引入的类似 Spring Boot 的 @ConfigProperties 模式与既有 Spring Boot 3.x/4.x 演进中的配置管理设计理念存在互通参考价值。"
+      ],
+      "follow_up_observations": [
+        "持续追踪 JDK 28 围绕 Vector API 的后续发布进展以及 Project Valhalla 项目的集成情况。",
+        "观察 Quarkus 4.0 在生产环境落地时虚拟线程默认启用带来的性能表现及潜在兼容性问题。"
+      ],
+      "tech_tags": [
+        "Spring Boot",
+        "Spring",
+        "Java",
+        "JDK",
+        "Quarkus"
+      ],
+      "description": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter. By Michael Redlich",
+      "pub_dt": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "title": "Building secure AI agent infrastructure with OpenShell",
+      "link": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
+      "source": "CNCF Blog",
+      "source_kind": "cncf",
+      "published_time": "2026-12-01T10:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "文章主要介绍 CNCF 沙盒项目 OpenShell，旨在为构建和保护 AI 代理基础设施提供开放源码基础。",
+      "event_summary": "NVIDIA 宣布将 OpenShell（一个 CNCF 沙盒项目）贡献给社区，以提供用于构建和保护 AI 代理基础设施的开源基础。该项目采用将代理工作负载与强制执行过程隔离的架构，结合内核级系统调用限制、策略验证和扩展点，保障企业安全部署 AI 代理。",
+      "core_facts": [
+        "OpenShell 是一个 CNCF 沙盒项目，旨在为构建和保护 AI 代理基础设施提供开放源码基础，其核心原则是安全控制应属于代理运行的底层基础设施。",
+        "OpenShell 通过将代理工作负载与强制执行过程进行隔离来保证设计安全，代理运行在隔离的沙盒中且无法直接访问外部，通过经过仲介的通道与受信的 Supervisor 进行通信。",
+        "OpenShell 的 Policy Prover 使用形式化方法为策略提供形式化保证，支持动态工作负载，使代理能够提议策略变更并通过自动审批器接受在策略上限内的变更。",
+        "OpenShell 提供了多个扩展点，包括连接运行环境的 Infrastructure drivers、管理沙盒创建和策略更新的 Gateway interceptors，以及在代理运行时检查请求的 Supervisor middleware。"
+      ],
+      "fact_quotes": [
+        "OpenShell, a CNCF Sandbox project, aims to provide a d, open source foundation for building and securing AI agent infrastructure.",
+        "By design OpenShell separates the agent workload and the enforcement process. Agents never see credentials and they can’t bypass their enforcement.",
+        "OpenShell’s Policy Prover provides formal guarantees on policies to help operators make decisions about OpenShell policies.",
+        "OpenShell Extensions let developers address these needs by extending OpenShell using the following extension points. Infrastructure drivers connect OpenShell to the environments where agents run. Gateway interceptors govern selected operations such as sandbox creation and policy updates. Supervisor middleware adds controls to supported network traffic while an agent is running."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "OpenShell 采用了控制面与数据面分离的架构，网关负责沙盒生命周期管理，而 Supervisor 施加基于内核的系统调用限制、检查网络策略并代理凭证，有效防止代理自我监管的风险。",
+        "项目结合了形式化验证（Formal Verification）技术，通过 Policy Prover 确保代理提议的权限变更不会超出预定义的策略上限，兼顾了动态工作负载的灵活性与安全性。",
+        "通过定义 Infrastructure drivers、Gateway interceptors 和 Supervisor middleware 三大扩展点，允许与 Kubernetes、VM、Docker、Confidential Computing 以及第三方安全工具（如 1Password、Bedrock Data 等）进行集成。"
+      ],
+      "impact": [
+        "为开源社区和企业提供了一个统一、厂商中立的 AI 代理安全与治理平台，有助于规范 AI 代理在企业生产环境中的权限管理和边界控制。",
+        "推动了安全基础设施（如保密计算环境、形式化验证及数据丢失防护策略）在 AI 代理生命周期管理中的实际落地和生态扩展。"
+      ],
+      "stack_relations": [
+        "在 Java 生态及 Spring AI 尝试构建 Agent 微服务体系时，OpenShell 的基础设施级隔离、凭证仲介和策略执行机制可作为底层安全参考模型。"
+      ],
+      "follow_ups": [
+        "关注 OpenShell 在 CNCF 社区的后续版本迭代及 GitHub 组织（ai-openshell）中的工作组进展。",
+        "跟踪 Canonical LXD、1Password、Monad 以及 NVIDIA 等生态参与者在 OpenShell 扩展点上的开源集成落地情况。"
+      ],
+      "score": 85.5,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 90,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "重点情报",
+      "score_reason": "R：高度相关于 AI 代理基础设施安全；I：作为 CNCF 沙盒项目并由 NVIDIA 贡献，对行业 AI 安全治理具有重要影响；T：发布于 2026 年 12 月 1 日，属于最新技术动态；A：创新性地引入了形式化验证与内核级隔离来管理 AI 代理权限；C：来源为 CNCF 官方博客，正文完整且技术细节明确。",
+      "dedupe_key": "CNCF Sandbox project OpenShell AI agent infrastructure security NVIDIA",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "NVIDIA 宣布将 OpenShell（一个 CNCF 沙盒项目）贡献给社区，以提供用于构建和保护 AI 代理基础设施的开源基础。该项目采用将代理工作负载与强制执行过程隔离的架构，结合内核级系统调用限制、策略验证和扩展点，保障企业安全部署 AI 代理。",
+      "technical_interpretation": [
+        "OpenShell 采用了控制面与数据面分离的架构，网关负责沙盒生命周期管理，而 Supervisor 施加基于内核的系统调用限制、检查网络策略并代理凭证，有效防止代理自我监管的风险。",
+        "项目结合了形式化验证（Formal Verification）技术，通过 Policy Prover 确保代理提议的权限变更不会超出预定义的策略上限，兼顾了动态工作负载的灵活性与安全性。",
+        "通过定义 Infrastructure drivers、Gateway interceptors 和 Supervisor middleware 三大扩展点，允许与 Kubernetes、VM、Docker、Confidential Computing 以及第三方安全工具（如 1Password、Bedrock Data 等）进行集成。"
+      ],
+      "impact_analysis": [
+        "为开源社区和企业提供了一个统一、厂商中立的 AI 代理安全与治理平台，有助于规范 AI 代理在企业生产环境中的权限管理和边界控制。",
+        "推动了安全基础设施（如保密计算环境、形式化验证及数据丢失防护策略）在 AI 代理生命周期管理中的实际落地和生态扩展。"
+      ],
+      "stack_correlation": [
+        "在 Java 生态及 Spring AI 尝试构建 Agent 微服务体系时，OpenShell 的基础设施级隔离、凭证仲介和策略执行机制可作为底层安全参考模型。"
+      ],
+      "follow_up_observations": [
+        "关注 OpenShell 在 CNCF 社区的后续版本迭代及 GitHub 组织（ai-openshell）中的工作组进展。",
+        "跟踪 Canonical LXD、1Password、Monad 以及 NVIDIA 等生态参与者在 OpenShell 扩展点上的开源集成落地情况。"
+      ],
+      "tech_tags": [
+        "Agent",
+        "K8s"
+      ],
+      "description": "A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...",
+      "pub_dt": "2026-12-01T10:00:00+00:00"
+    },
+    {
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "link": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW",
+      "source": "InfoQ 中文",
+      "source_kind": "infoq_cn",
+      "published_time": "2026-12-02T19:47:37+00:00",
+      "status": "FULL_TEXT",
+      "domain": "FinTech",
+      "domain_reason": "文章探讨了 Quick BI 数据分析智能体在企业生产环境中的可靠工程实践，并提到了某头部公募基金的真实客户案例，展示了 AI 在金融资产管理、投研及数据分析中的应用。",
+      "event_summary": "阿里云智能集团高级技术专家王璟尧在 AICon 2026 深圳站分享了 Quick BI 数据分析智能体的可靠工程实践。文章系统阐述了数据分析 Agent 在企业生产环境中实现理解业务、守住权限、结果可验证可追溯的完整方法论，并列举了某头部公募基金的落地成效。",
+      "core_facts": [
+        "Quick BI 语义层采用五层架构，其中 L3 双核计算层分为确定性内核（负责指标计算、QSL 到 SQL 的查询规划、ACL 数据权限和双路多方言执行）和概率性内核（负责召回与相似度重排、意图识别、LLM 推理链、归因分析和趋势解读）。",
+        "Quick BI 的数据分析智能体可靠工程设计分为左侧的 UCE（统一语义层）提供正确且有权限的上下文，中间的 Harness 负责复杂任务的目标保持、规划路由能力、执行和复合，以及右侧的可控可信控制面。",
+        "某头部公募基金上线 Quick BI 数据分析 Agent 后，分析能力从单点问数走向复杂归因，知识与可信升级使数十道典型题的首轮通过率近九成，调优后超过九成，响应效率缩短两个数量级。"
+      ],
+      "fact_quotes": [
+        "核心在 L3 双核计算层。确定性内核 负责指标计算、QSL 到 SQL 的查询规划、ACL 数据权限和双路多方言执行，它的承诺是结果稳定：同样的输入必定得到同样的输出，可复现。概率性内核 负责召回与相似度重排、意图识别、LLM 推理链、归因分析和趋势解读，它天然存在不确定性，所以我们要求置信度、时效性和来源引用。",
+        "数据分析智能体的可靠工程设计可以分成三部分。左侧的 UCE（统一语义层）负责提供正确且有权限的上下文，包括注册资产和知识、多粒度召回、资产聚合重排并组杂 Schema 表达式，维持提示和业务定义贯穿整个上下文。中间的 Harness 负责复杂任务的目标保持、规划路由能力、执行和复合。不同的 Agent 可以分别承担检索、取数、归因、报告和报表等任务，在某些场景下我们确实会拆成多个 Agent 去做，但它们共享同一个目标和状态。",
+        "项目上线后发生了三类升级。第一是分析能力升级：从单点问数走向复杂归因，流入、流出、沉睡三线拆解，按渠道、基金、客户类型交叉分析，支持连续 N 日趋势和留存率计算。第二是知识与可信升级：把规模、保有、新客、加仓和十余类客户分层沉淀为统一口径，SQL、明细和来源全链路可回溯；数十道典型题，首轮通过率近九成，调优后超过九成。第三是经营方式升级：高潜基金识别、流失风险预警、日报订阅进入经营日常，分析师从等数据转向抢规模。客户结果：响应效率缩短两个数量级，净流入效率双位数改善，新客 30 日规模留存显著提升。"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "该实践通过引入五层语义架构与双核计算引擎（确定性内核与概率性内核），解决了大模型在数据分析领域面临的语义歧义、幻觉与结果不可验证等工程鸿沟，确保指标计算和 SQL 生成可复现、可验证。",
+        "在企业数据安全和权限管控方面，将行级、列级等数据权限及身份校验置于召回和执行之前，通过工程确定性拦截越权访问，避免将复杂权限完全交由大模型处理带来的安全隐患。",
+        "局限在于，尽管通过最小充分上下文与运行时五阶段幻觉控制提升了准确度，但对于企业高度定制化且极度复杂的多元异构数据源，语义建模和资产治理的初期构建成本依然较高。"
+      ],
+      "impact": [
+        "为金融及企业级数据平台引入 AI 智能体（Data Agent）从 Demo 走向真实生产环境提供了可借鉴的可靠工程方法论。",
+        "推动 BI 从单纯的“敏捷可视化展现”和静态报表，向“24 小时主动触达、理解企业上下文、支持可编辑交互的智能分析代理”演进。"
+      ],
+      "stack_relations": [
+        "Java 平台的大模型应用与智能体架构设计可参考其将确定性逻辑与概率性大模型推理相分离的双核设计思路。",
+        "企业级数据服务的权限管控与元数据治理模式，对基于微服务和数据湖仓架构的权限边界收敛具有参考意义。"
+      ],
+      "follow_ups": [
+        "关注 Quick BI 在后续版本中 AI Dashboard 的多模态交互、联动及自动化归因能力的演进指标。",
+        "观察金融行业在引入类似 Data Agent 后在合规审计、数据安全与大模型推理成本平衡方面的实际落地成效。"
+      ],
+      "score": 84.5,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 85,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R：文章探讨的数据分析智能体可靠工程实践，与金融行业数据平台架构和 AI 应用高度相关。I：系统总结了数据分析 Agent 从 Demo 走向生产的完整方法论，对行业有较强示范作用。T：基于 2026 年最新大会演讲整理，时效性强。A：提出了确定性内核与概率性内核双核计算、运行时幻觉控制等创新工程设计。C：来源于 InfoQ 正式分享实录，内容包含具体架构层级和真实金融客户落地数据，可信度高。",
+      "dedupe_key": "Quick BI 数据分析智能体可靠工程实践",
+      "cross_verified_publishers": 3,
+      "cross_publishers": [
+        "InfoQ.cn",
+        "腾讯云",
+        "中华网"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "阿里云智能集团高级技术专家王璟尧在 AICon 2026 深圳站分享了 Quick BI 数据分析智能体的可靠工程实践。文章系统阐述了数据分析 Agent 在企业生产环境中实现理解业务、守住权限、结果可验证可追溯的完整方法论，并列举了某头部公募基金的落地成效。",
+      "technical_interpretation": [
+        "该实践通过引入五层语义架构与双核计算引擎（确定性内核与概率性内核），解决了大模型在数据分析领域面临的语义歧义、幻觉与结果不可验证等工程鸿沟，确保指标计算和 SQL 生成可复现、可验证。",
+        "在企业数据安全和权限管控方面，将行级、列级等数据权限及身份校验置于召回和执行之前，通过工程确定性拦截越权访问，避免将复杂权限完全交由大模型处理带来的安全隐患。",
+        "局限在于，尽管通过最小充分上下文与运行时五阶段幻觉控制提升了准确度，但对于企业高度定制化且极度复杂的多元异构数据源，语义建模和资产治理的初期构建成本依然较高。"
+      ],
+      "impact_analysis": [
+        "为金融及企业级数据平台引入 AI 智能体（Data Agent）从 Demo 走向真实生产环境提供了可借鉴的可靠工程方法论。",
+        "推动 BI 从单纯的“敏捷可视化展现”和静态报表，向“24 小时主动触达、理解企业上下文、支持可编辑交互的智能分析代理”演进。"
+      ],
+      "stack_correlation": [
+        "Java 平台的大模型应用与智能体架构设计可参考其将确定性逻辑与概率性大模型推理相分离的双核设计思路。",
+        "企业级数据服务的权限管控与元数据治理模式，对基于微服务和数据湖仓架构的权限边界收敛具有参考意义。"
+      ],
+      "follow_up_observations": [
+        "关注 Quick BI 在后续版本中 AI Dashboard 的多模态交互、联动及自动化归因能力的演进指标。",
+        "观察金融行业在引入类似 Data Agent 后在合规审计、数据安全与大模型推理成本平衡方面的实际落地成效。"
+      ],
+      "tech_tags": [
+        "Agent"
+      ],
+      "description": "点击查看原文>",
+      "pub_dt": "2026-12-02T19:47:37+00:00"
+    },
+    {
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "source": "Kubernetes Blog",
+      "source_kind": "k8s",
+      "published_time": "2026-12-01T10:00:00-08:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文正文明确指出作者工作在延迟敏感的 AI 推理服务领域，探讨如何使用 Linux Pressure Stall Information 诊断 Kubernetes 资源争用。",
+      "event_summary": "Kubernetes 博客于 2026 年 12 月 1 日发布文章，探讨了如何超越传统的 CPU 利用率指标，利用自 Kubernetes v1.36 起稳定的 Linux Pressure Stall Information (PSI) 指标来诊断 Kubernetes 集群中的资源争用与 CPU 饥饿问题，并通过具体实验展示了高利用率、高压力以及容器 CPU 限制引发限流的不同场景。",
+      "core_facts": [
+        "Kubernetes 从 v1.36 版本开始通过 kubelet 稳定暴露 Linux Pressure Stall Information (PSI) 指标，作者在 kind v0.33.0 与 Kubernetes v1.36.1 环境下进行了相关实验。",
+        "实验表明，在节点 CPU 利用率相同（均为 2001m，即两个 CPU 完全忙碌）的情况下，运行两个循环的 Pod A 的 CPU 压力为 0.33%，而运行六个循环竞争两个 CPU 的 Pod B 的 CPU 压力高达 99.63%。",
+        "当为 Pod 设置 500m 的 CPU 限制且节点有空闲容量时（运行 C），节点的 some.avg10 压力平均达到 75.23%，容器指标显示其在启动后经历了 1905 次 CFS 周期限流。"
+      ],
+      "fact_quotes": [
+        "Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 . I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two CPUs.",
+        "In both runs, kubectl top showed the node using 2001m of CPU, meaning both CPUs were fully busy. But CPU pressure was 0.33% in the first run and 99.63% in the second.",
+        "Even so, the node's some.avg10 averaged 75.23% . The 500m limit capped the pod's CPU usage even though the worker had spare capacity. The two loops used up their CPU quota and were throttled. The container's throttling counter shows it was throttled in 1905 CFS periods since it started: container_cpu_cfs_throttled_periods_total{container=\"spin\",...} 1905"
+      ],
+      "quote_support_ratio": 0.667,
+      "tech_analysis": [
+        "利用 Linux 内核的 PSI (Pressure Stall Information) 指标衡量任务因等待 CPU 资源而停顿的时间，弥补了传统 CPU 利用率无法区分正常忙碌与激烈竞争的缺陷。",
+        "通过 kubelet Summary API（/api/v1/nodes/<node-name>/proxy/stats/summary）和 Prometheus 的 /metrics/cadvisor 端点（container_pressure_cpu_waiting_seconds_total）能够获取细粒度到节点、Pod 及容器级别的 PSI 信号。",
+        "结合 CFS 限制与 PSI 能够准确识别由于自身 CPU Limit 过严导致的限流现象，即使在节点整体资源有富余的情况下也能定位性能瓶颈。"
+      ],
+      "impact": [
+        "为延迟敏感型工作负载（如 AI 推理服务）提供了更精准的性能诊断维度，帮助架构师在系统吞吐量正常但延迟上升时，快速定位是否由 CPU 争用或限流引起。",
+        "推动了 Kubernetes 运维监控体系的演进，使稳定性保障团队能够建立基于 PSI 的全新告警与容量评估标准。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "跟踪 Kubernetes v1.36 及后续版本中 kubelet 暴露的 PSI 稳定指标在各类生产集群监控系统中的落地情况。",
+        "评估在 Spring AI 或大模型推理服务所在的容器节点上引入 PSI 监控以优化延迟排查流程的可行性。"
+      ],
+      "score": 80.2,
+      "breakdown": {
+        "R": 60,
+        "I": 80,
+        "T": 95,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R(60): 讨论 Kubernetes 资源诊断，与微服务架构有一定关联。I(80): 引入基于 PSI 的现代化诊断方法，对高负载系统的运维有切实价值。T(95): 发布于 2026 年 12 月，针对 Kubernetes v1.36 的最新稳定特性。A(85): 深入内核与 kubelet 监控机制，技术实现清晰。C(90): 官方 Kubernetes Blog 原文，包含详细复现步骤和数据。",
+      "dedupe_key": "using-psi-to-diagnose-kubernetes-resource-contention-v136",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Kubernetes 博客于 2026 年 12 月 1 日发布文章，探讨了如何超越传统的 CPU 利用率指标，利用自 Kubernetes v1.36 起稳定的 Linux Pressure Stall Information (PSI) 指标来诊断 Kubernetes 集群中的资源争用与 CPU 饥饿问题，并通过具体实验展示了高利用率、高压力以及容器 CPU 限制引发限流的不同场景。",
+      "technical_interpretation": [
+        "利用 Linux 内核的 PSI (Pressure Stall Information) 指标衡量任务因等待 CPU 资源而停顿的时间，弥补了传统 CPU 利用率无法区分正常忙碌与激烈竞争的缺陷。",
+        "通过 kubelet Summary API（/api/v1/nodes/<node-name>/proxy/stats/summary）和 Prometheus 的 /metrics/cadvisor 端点（container_pressure_cpu_waiting_seconds_total）能够获取细粒度到节点、Pod 及容器级别的 PSI 信号。",
+        "结合 CFS 限制与 PSI 能够准确识别由于自身 CPU Limit 过严导致的限流现象，即使在节点整体资源有富余的情况下也能定位性能瓶颈。"
+      ],
+      "impact_analysis": [
+        "为延迟敏感型工作负载（如 AI 推理服务）提供了更精准的性能诊断维度，帮助架构师在系统吞吐量正常但延迟上升时，快速定位是否由 CPU 争用或限流引起。",
+        "推动了 Kubernetes 运维监控体系的演进，使稳定性保障团队能够建立基于 PSI 的全新告警与容量评估标准。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "跟踪 Kubernetes v1.36 及后续版本中 kubelet 暴露的 PSI 稳定指标在各类生产集群监控系统中的落地情况。",
+        "评估在 Spring AI 或大模型推理服务所在的容器节点上引入 PSI 监控以优化延迟排查流程的可行性。"
+      ],
+      "tech_tags": [
+        "K8s"
+      ],
+      "description": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, but the amount of waiting can be very different. PSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 . I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two CPUs. In both runs, kubectl top showed the node using 2001m of CPU, meaning both CPUs were fully busy. But CPU pressure was 0.33% in the first run and 99.63% in the second. What CPU pressure means CPU PSI measures how much of the time at least one task was ready to run but waiting for CPU. This is reported as some . An avg10 of 25% means that, over roughly the last 10 seconds, at least one task was waiting about a quarter of the time. The kernel reports some as averages over the last 10, 60, and 300 seconds ( avg10 , avg60 , avg300 ). I use avg10 , because it reacts quickly when the workload changes. PSI also reports full , the share of time when all tasks were waiting at once; I don't use it here. The kubelet Summary API shows CPU usage and PSI together, for the node and for each pod and container: kubectl get --raw &#34;/api/v1/nodes/&lt;node-name&gt;/proxy/stats/summary&#34; \\ | jq &#39;{cores: (.node.cpu.usageNanoCores / 1e9), psi: .node.cpu.psi}&#39; Per-pod values are under .pods[].cpu.psi . If you use Prometheus, the kubelet's /metrics/cadvisor endpoint has the same signal per container, as container_pressure_cpu_waiting_seconds_total . Same utilization, different pressure For the test, I used a kind cluster on a machine with four CPUs. I gave the worker node two of them and put the control plane on the other two, so the control plane didn't compete with the test workload. The workload is a small pod that runs busy loops. Each loop keeps one CPU fully busy whenever it gets one. The appendix has the full setup. In each run, I waited 60 seconds for things to settle, then read the node's CPU pressure 12 times, 10 seconds apart. The numbers below are the average of those 12 readings. Run A: one pod, two loops. Two loops on two CPUs, so each loop has a CPU to itself. $ kubectl top nodes NAME CPU(cores) CPU(%) MEMORY(bytes) MEMORY(%) psi-demo-control-plane 53m 1% 593Mi 7% psi-demo-worker 2001m 50% 166Mi 2% The worker is using 2001m, so both of its CPUs are fully busy. CPU pressure was 0.33% . The loops almost never had to wait. Run B: three pods, six loops. Six loops now compete for the same two CPUs. Only two can run at once, so the others have to wait. $ kubectl top nodes NAME CPU(cores) CPU(%) MEMORY(bytes) MEMORY(%) psi-demo-control-plane 43m 1% 602Mi 7% psi-demo-worker 2001m 50% 183Mi 2% CPU usage is unchanged at 2001m. But CPU pressure was 99.63% : almost all the time, some loop was waiting for a CPU. Both runs show CPU(%) as 50% because Kubernetes counts all four of the machine's CPUs as the node's capacity; it doesn't know about the two-CPU restriction. Runs A and B use the same 2 cores on the worker node, but CPU pressure goes from under 1% to 99.6%. Run C uses a quarter of the node and still shows 75.2% pressure. Looking at CPU usage for the individual pods showed another part of the problem: $ kubectl top pods NAME CPU(cores) MEMORY(bytes) spinners-849c6d64c8-g2s9x 616m 0Mi spinners-849c6d64c8-ggtqh 667m 0Mi spinners-849c6d64c8-q9bvj 708m 0Mi In run A, the one pod used 1991m. In run B, each pod uses only 616m to 708m, even though each still runs two busy loops. The lower numbers don't mean the pods need less CPU. They're sharing two CPUs. Nothing in kubectl top shows the waiting, but pod-level PSI does: the three pods' CPU pressure was 69%, 99.73%, and 99.79% in the last reading. Low utilization, high pressure I also tested what happens when a workload has a CPU limit and the node has spare capacity. For run C , I went back to one pod with two loops and set its CPU limit to 500m. $ kubectl top nodes NAME CPU(cores) CPU(%) MEMORY(bytes) MEMORY(%) psi-demo-control-plane 55m 1% 608Mi 7% psi-demo-worker 517m 12% 168Mi 2% The worker used about 0.51 of its two CPUs, leaving three quarters idle; kubectl top shows 12% because Kubernetes counts four CPUs of capacity. Even so, the node's some.avg10 averaged 75.23% . The 500m limit capped the pod's CPU usage even though the worker had spare capacity. The two loops used up their CPU quota and were throttled. The container's throttling counter shows it was throttled in 1905 CFS periods since it started: container_cpu_cfs_throttled_periods_total{container=&#34;spin&#34;,...} 1905 The PSI documentation uses a CPU-limited pod as its example. Here, the throttling counter points to the pod's limit rather than competition with other workloads, so adding node capacity wouldn't reduce this pressure while the pod's CPU limit stays at 500m. Using PSI during an investigation The three runs show why I'd look at CPU pressure alongside utilization when investigating a performance problem: High utilization, low pressure (run A): the CPUs are busy, but the work fits. Utilization alone isn't a problem. High utilization, high pressure (run B): there's more runnable work than CPU. Look at what else is scheduled on the node, at CPU requests, and at placement. Pressure on a pod with spare CPU on the node (run C): the pod is probably held back by its own CPU limit. Check the throttling counters. I wouldn't pick a universal PSI threshold. A level that's normal for a batch job could be a problem for a latency-sensitive API, so I'd compare pressure against the workload's own baseline and check whether it rose with latency or queue depth. For the inference services I work on, latency can increase for different reasons: more processing within the service, waiting for CPU, or a slow call to another service. These experiments helped me understand what PSI adds. If I saw latency increasing without a clear explanation from CPU utilization, I'd check pod-level CPU pressure to see whether contention or throttling might be contributing. I'd compare that with application metrics and traces before drawing a conclusion. Appendix: reproducing the runs I ran this on kind v0.33.0 with Kubernetes v1.36.1, the release in which PSI metrics became stable. Requirements: a Linux host with cgroup v2, a kernel with PSI enabled, Docker, kind, kubectl, and jq, with at least 4 CPUs. Check cgroup v2 and PSI on the host: stat -fc %T /sys/fs/cgroup # expect: cgroup2fs cat /proc/pressure/cpu # expect: some and full lines On macOS, I used Colima , an open source tool that runs Docker Engine in a Linux VM (installable with Homebrew): colima start --profile psi-demo --runtime docker --cpu 4 --memory 8 , then run the two checks inside the VM with colima ssh --profile psi-demo -- &lt;command&gt; . Create a two-node cluster with this kind-config.yaml : kind : Cluster apiVersion : kind.x-k8s.io/v1alpha4 nodes : - role : control-plane - role : worker kind create cluster --name psi-demo --image kindest/node:v1.36.1 \\ --config kind-config.yaml --wait 180s Pin the nodes to separate CPUs. Each kind node is a Docker container, so Docker can restrict which CPUs it runs on: docker update --cpuset-cpus = &#34;0,1&#34; psi-demo-control-plane docker update --cpuset-cpus = &#34;2,3&#34; psi-demo-worker docker exec psi-demo-worker nproc # expect: 2 Because the kind worker is a container, its node-level PSI comes from that container's cgroup rather than from the host's /proc/pressure/cpu . That's why node-level CPU full can be nonzero here; the system-wide CPU full line in /proc/pressure/cpu is always zero. Install metrics-server for kubectl top . The --kubelet-insecure-tls flag is needed because kind's kubelet serving certificates are self-signed; don't use it outside a local test cluster. kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/download/v0.8.0/components.yaml # See the previous warning about the --kubelet-insecure-tls flag! kubectl -n kube-system patch deployment metrics-server --type = json \\ -p &#39;[{&#34;op&#34;:&#34;add&#34;,&#34;path&#34;:&#34;/spec/template/spec/containers/0/args/-&#34;,&#34;value&#34;:&#34;--kubelet-insecure-tls&#34;}]&#39; kubectl -n kube-system rollout status deployment/metrics-server The workload , spinners.yaml . Each pod starts WORKERS busy loops on the worker node: apiVersion : apps/v1 kind : Deployment metadata : name : spinners spec : replicas : 1 selector : matchLabels : app : spinners template : metadata : labels : app : spinners spec : nodeSelector : kubernetes.io/hostname : psi-demo-worker containers : - name : spin image : busybox:1.36 env : - name : WORKERS value : &#34;2&#34; command : [ &#34;sh&#34; , &#34;-c&#34; , &#34;for i in $(seq $WORKERS); do (while :; do :; done) &amp; done; wait&#34; ] Run the three cases. After each change, wait for the rollout to finish, then about 60 seconds more, before reading kubectl top and the Summary API command from earlier, using psi-demo-worker as the node name. # Run A: 2 loops on 2 CPUs kubectl apply -f spinners.yaml kubectl rollout status deployment/spinners # Run B: 6 loops on 2 CPUs kubectl scale deployment spinners --replicas = 3 kubectl rollout status deployment/spinners # Run C: 2 loops with a 500m limit. Scale to zero and wait 5 minutes first, # so avg10 and avg60 are back near zero after run B. kubectl scale deployment spinners --replicas = 0 sleep 300 kubectl set resources deployment spinners --limits = cpu = 500m kubectl scale deployment spinners --replicas = 1 kubectl rollout status deployment/spinners To get the averaged pressure for a run: for i in $( seq 12 ) ; do kubectl get --raw /api/v1/nodes/psi-demo-worker/proxy/stats/summary \\ | jq &#39;.node.cpu.psi.some.avg10&#39; sleep 10 done | jq -s &#39;add / length&#39; This prints the mean of 12 some.avg10 readings taken about 10 seconds apart, the method used for the results above. For run C, read the throttling counters with: kubectl get --raw /api/v1/nodes/psi-demo-worker/proxy/metrics/cadvisor \\ | grep -E &#39;container_cpu_cfs_throttled_(periods|seconds)_total&#39; | grep &#39;container=&#34;spin&#34;&#39; Clean up: kind delete cluster --name psi-demo colima stop --profile psi-demo # macOS only",
+      "pub_dt": "2026-12-01T10:00:00-08:00"
+    }
+  ],
+  "meta": {
+    "run_date": "2026-12-03",
+    "total_collected": 102,
+    "total_researched": 12,
+    "total_selected": 6,
+    "distribution": {
+      "AI": 3,
+      "FinTech": 2,
+      "Java": 1,
+      "Industry": 0
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 31,
+      "PARTIAL_TEXT": 2,
+      "ABSTRACT_ONLY": 0,
+      "TITLE_ONLY": 2,
+      "INACCESSIBLE": 1
+    },
+    "source_type_counts": {
+      "infoq_cn": 2,
+      "regulator": 1,
+      "infoq": 1,
+      "cncf": 1,
+      "k8s": 1
+    },
+    "cross_verified": 2,
+    "excluded_reasons": {
+      "status_INACCESSIBLE": 1,
+      "stock_rating_noise": 2,
+      "status_TITLE_ONLY": 2,
+      "score_below_70": 2
+    },
+    "merged_duplicates": []
+  },
+  "synthesis": {
+    "highlights": [
+      "亚马逊云科技在 re:Invent 2026 期间发布了多项面向 Agent 的基础设施，包括专用 AI 芯片 Trainium3SR 及行为约束框架 Trust in Depth，反映出云服务正快速向满足自主任务执行需求演进。",
+      "欧洲央行发布数字欧元项目进展报告，计划于 2027 年下半年启动测试版试点，推动支付服务商与底层技术标准建设。"
+    ],
+    "domain_summaries": {
+      "AI": "大模型与云基础设施正在向专门服务于 AI 代理（Agent）的架构深度演进，涵盖了底层计算芯片的分阶段处理设计、数据分析的确定性与概率性双核协同、以及基于内核级沙盒与形式化验证的安全治理框架。",
+      "FinTech": "欧洲央行正式公布数字欧元项目进展并敲定 2027 年下半年试点计划，同时国内头部金融机构在数据分析智能体（Data Agent）领域通过构建确定性与概率性双核语义架构，实现了复杂归因和高准确率的生产落地。",
+      "Java": "Java 生态迎来重大版本交替，Quarkus 4.0 正式发布并将基线提升至 JDK 21 和虚拟线程，同时 JDK 28 的 Vector API 第十三次孵化已升级为 Proposed to Target。",
+      "Industry": "今日暂无值得重点关注的新进展"
+    },
+    "insights": [
+      {
+        "title": "云基础设施加速向 Agent 专属架构演进",
+        "fact": "亚马逊云科技在 re:Invent 2026 期间发布了 Trainium3SR 芯片、Amazon Context 及行为约束框架 Trust in Depth。",
+        "trend": "云厂商正从为人与传统软件服务的模式，转向全面适配 Agent 动态、连续任务执行的专用基础设施与治理框架。",
+        "impact": "企业在构建自主化智能体时，将更依赖云原生提供的底层硬件加速与独立权限拦截机制，降低真实业务受损风险。",
+        "implication": "技术建设中应逐步引入独立于模型的行为约束网关与业务上下文图谱，避免将复杂权限与语义完全交由大模型处理。",
+        "confidence": "高",
+        "evidence_titles": [
+          "云计算的客户，正在从人变成 Agent"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "Java 生态全面转向虚拟线程与高性能计算",
+        "fact": "Quarkus 4.0 GA 版本正式发布并将基线提升至 JDK 21 与虚拟线程，同时 JDK 28 的 Vector API 升级为 Proposed to Target。",
+        "trend": "现代 Java 框架正加速普及 LTS 运行环境与轻量级并发模型，并在底层向量计算支持上持续推进。",
+        "impact": "高并发企业级应用能够更原生、低成本地发挥 Project Loom 性能优势，并为未来的 AI 向量运算打下基础。",
+        "implication": "现有 Java 生产系统应加快向 JDK 21 等现代运行时迁移，全面评估并启用虚拟线程与现代配置映射机制。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "AI 代理安全底座向内核级隔离与形式化验证演进",
+        "fact": "NVIDIA 将 CNCF 沙盒项目 OpenShell 贡献给社区，利用内核级系统调用限制和形式化验证来保障 AI 代理安全。",
+        "trend": "AI 代理的安全边界正在从应用层提示词防护下沉至底层基础设施和内核级系统调用控制。",
+        "impact": "企业部署自主智能体时能够建立强隔离和不可绕过的权限边界，防范代理自我监管带来的安全风险。",
+        "implication": "在构建企业级 Agent 微服务平台时，需参考基础设施级隔离、凭证仲介和策略执行机制作为底层安全模型。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Building secure AI agent infrastructure with OpenShell"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "JDK 28 Vector API",
+        "focus": "跟进其从 Proposed to Target 到正式发布的进展及对 Project Valhalla 的依赖状态",
+        "reason": "直接影响 Java 平台在高性能计算和 AI 底层向量运算方面的能力落地",
+        "priority": "高"
+      },
+      {
+        "item": "欧洲央行数字欧元试点",
+        "focus": "跟进 2027 年下半年试点计划的落地细节、临时规则手册及底层服务平台标准",
+        "reason": "将为金融机构与支付服务提供商带来重大的底层架构与清算接口调整需求",
+        "priority": "中"
+      },
+      {
+        "item": "Kubernetes v1.36 PSI 指标",
+        "focus": "跟进 Linux Pressure Stall Information 在容器集群监控与 AI 推理服务延迟诊断中的实际应用效果",
+        "reason": "有助于建立更精准的延迟敏感型工作负载性能诊断标准",
+        "priority": "中"
+      }
+    ],
+    "notes": "无",
+    "ok": true
+  },
+  "gate_errors": []
+}
