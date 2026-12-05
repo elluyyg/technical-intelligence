@@ -201,6 +201,16 @@
         "url": "http://47.80.8.135:5230/m/SZjLVhft2VGDXWrxZerbJF"
       },
       "ts": "2026-12-05T00:35:26"
+    },
+    "TIC-D-20261206": {
+      "memo": "memos/DfZEhWaxeG544JZKdViTLZ",
+      "url": "http://47.80.8.135:5230/m/DfZEhWaxeG544JZKdViTLZ",
+      "extra": {
+        "run_date": "2026-12-06",
+        "tag": "#技术情报/2026/12/06",
+        "url": "http://47.80.8.135:5230/m/DfZEhWaxeG544JZKdViTLZ"
+      },
+      "ts": "2026-12-06T00:33:08"
     }
   }
 }
