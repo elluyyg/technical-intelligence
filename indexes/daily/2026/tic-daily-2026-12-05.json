@@ -1,0 +1,546 @@
+{
+  "tic_id": "TIC-D-20261205",
+  "run_date": "2026-12-05",
+  "tag": "#技术情报/2026/12/05",
+  "revision": null,
+  "selected": [
+    {
+      "title": "Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin",
+      "link": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement",
+      "source": "Spring 官方博客",
+      "source_kind": "spring",
+      "published_time": "2026-12-03T00:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "该情报介绍的是 Spring 官方推出的面向 Java 和 Kotlin 的强类型智能体基础框架 Spring AI Agent。",
+      "event_summary": "Spring 官方团队联合 JetBrains 推出了 Spring AI Agent 项目，为 Java 和 Kotlin 带来强类型智能体基础架构。该项目目前在 experimental 仓库孵化，计划在 2027 年 5 月发布的 Spring AI 3.0 中合并，提供强类型图工作流、虚拟线程支持以及企业级特性。",
+      "core_facts": [
+        "Spring 官方团队推出了 Spring AI Agent 项目，为 Java 和 Kotlin 带来强类型智能体基础架构，目前在 spring-projects-experimental/spring-ai-agent 孵化，计划在 2027 年 5 月发布的 Spring AI 3.0 中合并。",
+        "Spring AI Agent 引入了强类型抽象 Agent<I, O>，支持同步与异步运行方式，其输入和输出类型通常为 Java records 或 Kotlin data classes。",
+        "项目构建在 stream-source 库之上，在可用时使用底层虚拟线程，支持以命令式方式处理流而无需学习响应式编程，当虚拟线程不可用时会自动回退到平台线程池。",
+        "ModelGraphAgent 允许将智能体组装为强类型图，支持混合模型和工具调用、确定性检查以及人机交互中断，节点和Edges均具有类型安全。",
+        "企业级持久化特性通过 SessionFeature 集成 Spring AI Session 提供带压缩的会话内存，并通过 CheckpointFeature 支持在崩溃后或等待人类输入后恢复运行。"
+      ],
+      "fact_quotes": [
+        "Spring AI Agent is incubating in spring-projects-experimental/spring-ai-agent for the next few months so that we can gather your feedback. We then plan to merge it into Spring AI as part of Spring AI 3.0 to be released in May 2027.",
+        "We are introducing a new Agent<I, O> abstraction that exposes the capabilities of any kind of agent, in either a synchronous or an asynchronous way.",
+        "Spring AI Agent is the first Spring project to build on stream-source , a new library from the Spring team that supports streaming in an imperative way and uses virtual threads underneath when they are available.",
+        "As an alternative to ChatClient , ModelGraphAgent lets you compose your agent as a type-safe graph.",
+        "CheckpointFeature lets a run resume after a crash, or after waiting for a human input, with in-memory and file checkpoint stores provided out-of-the-box for now."
+      ],
+      "quote_support_ratio": 0.8,
+      "tech_analysis": [
+        "采用强类型抽象 Agent<I, O> 结合 Java records 或 Kotlin data classes，从编译期保障大模型与业务领域模型交互的类型安全，避免纯字符串传输带来的潜在类型转换错误。",
+        "底层基于 stream-source 库对虚拟线程（Virtual Threads）进行深度适配，使开发者能够用简单的命令式循环和阻塞调用来消费流事件，规避了响应式编程（Reactive Streams）的高学习曲线。",
+        "通过 ModelGraphAgent 与 GraphAgent 将智能体执行编排为有向图结构，支持并行分支、条件边、子智能体嵌套、人机中断（Human-in-the-loop）以及确定性调度策略。"
+      ],
+      "impact": [
+        "为 Java 与 Kotlin 生态提供了一个官方、标准化且具备企业级能力的 Agentic 框架，有助于推动大模型应用在企业级后端系统中的规模化落地。",
+        "标志着 Spring 团队在 Spring AI 3.0 演进中逐步将虚拟线程作为核心并发底座，对未来 Java 微服务架构中的异步流处理与高并发模型产生深远影响。"
+      ],
+      "stack_relations": [
+        "直接基于 Spring AI 2.1 模块构建，并将作为 Spring AI 3.0 的核心组成部分发布。",
+        "与 Java 虚拟线程特性紧密结合，并提供从 Source<T> 到 Reactive Streams Publisher<T> 的适配器，无缝对接现有 Reactor 体系。"
+      ],
+      "follow_ups": [
+        "观察 2027 年 5 月 Spring AI 3.0 正式发布时 Spring AI Agent 的合并进展及生产环境就绪情况。",
+        "跟进 stream-source 库在 Spring AI 3.0 中推广到全系 API 的实际演进效果。"
+      ],
+      "score": 93.0,
+      "breakdown": {
+        "R": 95,
+        "I": 90,
+        "T": 95,
+        "A": 90,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R 维度：高度契合 Spring AI、Java Agent 及企业级架构演进。I 维度：作为 Spring 官方的重大 AI 项目发布，影响整个 Java AI 生态。T 维度：发布时间为 2026 年 12 月 3 日，时效性极高。A 维度：在强类型图编排、虚拟线程流处理和企业级持久化上有极佳的技术创新。C 维度：源自 Spring 官方博客，细节详实、可验证。",
+      "dedupe_key": "Spring AI Agent type-safe agentic foundations for Java and Kotlin",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Spring 官方团队联合 JetBrains 推出了 Spring AI Agent 项目，为 Java 和 Kotlin 带来强类型智能体基础架构。该项目目前在 experimental 仓库孵化，计划在 2027 年 5 月发布的 Spring AI 3.0 中合并，提供强类型图工作流、虚拟线程支持以及企业级特性。",
+      "technical_interpretation": [
+        "采用强类型抽象 Agent<I, O> 结合 Java records 或 Kotlin data classes，从编译期保障大模型与业务领域模型交互的类型安全，避免纯字符串传输带来的潜在类型转换错误。",
+        "底层基于 stream-source 库对虚拟线程（Virtual Threads）进行深度适配，使开发者能够用简单的命令式循环和阻塞调用来消费流事件，规避了响应式编程（Reactive Streams）的高学习曲线。",
+        "通过 ModelGraphAgent 与 GraphAgent 将智能体执行编排为有向图结构，支持并行分支、条件边、子智能体嵌套、人机中断（Human-in-the-loop）以及确定性调度策略。"
+      ],
+      "impact_analysis": [
+        "为 Java 与 Kotlin 生态提供了一个官方、标准化且具备企业级能力的 Agentic 框架，有助于推动大模型应用在企业级后端系统中的规模化落地。",
+        "标志着 Spring 团队在 Spring AI 3.0 演进中逐步将虚拟线程作为核心并发底座，对未来 Java 微服务架构中的异步流处理与高并发模型产生深远影响。"
+      ],
+      "stack_correlation": [
+        "直接基于 Spring AI 2.1 模块构建，并将作为 Spring AI 3.0 的核心组成部分发布。",
+        "与 Java 虚拟线程特性紧密结合，并提供从 Source<T> 到 Reactive Streams Publisher<T> 的适配器，无缝对接现有 Reactor 体系。"
+      ],
+      "follow_up_observations": [
+        "观察 2027 年 5 月 Spring AI 3.0 正式发布时 Spring AI Agent 的合并进展及生产环境就绪情况。",
+        "跟进 stream-source 库在 Spring AI 3.0 中推广到全系 API 的实际演进效果。"
+      ],
+      "tech_tags": [
+        "Spring AI",
+        "Spring",
+        "Agent",
+        "Java"
+      ],
+      "description": "",
+      "pub_dt": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "source": "Kubernetes Blog",
+      "source_kind": "k8s",
+      "published_time": "2026-12-01T10:00:00-08:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文正文明确指出作者工作在延迟敏感的 AI 推理服务领域，探讨如何使用 Linux Pressure Stall Information 诊断 Kubernetes 资源争用。",
+      "event_summary": "Kubernetes 博客于 2026 年 12 月 1 日发布文章，探讨了如何超越传统的 CPU 利用率指标，利用自 Kubernetes v1.36 起稳定的 Linux Pressure Stall Information (PSI) 指标来诊断 Kubernetes 集群中的资源争用与 CPU 饥饿问题，并通过具体实验展示了高利用率、高压力以及容器 CPU 限制引发限流的不同场景。",
+      "core_facts": [
+        "Kubernetes 从 v1.36 版本开始通过 kubelet 稳定暴露 Linux Pressure Stall Information (PSI) 指标，作者在 kind v0.33.0 与 Kubernetes v1.36.1 环境下进行了相关实验。",
+        "实验表明，在节点 CPU 利用率相同（均为 2001m，即两个 CPU 完全忙碌）的情况下，运行两个循环的 Pod A 的 CPU 压力为 0.33%，而运行六个循环竞争两个 CPU 的 Pod B 的 CPU 压力高达 99.63%。",
+        "当为 Pod 设置 500m 的 CPU 限制且节点有空闲容量时（运行 C），节点的 some.avg10 压力平均达到 75.23%，容器指标显示其在启动后经历了 1905 次 CFS 周期限流。"
+      ],
+      "fact_quotes": [
+        "Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 . I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two CPUs.",
+        "In both runs, kubectl top showed the node using 2001m of CPU, meaning both CPUs were fully busy. But CPU pressure was 0.33% in the first run and 99.63% in the second.",
+        "Even so, the node's some.avg10 averaged 75.23% . The 500m limit capped the pod's CPU usage even though the worker had spare capacity. The two loops used up their CPU quota and were throttled. The container's throttling counter shows it was throttled in 1905 CFS periods since it started: container_cpu_cfs_throttled_periods_total{container=\"spin\",...} 1905"
+      ],
+      "quote_support_ratio": 0.667,
+      "tech_analysis": [
+        "利用 Linux 内核的 PSI (Pressure Stall Information) 指标衡量任务因等待 CPU 资源而停顿的时间，弥补了传统 CPU 利用率无法区分正常忙碌与激烈竞争的缺陷。",
+        "通过 kubelet Summary API（/api/v1/nodes/<node-name>/proxy/stats/summary）和 Prometheus 的 /metrics/cadvisor 端点（container_pressure_cpu_waiting_seconds_total）能够获取细粒度到节点、Pod 及容器级别的 PSI 信号。",
+        "结合 CFS 限制与 PSI 能够准确识别由于自身 CPU Limit 过严导致的限流现象，即使在节点整体资源有富余的情况下也能定位性能瓶颈。"
+      ],
+      "impact": [
+        "为延迟敏感型工作负载（如 AI 推理服务）提供了更精准的性能诊断维度，帮助架构师在系统吞吐量正常但延迟上升时，快速定位是否由 CPU 争用或限流引起。",
+        "推动了 Kubernetes 运维监控体系的演进，使稳定性保障团队能够建立基于 PSI 的全新告警与容量评估标准。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "跟踪 Kubernetes v1.36 及后续版本中 kubelet 暴露的 PSI 稳定指标在各类生产集群监控系统中的落地情况。",
+        "评估在 Spring AI 或大模型推理服务所在的容器节点上引入 PSI 监控以优化延迟排查流程的可行性。"
+      ],
+      "score": 80.2,
+      "breakdown": {
+        "R": 60,
+        "I": 80,
+        "T": 95,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R(60): 讨论 Kubernetes 资源诊断，与微服务架构有一定关联。I(80): 引入基于 PSI 的现代化诊断方法，对高负载系统的运维有切实价值。T(95): 发布于 2026 年 12 月，针对 Kubernetes v1.36 的最新稳定特性。A(85): 深入内核与 kubelet 监控机制，技术实现清晰。C(90): 官方 Kubernetes Blog 原文，包含详细复现步骤和数据。",
+      "dedupe_key": "using-psi-to-diagnose-kubernetes-resource-contention-v136",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Kubernetes 博客于 2026 年 12 月 1 日发布文章，探讨了如何超越传统的 CPU 利用率指标，利用自 Kubernetes v1.36 起稳定的 Linux Pressure Stall Information (PSI) 指标来诊断 Kubernetes 集群中的资源争用与 CPU 饥饿问题，并通过具体实验展示了高利用率、高压力以及容器 CPU 限制引发限流的不同场景。",
+      "technical_interpretation": [
+        "利用 Linux 内核的 PSI (Pressure Stall Information) 指标衡量任务因等待 CPU 资源而停顿的时间，弥补了传统 CPU 利用率无法区分正常忙碌与激烈竞争的缺陷。",
+        "通过 kubelet Summary API（/api/v1/nodes/<node-name>/proxy/stats/summary）和 Prometheus 的 /metrics/cadvisor 端点（container_pressure_cpu_waiting_seconds_total）能够获取细粒度到节点、Pod 及容器级别的 PSI 信号。",
+        "结合 CFS 限制与 PSI 能够准确识别由于自身 CPU Limit 过严导致的限流现象，即使在节点整体资源有富余的情况下也能定位性能瓶颈。"
+      ],
+      "impact_analysis": [
+        "为延迟敏感型工作负载（如 AI 推理服务）提供了更精准的性能诊断维度，帮助架构师在系统吞吐量正常但延迟上升时，快速定位是否由 CPU 争用或限流引起。",
+        "推动了 Kubernetes 运维监控体系的演进，使稳定性保障团队能够建立基于 PSI 的全新告警与容量评估标准。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "跟踪 Kubernetes v1.36 及后续版本中 kubelet 暴露的 PSI 稳定指标在各类生产集群监控系统中的落地情况。",
+        "评估在 Spring AI 或大模型推理服务所在的容器节点上引入 PSI 监控以优化延迟排查流程的可行性。"
+      ],
+      "tech_tags": [
+        "K8s"
+      ],
+      "description": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, but the amount of waiting can be very different. PSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 . I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two CPUs. In both runs, kubectl top showed the node using 2001m of CPU, meaning both CPUs were fully busy. But CPU pressure was 0.33% in the first run and 99.63% in the second. What CPU pressure means CPU PSI measures how much of the time at least one task was ready to run but waiting for CPU. This is reported as some . An avg10 of 25% means that, over roughly the last 10 seconds, at least one task was waiting about a quarter of the time. The kernel reports some as averages over the last 10, 60, and 300 seconds ( avg10 , avg60 , avg300 ). I use avg10 , because it reacts quickly when the workload changes. PSI also reports full , the share of time when all tasks were waiting at once; I don't use it here. The kubelet Summary API shows CPU usage and PSI together, for the node and for each pod and container: kubectl get --raw &#34;/api/v1/nodes/&lt;node-name&gt;/proxy/stats/summary&#34; \\ | jq &#39;{cores: (.node.cpu.usageNanoCores / 1e9), psi: .node.cpu.psi}&#39; Per-pod values are under .pods[].cpu.psi . If you use Prometheus, the kubelet's /metrics/cadvisor endpoint has the same signal per container, as container_pressure_cpu_waiting_seconds_total . Same utilization, different pressure For the test, I used a kind cluster on a machine with four CPUs. I gave the worker node two of them and put the control plane on the other two, so the control plane didn't compete with the test workload. The workload is a small pod that runs busy loops. Each loop keeps one CPU fully busy whenever it gets one. The appendix has the full setup. In each run, I waited 60 seconds for things to settle, then read the node's CPU pressure 12 times, 10 seconds apart. The numbers below are the average of those 12 readings. Run A: one pod, two loops. Two loops on two CPUs, so each loop has a CPU to itself. $ kubectl top nodes NAME CPU(cores) CPU(%) MEMORY(bytes) MEMORY(%) psi-demo-control-plane 53m 1% 593Mi 7% psi-demo-worker 2001m 50% 166Mi 2% The worker is using 2001m, so both of its CPUs are fully busy. CPU pressure was 0.33% . The loops almost never had to wait. Run B: three pods, six loops. Six loops now compete for the same two CPUs. Only two can run at once, so the others have to wait. $ kubectl top nodes NAME CPU(cores) CPU(%) MEMORY(bytes) MEMORY(%) psi-demo-control-plane 43m 1% 602Mi 7% psi-demo-worker 2001m 50% 183Mi 2% CPU usage is unchanged at 2001m. But CPU pressure was 99.63% : almost all the time, some loop was waiting for a CPU. Both runs show CPU(%) as 50% because Kubernetes counts all four of the machine's CPUs as the node's capacity; it doesn't know about the two-CPU restriction. Runs A and B use the same 2 cores on the worker node, but CPU pressure goes from under 1% to 99.6%. Run C uses a quarter of the node and still shows 75.2% pressure. Looking at CPU usage for the individual pods showed another part of the problem: $ kubectl top pods NAME CPU(cores) MEMORY(bytes) spinners-849c6d64c8-g2s9x 616m 0Mi spinners-849c6d64c8-ggtqh 667m 0Mi spinners-849c6d64c8-q9bvj 708m 0Mi In run A, the one pod used 1991m. In run B, each pod uses only 616m to 708m, even though each still runs two busy loops. The lower numbers don't mean the pods need less CPU. They're sharing two CPUs. Nothing in kubectl top shows the waiting, but pod-level PSI does: the three pods' CPU pressure was 69%, 99.73%, and 99.79% in the last reading. Low utilization, high pressure I also tested what happens when a workload has a CPU limit and the node has spare capacity. For run C , I went back to one pod with two loops and set its CPU limit to 500m. $ kubectl top nodes NAME CPU(cores) CPU(%) MEMORY(bytes) MEMORY(%) psi-demo-control-plane 55m 1% 608Mi 7% psi-demo-worker 517m 12% 168Mi 2% The worker used about 0.51 of its two CPUs, leaving three quarters idle; kubectl top shows 12% because Kubernetes counts four CPUs of capacity. Even so, the node's some.avg10 averaged 75.23% . The 500m limit capped the pod's CPU usage even though the worker had spare capacity. The two loops used up their CPU quota and were throttled. The container's throttling counter shows it was throttled in 1905 CFS periods since it started: container_cpu_cfs_throttled_periods_total{container=&#34;spin&#34;,...} 1905 The PSI documentation uses a CPU-limited pod as its example. Here, the throttling counter points to the pod's limit rather than competition with other workloads, so adding node capacity wouldn't reduce this pressure while the pod's CPU limit stays at 500m. Using PSI during an investigation The three runs show why I'd look at CPU pressure alongside utilization when investigating a performance problem: High utilization, low pressure (run A): the CPUs are busy, but the work fits. Utilization alone isn't a problem. High utilization, high pressure (run B): there's more runnable work than CPU. Look at what else is scheduled on the node, at CPU requests, and at placement. Pressure on a pod with spare CPU on the node (run C): the pod is probably held back by its own CPU limit. Check the throttling counters. I wouldn't pick a universal PSI threshold. A level that's normal for a batch job could be a problem for a latency-sensitive API, so I'd compare pressure against the workload's own baseline and check whether it rose with latency or queue depth. For the inference services I work on, latency can increase for different reasons: more processing within the service, waiting for CPU, or a slow call to another service. These experiments helped me understand what PSI adds. If I saw latency increasing without a clear explanation from CPU utilization, I'd check pod-level CPU pressure to see whether contention or throttling might be contributing. I'd compare that with application metrics and traces before drawing a conclusion. Appendix: reproducing the runs I ran this on kind v0.33.0 with Kubernetes v1.36.1, the release in which PSI metrics became stable. Requirements: a Linux host with cgroup v2, a kernel with PSI enabled, Docker, kind, kubectl, and jq, with at least 4 CPUs. Check cgroup v2 and PSI on the host: stat -fc %T /sys/fs/cgroup # expect: cgroup2fs cat /proc/pressure/cpu # expect: some and full lines On macOS, I used Colima , an open source tool that runs Docker Engine in a Linux VM (installable with Homebrew): colima start --profile psi-demo --runtime docker --cpu 4 --memory 8 , then run the two checks inside the VM with colima ssh --profile psi-demo -- &lt;command&gt; . Create a two-node cluster with this kind-config.yaml : kind : Cluster apiVersion : kind.x-k8s.io/v1alpha4 nodes : - role : control-plane - role : worker kind create cluster --name psi-demo --image kindest/node:v1.36.1 \\ --config kind-config.yaml --wait 180s Pin the nodes to separate CPUs. Each kind node is a Docker container, so Docker can restrict which CPUs it runs on: docker update --cpuset-cpus = &#34;0,1&#34; psi-demo-control-plane docker update --cpuset-cpus = &#34;2,3&#34; psi-demo-worker docker exec psi-demo-worker nproc # expect: 2 Because the kind worker is a container, its node-level PSI comes from that container's cgroup rather than from the host's /proc/pressure/cpu . That's why node-level CPU full can be nonzero here; the system-wide CPU full line in /proc/pressure/cpu is always zero. Install metrics-server for kubectl top . The --kubelet-insecure-tls flag is needed because kind's kubelet serving certificates are self-signed; don't use it outside a local test cluster. kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/download/v0.8.0/components.yaml # See the previous warning about the --kubelet-insecure-tls flag! kubectl -n kube-system patch deployment metrics-server --type = json \\ -p &#39;[{&#34;op&#34;:&#34;add&#34;,&#34;path&#34;:&#34;/spec/template/spec/containers/0/args/-&#34;,&#34;value&#34;:&#34;--kubelet-insecure-tls&#34;}]&#39; kubectl -n kube-system rollout status deployment/metrics-server The workload , spinners.yaml . Each pod starts WORKERS busy loops on the worker node: apiVersion : apps/v1 kind : Deployment metadata : name : spinners spec : replicas : 1 selector : matchLabels : app : spinners template : metadata : labels : app : spinners spec : nodeSelector : kubernetes.io/hostname : psi-demo-worker containers : - name : spin image : busybox:1.36 env : - name : WORKERS value : &#34;2&#34; command : [ &#34;sh&#34; , &#34;-c&#34; , &#34;for i in $(seq $WORKERS); do (while :; do :; done) &amp; done; wait&#34; ] Run the three cases. After each change, wait for the rollout to finish, then about 60 seconds more, before reading kubectl top and the Summary API command from earlier, using psi-demo-worker as the node name. # Run A: 2 loops on 2 CPUs kubectl apply -f spinners.yaml kubectl rollout status deployment/spinners # Run B: 6 loops on 2 CPUs kubectl scale deployment spinners --replicas = 3 kubectl rollout status deployment/spinners # Run C: 2 loops with a 500m limit. Scale to zero and wait 5 minutes first, # so avg10 and avg60 are back near zero after run B. kubectl scale deployment spinners --replicas = 0 sleep 300 kubectl set resources deployment spinners --limits = cpu = 500m kubectl scale deployment spinners --replicas = 1 kubectl rollout status deployment/spinners To get the averaged pressure for a run: for i in $( seq 12 ) ; do kubectl get --raw /api/v1/nodes/psi-demo-worker/proxy/stats/summary \\ | jq &#39;.node.cpu.psi.some.avg10&#39; sleep 10 done | jq -s &#39;add / length&#39; This prints the mean of 12 some.avg10 readings taken about 10 seconds apart, the method used for the results above. For run C, read the throttling counters with: kubectl get --raw /api/v1/nodes/psi-demo-worker/proxy/metrics/cadvisor \\ | grep -E &#39;container_cpu_cfs_throttled_(periods|seconds)_total&#39; | grep &#39;container=&#34;spin&#34;&#39; Clean up: kind delete cluster --name psi-demo colima stop --profile psi-demo # macOS only",
+      "pub_dt": "2026-12-01T10:00:00-08:00"
+    },
+    {
+      "title": "Quarkus 3.33.5",
+      "link": "https://github.com/quarkusio/quarkus/releases/tag/3.33.5",
+      "source": "Quarkus Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-02T08:46:39Z",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文正文详细记录了 Quarkus 3.33.5 版本的更新日志，涉及 Java 框架及相关生态组件的升级与修复。",
+      "event_summary": "quarkusio 发布了 Quarkus 3.33.5 版本，包含了完整的 changelog 与多项问题修复及依赖升级。修复内容涵盖 REST Client 连接泄漏、OIDC 令牌状态缺失导致的空指针异常、WebSockets Next 的背压问题等。同时进行了 Vert.x、Netty、Hibernate 及各大主流数据库驱动的组件升级。",
+      "core_facts": [
+        "quarkusio 发布的 3.33.5 版本中修复了 OIDC Redis TokenStateManager 在令牌状态缺失时返回 null 而不是失败、进而引发 NPE 和 HTTP 500 的问题。",
+        "版本更新中修复了当资源返回流式 REST Client 响应且调用方断开连接时，REST Client 发生的连接泄漏问题。",
+        "在依赖升级方面，该版本将 Vert.x 升级至 4.5.36，将 Netty 升级至 4.1.140.Final。"
+      ],
+      "fact_quotes": [
+        "OIDC Redis TokenStateManager returns null instead of failing when the token state is missing, leading to an NPE and HTTP 500",
+        "REST Client connection leaks when a resource returns a streamed REST Client Response and the caller disconnects (regression since 3.31)",
+        "Bump to Vert.x 4.5.36 and Netty 4.1.140.Final"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "本次更新针对底层的 Vert.x 4.5.36 和 Netty 4.1.140.Final 进行了升级，可能带来了网络 I/O 性能的优化以及底层漏洞的修补。",
+        "针对 REST Client 引入了多项连接泄漏及提前关闭响应实体的修复（如 Close REST Client response entity when client disconnects prematurely），有效解决了高并发场景下的资源未释放问题。",
+        "对 OIDC 和认证路径进行了多项边界条件的加固，例如强制在会话令牌状态不可用时进行重新认证，提升了云原生认证机制的安全性。"
+      ],
+      "impact": [
+        "采用 Quarkus 3.3x 版本的企业应用升级到 3.33.5 后，能够解决因客户端非正常断开连接引起的连接池耗尽和线程泄漏问题。",
+        "底层 Netty 与 Vert.x 的同步升级有助于提升高吞吐微服务网关和响应式 API 的运行稳定性。"
+      ],
+      "stack_relations": [
+        "虽然用户体系以 Spring Boot 为主，但该版本中涉及的 OIDC 认证、Redis 令牌状态管理、连接池管理及响应式流处理机制，对于参考现代 Java 微服务架构的高可用设计具有技术借鉴价值。"
+      ],
+      "follow_ups": [
+        "持续关注 Quarkus 3.33 后续维护版本中针对云原生组件和响应式流的稳定性改进。"
+      ],
+      "score": 77.2,
+      "breakdown": {
+        "R": 65,
+        "I": 70,
+        "T": 90,
+        "A": 75,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R：属于 Java 生态的技术版本发布，与微服务和基础框架相关；I：对使用 Quarkus 的系统具有直接的生产环境修复作用；T：发布时间为 2026 年 12 月，时效性高；A：包含了对底层网络、连接泄漏和云原生协议的深入修复；C：来源于官方 GitHub Releases，可信度极高。",
+      "dedupe_key": "quarkus-3.33.5-release",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "quarkusio 发布了 Quarkus 3.33.5 版本，包含了完整的 changelog 与多项问题修复及依赖升级。修复内容涵盖 REST Client 连接泄漏、OIDC 令牌状态缺失导致的空指针异常、WebSockets Next 的背压问题等。同时进行了 Vert.x、Netty、Hibernate 及各大主流数据库驱动的组件升级。",
+      "technical_interpretation": [
+        "本次更新针对底层的 Vert.x 4.5.36 和 Netty 4.1.140.Final 进行了升级，可能带来了网络 I/O 性能的优化以及底层漏洞的修补。",
+        "针对 REST Client 引入了多项连接泄漏及提前关闭响应实体的修复（如 Close REST Client response entity when client disconnects prematurely），有效解决了高并发场景下的资源未释放问题。",
+        "对 OIDC 和认证路径进行了多项边界条件的加固，例如强制在会话令牌状态不可用时进行重新认证，提升了云原生认证机制的安全性。"
+      ],
+      "impact_analysis": [
+        "采用 Quarkus 3.3x 版本的企业应用升级到 3.33.5 后，能够解决因客户端非正常断开连接引起的连接池耗尽和线程泄漏问题。",
+        "底层 Netty 与 Vert.x 的同步升级有助于提升高吞吐微服务网关和响应式 API 的运行稳定性。"
+      ],
+      "stack_correlation": [
+        "虽然用户体系以 Spring Boot 为主，但该版本中涉及的 OIDC 认证、Redis 令牌状态管理、连接池管理及响应式流处理机制，对于参考现代 Java 微服务架构的高可用设计具有技术借鉴价值。"
+      ],
+      "follow_up_observations": [
+        "持续关注 Quarkus 3.33 后续维护版本中针对云原生组件和响应式流的稳定性改进。"
+      ],
+      "tech_tags": [
+        "Redis",
+        "Quarkus"
+      ],
+      "description": "Complete changelog #49524 - IllegalStateException: GlobalOpenTelemetry.set has already been called #53770 - path parsed starts with a double quote (\"), and the parser expects a raw path/URI instead during Junit test on Windows machine #53792 - Use relative path for the serialized app model path #54706 - Update CycloneDX to 12.2.0 #54999 - Produce ServiceStartBuildItem for OTel #55116 - Tight loop for AbstractResteasyReactiveContext due to race condition #55169 - Changing how connection closure is handled to avoid a race condition #56165 - OIDC Redis TokenStateManager returns null instead of failing when the token state is missing, leading to an NPE and HTTP 500 #56234 - Force re-authentication when the OIDC session token state is no longer available #56359 - Check Keycloak token type on the OIDC server-less verification path #56644 - Bump org.bitbucket.b_c:jose4j from 0.9.6 to 0.9.7 #56796 - docs: Fix the dead Jose4J link in the JWT Build guide #56946 - WebSockets Next: fix stalled Multi stream on decode failure with backpressure #57020 - REST Client connection leaks when a resource returns a streamed REST Client Response and the caller disconnects (regression since 3.31) #57033 - Update CORSFilter to warn about wildcard origins in prod and allowing access to credentials #57060 - Close REST Client response entity when client disconnects prematurely #57079 - WebSockets Next: client back-pressure stalls a connection receiving fragmented messages #57108 - WebSockets Next: fix back-pressure for fragmented messages #57121 - Upgrade sshd to 2.20.0 #57170 - Fix up various Roq-incompatibilities and missing Roq-adaptations in sync site #57198 - Use mvnw instead of system mvn in Gradle tests #57212 - [3.33] Bump org.eclipse.parsson:parsson from 1.1.7 to 1.1.9 #57214 - [3.33] Update Elytron to 2.8.6 #57267 - [3.33] Bump the Oracle JDBC driver to 23.26.3.0.0 #57268 - Manage sshd-sftp #57343 - REST client: a request cancelled while it waits for a pool connection still takes the next free connection and holds it unused until read-timeout #57366 - Upgrade postgresql-jdbc to 42.7.14 #57370 - Fix REST client connection leak on cancelled queued Uni request #57414 - Build(deps): Bump org.bouncycastle:bc-jdk18on-bom from 1.86.1 to 1.86.2 #57440 - Add section about native-image-configure tool #57456 - Flyway DevUI card does not show all Datasources #57459 - Fix AgroalDataSourceUtil.activeDataSourceNames() to include named datasources #57498 - [3.33] Upgrade guava to 33.7.2-jre #57621 - [3.33] OIDC: fix periodic bearer token refresh from filesystem #57625 - Bump org.hibernate.reactive:hibernate-reactive-core from 3.2.13.Final to 3.2.15.Final in the hibernate group across 1 directory #57694 - [3.33] Update Jackson to 2.21.8 #57697 - [3.33] Bump smallrye-reactive-messaging.version from 4.33.0 to 4.33.1 #57704 - [3.33] Ensure restoring certificate to original works #57737 - [3.40] Attribute fixes and strip -emergency from branch names #57771 - Point the JWT guide at the MicroProfile JWT 2.1 specification #57784 - Register BouncyCastle ML-KEM SPIs for reflection in native mode #57808 - Fix test failure in BouncyCastleJsseITCase #57834 - Kubernetes Dev Services integration test and guide use an image that is gone from quay.io #57835 - Use the official kube-apiserver image in the Kubernetes Dev Services test and guide #57845 - [3.33] Bump MySQL to 26.7.0 #57883 - Update Brotli4J to 1.24.0 #57886 - Register BC ML-KEM reflection only when the native builder needs it #57943 - [3.33] Bump asm to 9.11.1 #57956 - Exclude banned jcl-over-slf4j transitive from managed org.apache.sshd:sshd-sftp #57984 - text/plain request body for a Short parameter results in 500 for valid values #57985 - Fix text/plain request body for Short parameters #57996 - [3.33] Upgrade mariadb-java-client to 3.5.11 #58054 - [3.33] Bump de.flapdoodle.embed:de.flapdoodle.embed.mongo from 4.24.0 to 4.33.0 #58056 - WebSockets Next: document more OOM mitigation options #58106 - [3.33] Document GraalVM 25 and the jdk-25 builder image tag #58108 - [3.33] Avoid Connector/J OpenTelemetry initialization during MySQL Dev Services startup #58125 - [3.33] Fix MongoDB Panache committing sessions after a JTA transaction timeout #58151 - [3.33] Bump to Vert.x 4.5.36 and Netty 4.1.140.Final #58153 - Native: RemoteSyncHandler ObjectInputFilter (3.33.4) makes Throwable methods reflective, breaking Jackson serialization of exceptions (MissingReflectionRegistrationError Throwable.getCause) #58157 - [3.33] Fix REST Data Panache field/getter annotation handling #58186 - [3.33] Bump the hibernate group across 1 directory with 6 updates #58193 - [3.33] Update ImmutablePathMatcher to have the root path always end with forward slash #58253 - Keep remote dev handlers out of native-image analysis #58258 - Prevent unfiltered error messages in responses from the ErrorServlet #58326 - [3.33] Upgrade to Mime4j 0.8.15 #58353 - [3.33] Upgrade commons-codec to 1.23.0 #58371 - [3.33] Break up tests in quarkus-opentelemetry-deployment into multiple runs #58372 - [3.33] reactor only workspace #58450 - [3.33] Follow Jackson's handling of deeply nested objects in Quarkus REST JSONB #58524 - [3.33] Update images #58536 - [3.33] Bump version of commons-codec to 1.23.0 in the bootstrap project #58537 - [3.33] Bump zstd-jni to 1.5.7-25 #58575 - [3.33] Fix worker thread leak on client disconnect in VertxOutputStream #58581 - [3.33] Update Hibernate to 7.2.26.Final #58631 - [3.33] Bump com.h2database:h2 from 2.4.240 to 2.5.252 #58633 - [3.33] Bump Microsoft SQL Server JDBC driver to 13.6.2 #58653 - [3.33] Don't expose entity fields as filter query params for Spring Data REST",
+      "pub_dt": "2026-12-02T08:47:04+00:00"
+    },
+    {
+      "title": "Quarkus 3.40.2",
+      "link": "https://github.com/quarkusio/quarkus/releases/tag/3.40.2",
+      "source": "Quarkus Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-02T08:53:37Z",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文正文详细记录了 Quarkus 3.40.2 版本发布的完整更新日志，涉及 Java 框架及相关生态组件的修复与升级。",
+      "event_summary": "Quarkus 发布了 3.40.2 版本，完成了多项问题修复和组件升级。其中包括修复了 Confluent schema registry URL 设置、ArC 装饰器及客户端代理生成、RESTEasy Reactive 错误响应码等多处缺陷，并更新了 Jackson、Hibernate Reactive、Vert.x 及 Netty 等核心依赖。",
+      "core_facts": [
+        "Quarkus发布了3.40.2版本，在其changelog中包含了针对quarkus-confluent-registry-avro、ArC、Dev UI、OpenTelemetry、REST Client等组件的大量修复和改进。",
+        "版本更新中包含多项依赖版本的升级与调整，例如将Jackson降级或更新至2.21.8、将Hibernate Reactive从3.42.Final提升至3.4.4.Final、将Vert.x更新至4.5.35以及Netty更新至4.1.139.Final等。",
+        "修复了多处API错误状态码返回不当的问题，例如将RESTEasy Reactive multipart解析器和Reactive Routes中格式错误的请求体（如畸形JSON或表单）由500错误调整为返回400错误。"
+      ],
+      "fact_quotes": [
+        "quarkusio/quarkus released 3.40.2 (tag 3.40.2)",
+        "[3.40] Update Vert.x to 4.5.35 and Netty to 4.1.139.Final",
+        "Return 400 for malformed multipart body instead of 500 (RESTEasy Reactive)"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "此次版本更新通过对 ArC 容器中客户端代理（client proxies）并发创建的限制以及多重接口装饰方法的修复，解决了潜在的 StackOverflowError 与多实例注入不一致问题。",
+        "在 Web 异常处理与输入验证方面，框架优化了 RESTEasy Reactive 和 Reactive Routes 的错误处理机制，使畸形请求体能够正确返回 400 状态码而非通用的 500 异常，提升了 API 的健壮性与标准符合度。"
+      ],
+      "impact": [
+        "使用 Quarkus 框架构建微服务和云原生应用的团队可以通过升级到 3.40.2 版本来规避前序版本中出现的内存泄漏、容器启动失败及错误状态码返回不规范等线上隐患。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "建议关注后续 Quarkus 3.40 维护分支的其他小版本迭代，验证相关依赖升级（如 Netty、Vert.x、Hibernate Reactive）在长期高并发压测中的稳定性。"
+      ],
+      "score": 77.0,
+      "breakdown": {
+        "R": 60,
+        "I": 70,
+        "T": 95,
+        "A": 75,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R：属于 Java 生态的 Quarkus 框架，与用户的 Spring 体系无直接架构重合但同属主流 Java 技术栈。I：版本更新修复了多处关键缺陷并升级了重要基础依赖，对采用该框架的系统有直接影响。T：发布时间为 2026 年 12 月，时效性极高。A：包含 ArC 依赖注入、Reactive 错误处理优化等工程实践价值高的修复。C：来源为 GitHub 官方 Release 页面，信息完全可核验。",
+      "dedupe_key": "Quarkus release 3.40.2",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Quarkus 发布了 3.40.2 版本，完成了多项问题修复和组件升级。其中包括修复了 Confluent schema registry URL 设置、ArC 装饰器及客户端代理生成、RESTEasy Reactive 错误响应码等多处缺陷，并更新了 Jackson、Hibernate Reactive、Vert.x 及 Netty 等核心依赖。",
+      "technical_interpretation": [
+        "此次版本更新通过对 ArC 容器中客户端代理（client proxies）并发创建的限制以及多重接口装饰方法的修复，解决了潜在的 StackOverflowError 与多实例注入不一致问题。",
+        "在 Web 异常处理与输入验证方面，框架优化了 RESTEasy Reactive 和 Reactive Routes 的错误处理机制，使畸形请求体能够正确返回 400 状态码而非通用的 500 异常，提升了 API 的健壮性与标准符合度。"
+      ],
+      "impact_analysis": [
+        "使用 Quarkus 框架构建微服务和云原生应用的团队可以通过升级到 3.40.2 版本来规避前序版本中出现的内存泄漏、容器启动失败及错误状态码返回不规范等线上隐患。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "建议关注后续 Quarkus 3.40 维护分支的其他小版本迭代，验证相关依赖升级（如 Netty、Vert.x、Hibernate Reactive）在长期高并发压测中的稳定性。"
+      ],
+      "tech_tags": [
+        "Quarkus"
+      ],
+      "description": "Complete changelog #55129 - [quarkus-confluent-registry-avro] 3.37.0 regression: startup fails with apicurio.registry.url required even when devservices disabled #55153 - Fix dev mode startup when only Confluent schema registry URL is set #56219 - Make protobuf-java a compile dependency for Pulsar extension #56352 - OTel: Wrap the shared executor so that OTel shutdown does not take an extra 5 seconds to terminate #56443 - Avoid unnecessary reloads due to using array based values in meta-annotations for QuarkusTestResource #56608 - ArC: @Decorator applied to a self-invocation of a decorated interface method ( StackOverflowError regression since 3.35.0) #56741 - Fix StackOverflowError in ArC when a decorated method is declared by multiple interfaces #56840 - Update various bad links in javadoc and bad references to javadoc #56916 - Break up tests in quarkus-opentelemetry-deployment into multiple runs #56963 - @TestHTTPEndpoint and @TestHTTPResource ignore custom port when using quarkus-amazon-lambda-http #56968 - [3.40] Downgrade Jackson to 2.21.7 to align with Jackson LTS #56983 - Dev UI buttons not clickable #56993 - Bump quarkus-documentation-rag-maven-plugin to 0.0.8 #56994 - Navigate when a Dev UI sub-menu tab is selected outside its link #56995 - Fix the Dev UI routes page failing when a sub-router is mounted #57009 - Warn about static resource shadowing of JAX-RS resources #57011 - [3.40] Separate ValueRegistry names when registering Vertx HTTP and Amazon Lambda local base uri - #56947 #57062 - Create Semeru SCC when quarkus.package.jar.aot.phase is auto or absent and the JVM is Semeru #57063 - Redis client: &lt;default&gt; client is created twice when RedisDataSource is injected (\"Gauge redis.pool.queue.size has been already registered\") #57072 - Create the Redis client only once per client name #57089 - OIDC protected resource metadata response has no Content-Type #57094 - Set Content-Type on OIDC protected resource metadata response #57103 - Fix incorrect references and typos in documentation #57106 - [3.40] Check groupId when detecting Jackson 2 core in Undertow #57134 - [3.40] WebSockets Next: correct close reason when connection is closed abruptly #57155 - [3.40] Fix some anchors in security-webauthn.adoc #57158 - [3.40] Bump Hibernate Reactive from 3.4.2.Final to 3.4.4.Final #57211 - Update Elytron to 2.9.4 #57238 - Testing infinite SSE endpoints hang #57256 - [3.40] Update Vert.x to 4.5.35 and Netty to 4.1.139.Final #57257 - MongoDB with Panache: multi-field PanacheQL update ( a = ?1 and b = ?2 ) fails since 3.37 because and is bound as $and inside $set #57259 - [3.40] Upgrade snappy-java to 1.1.10.11 #57262 - Fix multi-field PanacheQL updates in MongoDB with Panache #57265 - [3.40] Bump the Oracle JDBC driver to 23.26.3.0.0 #57269 - Fix incorrect references and typos in kafka guide #57282 - Bump org.bouncycastle:bctls-fips from 2.1.24 to 2.1.25 #57316 - [3.40] Bump at.yawk.lz4:lz4-java from 1.11.1 to 1.11.4 in /bom/application #57344 - ArC can create two client proxies for one bean during start-up, and QuarkusMock then reaches only one of them #57346 - RESTEasy Reactive multipart parser: malformed body throws message-less RuntimeException (500 instead of 400); boundary state machine AIOOBE in ParseState.entity #57348 - Prevent concurrent creation of multiple client proxies in ArC #57356 - Fix NPE in Undertow exception handling when a 500 error page is mapped #57363 - Return 400 for malformed multipart body instead of 500 (RESTEasy Reactive) #57381 - Maven 3.10.0 breaks workspace bootstrap when the platform version is supplied on the command line #57385 - Correct the Ansible JDK default and the Jib working directory note #57418 - [3.40] Update to Hibernate Validator 9.1.5.Final #57441 - Quarkus 3.40 - QuarkusTestProfile - disableApplicationLifecycleObservers is ignored #57455 - Honor custom test port for @TestHTTPResource with Amazon Lambda HTTP #57463 - Honor QuarkusTestProfile#disableApplicationLifecycleObservers #57464 - Classloader Leak: Array-valued test resource meta-annotations create a separate application/classloader per test class #57465 - Classloader Leak: Fix reload group identifier for array-valued test resource annotations #57493 - [3.40] Upgrade guava to 33.7.2-jre #57504 - Fix typo in OIDC logout URL parameter name #57542 - [3.40] Security fixes #57559 - Make sure interpolation of user and system properties is enabled for local POMs #57572 - OIDC web-app: an empty session cookie counts as a session, and deleted cookies get Expires=&lt;now&gt; , so a quick re-sign-in loops in Linux WebKit #57578 - OIDC: treat empty session cookies as missing cookies #57601 - Quarkus Maven packages are without licenses #57602 - NullPointerException in WebXmlParsingBuildStep when web-fragment.xml conflicts with existing mime mapping #57603 - Fix NPE in Undertow when a web-fragment.xml conflicts with existing web metadata #57607 - Align manifest entries between jar and source jar #57646 - Qute: An empty CDATA section {||} used to parse and now fails in 3.40 #57648 - Qute: fix parsing of empty unparsed character data {||} #57693 - [3.40] Update Jackson to 2.21.8 #57778 - Fix errors in the web endpoint authorization guide #57785 - Closing a REST Client twice logs \"Error running RestClientClosingTask\" #57786 - Skip the REST Client closing tasks when the client is already closed #57824 - Reactive Routes: malformed JSON in a @Body parameter results in 500 instead of 400 #57826 - Return 400 for malformed JSON in reactive route @Body parameters #57827 - Malformed application/x-www-form-urlencoded and multipart/form-data request bodies result in 500 instead of 400 #57828 - Reactive Routes: invalid value for a converted @Param results in 500 instead of 400 #57829 - Return 400 for malformed form-urlencoded and multipart bodies #57830 - Return 400 for invalid reactive route parameter values #57838 - REST Client: generated $$CDIWrapper for a generic @RegisterRestClient interface keeps undeclared type variables in its method signatures, breaking Hibernate Validator at boot #57844 - [3.40] Bump MySQL to 26.7.0 #57873 - Native container build fails as root with rootful Podman since 3.37 (conflicting --uidmap) #57879 - [3.40] Fix clearedContext in OpenTelemetryMpContextPropagationProvider #57889 - Avoid NPE when generics used on @RegisterRestClient interfaces #57916 - Fix native container build as root with rootful Podman #57944 - [3.40] Bump asm to 9.11.1 #57973 - [3.40] Bump log4j version to 2.26.1 #57988 - JDBC Dev Services ignore quarkus.devservices.timeout: MySQL container always gives up after 120 s (and retries 3 times) #57990 - Apply quarkus.devservices.timeout to the JDBC wait of MySQL, MariaDB and MSSQL Dev Services #57992 - Correct @Transactional execution model documentation for 3.35+ #57995 - Upgrade mariadb-java-client to 3.5.11 #57997 - Redis pub/sub subscription leaks its connection when UNSUBSCRIBE fails #57998 - Release the Redis pub/sub connection when UNSUBSCRIBE fails #58008 - Bump Keycloak version to 26.8.1 #58048 - Document that the REST Assured logging on failure blocks tests of endless responses #58055 - [3.40] Bump kafka.version from 4.2.1 to 4.2.2 #58067 - [3.40] Bump to Vert.x 4.5.36 and Netty 4.1.140.Final #58096 - [3.40] Bump de.flapdoodle.embed:de.flapdoodle.embed.mongo from 4.24.0 to 4.33.0 #58099 - [3.40] CI fixes #58109 - [3.40] Avoid Connector/J OpenTelemetry initialization during MySQL Dev Services startup #58146 - [3.40] Document GraalVM 25 and the jdk-25 builder image tag #58158 - [3.40] Fix REST Data Panache field/getter annotation handling #58192 - [3.40] Update ImmutablePathMatcher to have the root path always end with forward slash #58197 - Qute message bundles: localized bundle class not recognized as an application class when _ also occurs in the package name (NoClassDefFoundError in dev mode / @QuarkusTest #58199 - Qute: fix message bundle class lookup when the package name contains the locale suffix #58235 - Mask JWT bearer grant assertion and token exchange subject token in debug logs #58236 - [3.40] Bump zstd-jni to 1.5.7-25 #58257 - [3.40] Clear Hibernate Reactive session caches on shutdown #58262 - [3.40] SmallRye GraphQL 2.18.6 #58310 - [3.40] SmallRye Fault Tolerance: update to 6.11.5 #58325 - [3.40] Upgrade to Mime4j 0.8.15 #58351 - [3.40] Upgrade commons-codec to 1.23.0 #58356 - [3.40] CI fixes #58361 - [3.40] Make config mapping bytecode generation reproducible (3.40) #58446 - Dev UI: \"Build step\" column header on the Build items page is never translated #58447 - Use the existing translation for the Build step header in Dev UI #58451 - [3.40] Follow Jackson's handling of deeply nested objects in Quarkus REST JSONB #58453 - RestClient: stack overflow when logging multipart response #58454 - RestClient: fix stack overflow when logging multipart response #58483 - Keep Kotlin compiler plugin options in Maven dev mode #58488 - Dev UI: two French translation files (Info fr-CA, Liquibase fr-BE) have syntax errors and cannot be loaded #58489 - Fix syntax errors in two French Dev UI translation files #58490 - [3.40] Deprecate quarkus.hibernate-orm.log-session-metrics property #58525 - [3.40] Update images #58533 - [3.40] WebSockets Next: fix NPE during security identity update #58535 - [3.40] Bump version of commons-codec to 1.23.0 in the bootstrap project #58580 - [3.40] Upgrade to Hibernate 7.4.17.Final #58630 - [3.40] Bump com.h2database:h2 from 2.4.240 to 2.5.252 #58632 - [3.40] Bump Microsoft SQL Server JDBC driver to 13.6.2 #58652 - [3.40] Don't expose entity fields as filter query params for Spring Data REST #58720 - [3.40] More ci fixes",
+      "pub_dt": "2026-12-02T08:54:05+00:00"
+    },
+    {
+      "title": "CRI-O ended support for container-level restore",
+      "link": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+      "source": "CNCF Blog",
+      "source_kind": "cncf",
+      "published_time": "2026-12-04T12:30:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Industry",
+      "domain_reason": "原文讲述的是容器运行时 CRI-O 终止支持容器级恢复（container-level restore）的安全决策与后续 Pod 级恢复规划，属于云原生底层基础设施技术范畴。",
+      "event_summary": "CRI-O 维护团队宣布在所有受支持的版本中正式终止对容器级恢复（container-level restore）的支持，原因是现有的集成路径无法强制要求可信的检查点输入以及目的地安全策略。同时，容器检查点创建功能仍然保持支持，团队正致力于未来开发具有明确授权和安全边界的 Pod 级检查点和恢复功能。",
+      "core_facts": [
+        "Container-level restore is unsupported across all supported CRI-O versions. It resumes an individual container from saved process state, but the existing path cannot enforce trusted-only checkpoint input or the destination’s security policy. Checkpoint creation remains supported.",
+        "CRI-O’s [ crio.checkpoint_restore ] configuration section contains a setting named container_level_enabled . It controls whether checkpoint creation and container-level restore are enabled. The configuration reference defines three possible values: “ checkpoint_only ” (default) , “ checkpoint_restore ”",
+        "The setting and its “ checkpoint_only ” default were introduced in CRI-O 1.35.9 , 1.36.6 , and 1.37.0 , and is included in subsequent patch releases within those branches.",
+        "We are working toward Pod-level checkpoint and restore, aligned with Kubernetes’ workload model. The upstream effort is tracked in KEP-5823 ."
+      ],
+      "fact_quotes": [
+        "Container-level restore is unsupported across all supported CRI-O versions. It resumes an individual container from saved process state, but the existing path cannot enforce trusted-only checkpoint input or the destination&#8217;s security policy. Checkpoint creation remains supported.",
+        "CRI-O&#8217;s [ crio.checkpoint_restore ] configuration section contains a setting named container_level_enabled . It controls whether checkpoint creation and container-level restore are enabled. The configuration reference defines three possible values:\n&#8220; checkpoint_only &#8221; (default)\n&#8220; checkpoint_restore &#8220;",
+        "The setting and its &#8220; checkpoint_only &#8221; default were introduced in CRI-O 1.35.9 , 1.36.6 , and 1.37.0 , and is included in subsequent patch releases within those branches.",
+        "We are working toward Pod-level checkpoint and restore , with explicit authorization and security boundaries."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "CRI-O 采用 CRIU（Checkpoint/Restore In Userspace）来实现将运行中的容器状态（包括进程内存、寄存器、打开的资源及安全属性）捕获到检查点存档中，并通过常规容器创建路径恢复。由于恢复时会重建凭据、Linux capabilities 和 seccomp 状态，导致目标容器可能绕过预期的安全上下文限制。",
+        "CRIU 的安全模型明确假设输入的检查点数据是经过验证且可信的，但 CRI-O 现有的容器级集成路径无法验证检查点来源以及验证其是否被篡改，无法在目的地强制执行信任边界，从而被迫废弃容器级恢复。",
+        "最新版本引入了 container_level_enabled 设置并默认设为 checkpoint_only，从配置层面彻底禁用了恢复路径，阻断了通过容器级恢复引发的安全上下文绕过等漏洞。"
+      ],
+      "impact": [
+        "对于依赖 Kubernetes 及 CRI-O 作为底层容器运行时的技术栈和企业，需要排查生产环境中的检查点与恢复配置，防止非预期的容器级恢复带来权限提升或安全上下文绕过风险。",
+        "由于 CRI-O 终止了容器级恢复支持，安全漏洞的报告范围进行了收敛：局限于不受支持的容器级恢复功能的独立问题不再被视为 CRI-O 漏洞，迫使上层运维和安全人员更加关注整体信任链管理。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "观察后续版本中 KEP-5823（Pod 级检查点和恢复的推进情况）的实现进展与落地时间表。",
+        "验证各节点上 running daemon 的配置状态，确保 crio status config 输出中 container_level_enabled 符合 checkpoint_only 的安全默认值。"
+      ],
+      "score": 75.5,
+      "breakdown": {
+        "R": 50,
+        "I": 75,
+        "T": 90,
+        "A": 80,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R: 属于云原生底层容器运行时（CRI-O）变更，与金融架构师的 Java 微服务应用层技术栈关联度一般；I: 涉及容器安全架构和 Kubernetes 核心运行时的重大策略调整，对集群安全有实质影响；T: 发布于 2026 年 12 月 4 日，时效性极高；A: 深入剖析了容器检查点、恢复机制、CRIU 安全边界与策略实施的技术细节；C: 来源于 CNCF 官方博客（CRI-O Maintainer 撰写），内容权威、事实可核验。",
+      "dedupe_key": "CRI-O ended support for container-level restore",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "CRI-O 维护团队宣布在所有受支持的版本中正式终止对容器级恢复（container-level restore）的支持，原因是现有的集成路径无法强制要求可信的检查点输入以及目的地安全策略。同时，容器检查点创建功能仍然保持支持，团队正致力于未来开发具有明确授权和安全边界的 Pod 级检查点和恢复功能。",
+      "technical_interpretation": [
+        "CRI-O 采用 CRIU（Checkpoint/Restore In Userspace）来实现将运行中的容器状态（包括进程内存、寄存器、打开的资源及安全属性）捕获到检查点存档中，并通过常规容器创建路径恢复。由于恢复时会重建凭据、Linux capabilities 和 seccomp 状态，导致目标容器可能绕过预期的安全上下文限制。",
+        "CRIU 的安全模型明确假设输入的检查点数据是经过验证且可信的，但 CRI-O 现有的容器级集成路径无法验证检查点来源以及验证其是否被篡改，无法在目的地强制执行信任边界，从而被迫废弃容器级恢复。",
+        "最新版本引入了 container_level_enabled 设置并默认设为 checkpoint_only，从配置层面彻底禁用了恢复路径，阻断了通过容器级恢复引发的安全上下文绕过等漏洞。"
+      ],
+      "impact_analysis": [
+        "对于依赖 Kubernetes 及 CRI-O 作为底层容器运行时的技术栈和企业，需要排查生产环境中的检查点与恢复配置，防止非预期的容器级恢复带来权限提升或安全上下文绕过风险。",
+        "由于 CRI-O 终止了容器级恢复支持，安全漏洞的报告范围进行了收敛：局限于不受支持的容器级恢复功能的独立问题不再被视为 CRI-O 漏洞，迫使上层运维和安全人员更加关注整体信任链管理。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "观察后续版本中 KEP-5823（Pod 级检查点和恢复的推进情况）的实现进展与落地时间表。",
+        "验证各节点上 running daemon 的配置状态，确保 crio status config 输出中 container_level_enabled 符合 checkpoint_only 的安全默认值。"
+      ],
+      "tech_tags": [
+        "K8s"
+      ],
+      "description": "TL;DR Background: Checkpoint and restore in CRI-O CRI-O is a container runtime that Kubernetes uses to run containers on each node. Normally, starting a container launches its application from the beginning. With container-level restore enabled, CRI-O...",
+      "pub_dt": "2026-12-04T12:30:00+00:00"
+    },
+    {
+      "title": "OpenAI Agents SDK v1.0.0-alpha.4",
+      "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+      "source": "OpenAI Agents SDK Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-04T03:46:21Z",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文介绍了 OpenAI Agents SDK v1.0.0-alpha.4 版本的发布、API 变更、Agent 运行时与工具集成能力。",
+      "event_summary": "OpenAI 官方发布了 OpenAI Agents SDK v1.0.0-alpha.4 版本。该版本引入了自定义指令替代默认 Codex 提示词、JSON Schema 终态答案校验、Redis 会话检查点存储及 OpenTelemetry 链路追踪等更新。",
+      "core_facts": [
+        "OpenAI 发布了 OpenAI Agents SDK v1.0.0-alpha.4 版本，更新了包括自定义指令、提示词模式设置在内的多项功能。",
+        "新版本支持在返回给调用方之前使用 JSON Schema 校验最终答案，并允许通过 Redis 存储会话检查点、使用 OpenTelemetry 追踪流。",
+        "在升级指南中，官方建议将废弃的 Codex Runner 调用替换为 agent.run()，将 RealtimeRunner 替换为 agent.start()。"
+      ],
+      "fact_quotes": [
+        "openai/openai-agents-python released OpenAI Agents SDK v1.0.0-alpha.4 (tag v1.0.0-alpha.4)",
+        "Validate final answers against JSON Schema before returning them to callers.",
+        "Replace deprecated Codex Runner calls with agent.run(). Omit the deprecated Agent.name."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "通过在返回结果前引入 JSON Schema 校验，强化了大模型输出结构化数据的可靠性，可有效减少因格式错误引发的下游解析异常。",
+        "支持将会话检查点持久化至 Redis 并结合 OpenTelemetry 进行流式链路追踪，这提升了分布式环境下多轮对话状态管理的可用性与可观测性。",
+        "采用基于 Python 编译 Wheel 包的分发形式并集成 Codex 运行时，降低了本地部署和依赖环境的配置复杂度。"
+      ],
+      "impact": [
+        "为开发基于大模型的复杂 Agent 应用提供了更规范的 SDK 抽象，推动应用层对模型输出校验和分布式会话持久化的标准化实践。",
+        "通过引入 A2A 客户端以及对模型间调用、MCP 服务器连接的支持，促进了多 Agent 协作生态的发展。"
+      ],
+      "stack_relations": [
+        "虽然当前情报聚焦于 Python 平台的 OpenAI Agents SDK，但其中涉及的 Agent 编排、MCP 服务器连接以及 A2A 客户端通信模式，可为 Java 技术体系中的 Spring AI 或 Agent 微服务架构设计提供架构参考。"
+      ],
+      "follow_ups": [
+        "观察 OpenAI Agents SDK 后续向稳定版（v1.0.0 GA）演进的过程，重点关注其 API 稳定性和企业级特性。",
+        "跟进基于 A2A 协议及 MCP 服务器连接的跨语言生态演进，评估其在 Java 智能体架构中的对接可行性。"
+      ],
+      "score": 75.5,
+      "breakdown": {
+        "R": 50,
+        "I": 75,
+        "T": 90,
+        "A": 80,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R 分数 50：属于 AI 领域的大模型 SDK 更新，与 Java 体系仅在架构设计思路上有参考价值；I 分数 75：作为官方 Agent SDK 的重要 Alpha 版本，对 AI 应用架构有实质影响；T 分数 90：发布时间为 2026 年 12 月的最新 Release；A 分数 80：包含 JSON Schema 校验、Redis 状态持久化和 OpenTelemetry 追踪等现代化设计；C 分数 95：来源于 GitHub 官方 Release 页面，事实高度可信。",
+      "dedupe_key": "OpenAI Agents SDK v1.0.0-alpha.4 released",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "OpenAI 官方发布了 OpenAI Agents SDK v1.0.0-alpha.4 版本。该版本引入了自定义指令替代默认 Codex 提示词、JSON Schema 终态答案校验、Redis 会话检查点存储及 OpenTelemetry 链路追踪等更新。",
+      "technical_interpretation": [
+        "通过在返回结果前引入 JSON Schema 校验，强化了大模型输出结构化数据的可靠性，可有效减少因格式错误引发的下游解析异常。",
+        "支持将会话检查点持久化至 Redis 并结合 OpenTelemetry 进行流式链路追踪，这提升了分布式环境下多轮对话状态管理的可用性与可观测性。",
+        "采用基于 Python 编译 Wheel 包的分发形式并集成 Codex 运行时，降低了本地部署和依赖环境的配置复杂度。"
+      ],
+      "impact_analysis": [
+        "为开发基于大模型的复杂 Agent 应用提供了更规范的 SDK 抽象，推动应用层对模型输出校验和分布式会话持久化的标准化实践。",
+        "通过引入 A2A 客户端以及对模型间调用、MCP 服务器连接的支持，促进了多 Agent 协作生态的发展。"
+      ],
+      "stack_correlation": [
+        "虽然当前情报聚焦于 Python 平台的 OpenAI Agents SDK，但其中涉及的 Agent 编排、MCP 服务器连接以及 A2A 客户端通信模式，可为 Java 技术体系中的 Spring AI 或 Agent 微服务架构设计提供架构参考。"
+      ],
+      "follow_up_observations": [
+        "观察 OpenAI Agents SDK 后续向稳定版（v1.0.0 GA）演进的过程，重点关注其 API 稳定性和企业级特性。",
+        "跟进基于 A2A 协议及 MCP 服务器连接的跨语言生态演进，评估其在 Java 智能体架构中的对接可行性。"
+      ],
+      "tech_tags": [
+        "Agent",
+        "Redis"
+      ],
+      "description": "OpenAI Agents SDK v1.0.0-alpha.4 Custom instructions now replace the Codex base prompt when supplied to Agent . When you omit instructions, the default prompt stays in place. Set instructions_mode=\"codex\" to append your instructions to the base prompt as in alpha.3. Highlights Validate final answers against JSON Schema before returning them to callers. Apply tool policies and defer individual function definitions. Let Codex recover from invalid arguments in the same turn for decorated functions without approval or an input transform. Connect MCP servers, including stdio servers running in sandboxes. Call another agent as a tool. Use the A2A client to contact approved endpoints and continue tasks that need more input. Store session checkpoints in Redis, filter conversation snapshots before storage, and trace streams with OpenTelemetry. Test offline with scripted Responses API replies and explore new sandbox examples. Upgrade Replace deprecated Codex Runner calls with agent.run() . Omit the deprecated Agent.name . Replace RealtimeRunner with agent.start() . Upgrade all workers sharing a SQLite session database together. For v0 applications, keep the Python loop by moving most agents imports to openai_agents.classic . Move Realtime imports to openai_agents.realtime . See the v1 import mapping . Install Install the compiled GitHub release wheel for your platform. The wheels support standard 64-bit CPython 3.10-3.14 and include the Codex runtime. No Rust toolchain is needed. Use a virtual environment. Keep v0 in a separate environment because both versions use the openai-agents package name. Choose your platform below. pip verifies the SHA-256 digest. Linux x86-64 (glibc 2.28 or newer) python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-manylinux_2_28_x86_64.whl#sha256=d2a45e49bae501d10a196b812ae3ba2b252be384e3e60891b9c51158fb7017e9 \" Linux ARM64 (glibc 2.28 or newer) python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-manylinux_2_28_aarch64.whl#sha256=dd4589c1ebac43b76d4f85036725092fa153788fce28c5b993a26f46cf94014d \" macOS 11 or newer on Apple Silicon python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-macosx_11_0_arm64.whl#sha256=f70e1696a01c83a8082e8e3fed676022005681e6d1987e3d18a9fe77baf6dd6e \" Windows x64 python - m pip install -- only - binary = :all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-win_amd64.whl#sha256=1295f9d12af5fbb447b6e71757a71a38513c7e8e6591a9336c00f32388d270b0 \" Check the installation offline. This check is unbilled and requires no API key. python -I -m openai_agents.codex Expect Codex runtime version 0.172.0 . Run a history tutor Set OPENAI_API_KEY to your OpenAI API key and OPENAI_MODEL to a Codex-compatible model available to your project. Save this as tutor.py . import asyncio import os from openai_agents import Agent async def main (): agent = Agent ( model = os . environ [ \"OPENAI_MODEL\" ], instructions = \"Answer history questions clearly.\" , ) prompt = \"When did the Western Roman Empire fall?\" result = await agent . run ( prompt ) print ( result . output_text ) asyncio . run ( main ()) Run the tutor to make a billable OpenAI Responses API request. python tutor.py Expect an answer mentioning 476 CE. Release details Full changelog Wheel build",
+      "pub_dt": "2026-12-04T03:46:21+00:00"
+    }
+  ],
+  "meta": {
+    "run_date": "2026-12-05",
+    "total_collected": 105,
+    "total_researched": 12,
+    "total_selected": 6,
+    "distribution": {
+      "AI": 2,
+      "FinTech": 0,
+      "Java": 3,
+      "Industry": 1
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 23,
+      "PARTIAL_TEXT": 3,
+      "ABSTRACT_ONLY": 0,
+      "TITLE_ONLY": 3,
+      "INACCESSIBLE": 7
+    },
+    "source_type_counts": {
+      "spring": 1,
+      "k8s": 1,
+      "github": 3,
+      "cncf": 1
+    },
+    "cross_verified": 0,
+    "excluded_reasons": {
+      "status_INACCESSIBLE": 7,
+      "stock_rating_noise": 2,
+      "status_TITLE_ONLY": 3,
+      "score_below_70": 3
+    },
+    "merged_duplicates": []
+  },
+  "synthesis": {
+    "highlights": [
+      "Spring 官方联合 JetBrains 推出了 Spring AI Agent 项目，引入强类型智能体基础架构并计划在 Spring AI 3.0 中合并，相关内容可见于 Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin。",
+      "Kubernetes 博客探讨了利用自 v1.36 起稳定的 Linux PSI 指标诊断集群资源争用的方法，相关细节参见 Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention。",
+      "CRI-O 维护团队宣布正式终止对容器级恢复的支持，并在配置中默认引入 checkpoint_only，相关通告见于 CRI-O ended support for container-level restore。"
+    ],
+    "domain_summaries": {
+      "AI": "OpenAI 发布了 Agents SDK v1.0.0-alpha.4，引入了 JSON Schema 终态答案校验、Redis 会话检查点与 OpenTelemetry 链路追踪；同时 Kubernetes 社区探讨了利用 PSI 指标来精确诊断延迟敏感工作负载（如 AI 推理）的 CPU 争用问题。",
+      "FinTech": "今日暂无值得重点关注的新进展",
+      "Java": "Spring 官方推出 Spring AI Agent 项目以提供强类型智能体基础架构；Quarkus 发布 3.33.5 和 3.40.2 两个版本，修复了 REST Client 连接泄漏、OIDC 令牌状态异常以及畸形请求体返回码等问题。",
+      "Industry": "CRI-O 团队因无法在恢复路径中强制执行可信的输入与目的地安全策略，宣布在所有受支持的版本中正式终止对容器级恢复的支持。"
+    },
+    "insights": [
+      {
+        "title": "Spring AI 引入强类型与虚拟线程",
+        "fact": "根据 Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin 情报，Spring AI Agent 项目引入了强类型抽象 Agent<I, O>，并基于 stream-source 库深度适配虚拟线程。",
+        "trend": "Java 智能体框架正朝着强类型编译期校验和底层虚拟线程适配的方向演进。",
+        "impact": "有助于降低开发者使用响应式编程的学习曲线，推动大模型应用在企业级后端系统中的规模化落地。",
+        "implication": "在构建后端大模型应用时，可评估采用强类型记录和虚拟线程来提升代码的可维护性与并发性能。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "Kubernetes 引入 PSI 诊断资源争用",
+        "fact": "根据 Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention 情报，Kubernetes 从 v1.36 版本开始通过 kubelet 稳定暴露 Linux Pressure Stall Information 指标。",
+        "trend": "基础设施监控正从传统的 CPU 利用率指标向能反映任务停顿时间的 PSI 指标演进。",
+        "impact": "能够为延迟敏感型工作负载（如 AI 推理服务）提供更精准的性能诊断与容量评估标准。",
+        "implication": "在生产环境中监控延迟敏感服务时，可引入 PSI 指标来定位 CPU 争用与容器限流瓶颈。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "CRI-O 终止容器级恢复支持",
+        "fact": "根据 CRI-O ended support for container-level restore 情报，CRI-O 维护团队在所有受支持的版本中正式终止了对容器级恢复的支持，并将默认配置设为 checkpoint_only。",
+        "trend": "容器运行时正收紧安全边界，防范不可信检查点输入导致的安全上下文绕过风险。",
+        "impact": "要求使用检查点功能的生产环境必须排查配置，并等待符合 Kubernetes 工作负载模型的 Pod 级实现。",
+        "implication": "容器平台运维团队需核查集群底层的 CRI-O 检查点配置，避免依赖已废弃的容器级恢复路径。",
+        "confidence": "高",
+        "evidence_titles": [
+          "CRI-O ended support for container-level restore"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "Spring AI 3.0",
+        "focus": "关注 Spring AI Agent 项目在 2027 年 5 月的合并进展与企业级持久化特性落地情况",
+        "reason": "评估其对 Java 企业级大模型架构的技术影响",
+        "priority": "高"
+      },
+      {
+        "item": "KEP-5823",
+        "focus": "跟进 Kubernetes Pod 级检查点和恢复功能的上游进展",
+        "reason": "了解容器运行时在恢复安全性上的后续演进路线",
+        "priority": "中"
+      }
+    ],
+    "notes": "今日入选情报涵盖 Java 框架、AI 基础设施、容器安全等多个领域，证据充分，无信息不足情况。",
+    "ok": true
+  },
+  "gate_errors": []
+}

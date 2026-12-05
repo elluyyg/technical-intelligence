@@ -6,6 +6,10 @@ _backup/
 indexes/*-cache.json
 indexes/_backup/
 
+# Obsidian UI state (每次开库都变，跟踪会产生无意义 diff)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
 # OS files
 .DS_Store
 Thumbs.db

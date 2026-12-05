@@ -181,6 +181,26 @@
         "url": "http://47.80.8.135:5230/m/i6YrvqZPELuqGW5spNNnWD"
       },
       "ts": "2026-12-03T00:34:46"
+    },
+    "TIC-D-20261204": {
+      "memo": "memos/NDNcnAmGFbTPi2Wgm9ATwC",
+      "url": "http://47.80.8.135:5230/m/NDNcnAmGFbTPi2Wgm9ATwC",
+      "extra": {
+        "run_date": "2026-12-04",
+        "tag": "#技术情报/2026/12/04",
+        "url": "http://47.80.8.135:5230/m/NDNcnAmGFbTPi2Wgm9ATwC"
+      },
+      "ts": "2026-12-04T00:34:22"
+    },
+    "TIC-D-20261205": {
+      "memo": "memos/SZjLVhft2VGDXWrxZerbJF",
+      "url": "http://47.80.8.135:5230/m/SZjLVhft2VGDXWrxZerbJF",
+      "extra": {
+        "run_date": "2026-12-05",
+        "tag": "#技术情报/2026/12/05",
+        "url": "http://47.80.8.135:5230/m/SZjLVhft2VGDXWrxZerbJF"
+      },
+      "ts": "2026-12-05T00:35:26"
     }
   }
 }
