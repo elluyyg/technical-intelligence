@@ -211,6 +211,26 @@
         "url": "http://47.80.8.135:5230/m/DfZEhWaxeG544JZKdViTLZ"
       },
       "ts": "2026-12-06T00:33:08"
+    },
+    "TIC-D-20261207": {
+      "memo": "memos/ZxMZPcZZi6v6Y5iDXKe36R",
+      "url": "http://47.80.8.135:5230/m/ZxMZPcZZi6v6Y5iDXKe36R",
+      "extra": {
+        "run_date": "2026-12-07",
+        "tag": "#技术情报/2026/12/07",
+        "url": "http://47.80.8.135:5230/m/ZxMZPcZZi6v6Y5iDXKe36R"
+      },
+      "ts": "2026-12-07T00:33:12"
+    },
+    "TIC-W-2026-W49": {
+      "memo": "memos/KzfqPbzXrxPgLQJbd9djN2",
+      "url": "http://47.80.8.135:5230/m/KzfqPbzXrxPgLQJbd9djN2",
+      "extra": {
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "week_tag": "2026-W49"
+      },
+      "ts": "2026-12-07T02:00:26"
     }
   }
 }
