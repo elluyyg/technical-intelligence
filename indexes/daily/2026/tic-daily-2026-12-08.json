@@ -5,76 +5,84 @@
   "revision": null,
   "selected": [
     {
-      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-      "source": "Bank of England News",
-      "source_kind": "rss",
-      "published_time": "2026-12-07T08:30:00+00:00",
+      "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+      "link": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/",
+      "source": "InfoQ Java",
+      "source_kind": "infoq",
+      "published_time": "2026-12-07T15:30:00+00:00",
       "status": "FULL_TEXT",
-      "domain": "FinTech",
-      "domain_reason": "原文涉及英国金融行为监管局（FCA）与英格兰银行发布利用代币化转型英国批发金融市场的联合路线图。",
-      "event_summary": "英国金融行为监管局（FCA）与英格兰银行联合发布了一项包含18项举措的路线图，旨在通过代币化技术全面转型英国批发金融市场。该路线图涵盖代币化证券的发行与结算永久监管体制、资产使用规范、以及2028年通过英格兰银行实时同步服务实现与央行货币的全集成。普华永道与巴克莱银行预测，到2035年，代币化每年可为英国GDP增加约330亿英镑。",
+      "domain": "Java",
+      "domain_reason": "原文正文全面报道了 Java 平台生态的最新动态，包括 JDK 28 进入 Rampdown 阶段、JDK 29 专家组成立以及多个 Java 框架和组件的更新。",
+      "event_summary": "Java 生态迎来多项重要进展，其中 JDK 28 正式进入 Rampdown 第一阶段并确定了 12 个 GA 特性，JDK 29 专家组正式获得批准。同时，MicroProfile、JobRunr、JHipster、JBang、Apache Camel 以及 Open Liberty 发布了各自的最新版本或更新。",
       "core_facts": [
-        "英国金融行为监管局（FCA）与英格兰银行发布了一份包含18项举措的联合路线图，旨在让英国金融市场充分利用代币化技术，以提高资本市场效率并驱动英国经济增长。",
-        "路线图计划在2028年中期建立一个常态化的发行和结算代币化证券监管体制，并通过英格兰银行的实时同步服务在2028年实现代币化活动与央行货币的全面集成。",
-        "普华永道和巴克莱银行的一份报告估计，到2035年，代币化每年可能为英国GDP贡献高达330亿英镑，其中三分之二的收益在金融部门之外。",
-        "FCA和英格兰银行已通过数字证券沙盒（Digital Securities Sandbox）与18家企业合作，支持企业在未来监管框架出台前先行开展代币化资产的实时发行与结算。"
+        "Mark Reinhold 正式宣布 JDK 28 进入 Rampdown 第一阶段，主线源码库已分叉为 JDK 稳定库，不再添加新的 JEP，确定了 2027 年 3 月 GA 发布的 12 个特性。",
+        "JSR 404 Java SE 29 获得批准，正式公布了由 Simon Ritter、Iris Clark、Stephan Herrmann 和 Christoph Langer 组成的四人专家组，其中 Clark 担任规范负责人。",
+        "JHipster 9.5.0 发布，带来了对 Spring Boot 4.2.0 和 Spring Cloud 2026.0.0 的支持，并针对未打补丁的 JDK 生成的应用提供了防范 Java4Shell 漏洞的保护。",
+        "Apache Camel 4.24.0 发布，通过将 Camel CLI 从 Picocli 迁移到 aesh，实现了十倍的性能提升。"
       ],
       "fact_quotes": [
-        "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the Financial Conduct Authority (FCA) and the Bank of England.",
-        "Issuance: a permanent regime for issuing and settling tokenised securities by mid-2028",
-        "A report by PwC and Barclays estimates that tokenisation could benefit UK GDP by around £33 billion annually by 2035.",
-        "The Bank and the FCA continue to work with 18 firms on the live issuance and settlement of tokenised assets through the Digital Securities Sandbox."
+        "As per the JDK 28 release schedule , Mark Reinhold , Chief Architect, Java Platform Group at Oracle, formally declared that JDK 28 has entered Rampdown Phase One.",
+        "JSR 404, Java SE 29 , was approved this past week to formally announce the four-member expert group for JDK 29, namely Simon Ritter (Azul Systems), Iris Clark (Oracle), Stephan Herrmann (Eclipse Foundation) and Christoph Langer (SAP SE).",
+        "The release of JHipster 9.5.0 provides notable changes such as: support for Spring Boot 4.2.0 and Spring Cloud 2026.0.0, both of which were recent GA releases; protection against Java4Shell ( CVE-2026-114938 ) with generated apps on unpatched JDKs;",
+        "The release of Apache Camel 4.24.0 ships with bug fixes and new features such as: chaos testing that allows developers to intentionally break routes as they are being developed for improved error handling; a factor of 10 performance improvement using the Camel CLI by moving from Picocli to aesh ;"
       ],
-      "quote_support_ratio": 0.75,
+      "quote_support_ratio": 1.0,
       "tech_analysis": [
-        "采用分布式账本技术（DLT）或数字账本创建现实世界资产（如股票、债券或货币单位）的数字表示，从而简化资产的生命周期管理。",
-        "通过英格兰银行的实时同步服务（Synchronisation Service）将代币化资产活动与央行货币进行深度集成，解决支付与结算环节的资金交收安全性问题。",
-        "路线图涵盖资产的发行、安全性保障（safeguarding）、运营韧性（operational resilience）、抵押品管理和审慎监管处理，确立了代币化资产在传统金融市场中的合规使用路径。"
+        "JDK 28 引入了 JEP 548 (Vector API 第十三孵化版本) 和 JEP 401 (Value Objects 预览)，通过持续迭代底层向量计算与值对象，为高性能计算和内存优化奠定基础。",
+        "JHipster 9.5.0 跟进升级了 Spring Boot 4.2.0 与 Spring Cloud 2026.0.0，反映出现代 Java 微服务技术栈在企业级快速迭代中的版本对齐要求。",
+        "Apache Camel 4.24.0 通过更换命令行底层解析库（从 Picocli 迁移到 aesh），实现了 CLI 工具链的显著性能提升（提升达 10 倍），展示了底层基础组件重构对开发体验的优化。"
       ],
       "impact": [
-        "为英国批发金融市场确立了清晰的代币化转型时间表和监管框架，有助于吸引投资、支持企业并增强全球市场竞争力。",
-        "通过数字证券沙盒（Digital Securities Sandbox）与常态化监管体制的衔接，降低了金融机构将代币化技术落地的合规不确定性。"
+        "JDK 28 进入 Rampdown 阶段意味着其功能特性已完全冻结，进入最终的 Bug 修复与稳定性验证期，为 2027 年 3 月的正式发布做好准备。",
+        "Spring Boot 4.x 及相关生态组件的演进持续推动企业级微服务架构向更新的框架版本和安全标准靠拢。"
       ],
-      "stack_relations": [],
+      "stack_relations": [
+        "JHipster 9.5.0 的发布直接关联了 Spring Boot 4.x 和 Spring Cloud 演进路线，对使用 Spring Cloud 微服务架构的平台建设具有直接参考价值。"
+      ],
       "follow_ups": [
-        "观察 2028 年中期的常态化代币化证券发行与结算监管体制的落地进展。",
-        "跟踪英格兰银行在 2028 年推出的实时同步服务（Synchronisation Service）的实际集成情况。",
-        "关注数字证券沙盒（Digital Securities Sandbox）中 18 家参与企业的后续实践与扩展规模。"
+        "持续关注 2027 年 3 月 JDK 28 的正式 GA 发布及各项 JEP（如 Value Objects、Vector API 等）的实际生产表现。",
+        "跟踪 JDK 29 专家组后续的公共评审进展（预计 2027 年 6 月至 8 月）。"
       ],
-      "score": 89.8,
+      "score": 85.5,
       "breakdown": {
         "R": 85,
-        "I": 90,
-        "T": 95,
-        "A": 85,
+        "I": 80,
+        "T": 90,
+        "A": 80,
         "C": 95
       },
       "grade": "重点情报",
-      "score_reason": "R相关性较高，聚焦于金融市场代币化与底层结算技术；I影响力大，涉及英国央行及FCA的整体市场规划；T时效性极强，发布于2026年12月；A技术价值显著，涵盖资产账本、实时同步及结算沙盒机制；C可信度极高，来源于英格兰银行官方新闻发布。",
-      "dedupe_key": "FCA and Bank of England tokenisation roadmap for UK wholesale markets",
+      "score_reason": "R：高度契合 Java 平台架构演进；I：涵盖 JDK 版本冻结与主流框架升级，对技术生态具明显影响力；T：报道的是 2026 年 12 月初的最新动态，时效性强；A：涉及 Vector API、Value Objects 等核心语言特性；C：来源于 InfoQ 官方月度综述，内容详实可信。",
+      "dedupe_key": "jdk-28-rampdown-jhipster-9.5-camel-4.24",
       "cross_verified_publishers": 0,
       "cross_publishers": [],
       "fetch_status": "FULL_TEXT",
-      "event_overview": "英国金融行为监管局（FCA）与英格兰银行联合发布了一项包含18项举措的路线图，旨在通过代币化技术全面转型英国批发金融市场。该路线图涵盖代币化证券的发行与结算永久监管体制、资产使用规范、以及2028年通过英格兰银行实时同步服务实现与央行货币的全集成。普华永道与巴克莱银行预测，到2035年，代币化每年可为英国GDP增加约330亿英镑。",
+      "event_overview": "Java 生态迎来多项重要进展，其中 JDK 28 正式进入 Rampdown 第一阶段并确定了 12 个 GA 特性，JDK 29 专家组正式获得批准。同时，MicroProfile、JobRunr、JHipster、JBang、Apache Camel 以及 Open Liberty 发布了各自的最新版本或更新。",
       "technical_interpretation": [
-        "采用分布式账本技术（DLT）或数字账本创建现实世界资产（如股票、债券或货币单位）的数字表示，从而简化资产的生命周期管理。",
-        "通过英格兰银行的实时同步服务（Synchronisation Service）将代币化资产活动与央行货币进行深度集成，解决支付与结算环节的资金交收安全性问题。",
-        "路线图涵盖资产的发行、安全性保障（safeguarding）、运营韧性（operational resilience）、抵押品管理和审慎监管处理，确立了代币化资产在传统金融市场中的合规使用路径。"
+        "JDK 28 引入了 JEP 548 (Vector API 第十三孵化版本) 和 JEP 401 (Value Objects 预览)，通过持续迭代底层向量计算与值对象，为高性能计算和内存优化奠定基础。",
+        "JHipster 9.5.0 跟进升级了 Spring Boot 4.2.0 与 Spring Cloud 2026.0.0，反映出现代 Java 微服务技术栈在企业级快速迭代中的版本对齐要求。",
+        "Apache Camel 4.24.0 通过更换命令行底层解析库（从 Picocli 迁移到 aesh），实现了 CLI 工具链的显著性能提升（提升达 10 倍），展示了底层基础组件重构对开发体验的优化。"
       ],
       "impact_analysis": [
-        "为英国批发金融市场确立了清晰的代币化转型时间表和监管框架，有助于吸引投资、支持企业并增强全球市场竞争力。",
-        "通过数字证券沙盒（Digital Securities Sandbox）与常态化监管体制的衔接，降低了金融机构将代币化技术落地的合规不确定性。"
+        "JDK 28 进入 Rampdown 阶段意味着其功能特性已完全冻结，进入最终的 Bug 修复与稳定性验证期，为 2027 年 3 月的正式发布做好准备。",
+        "Spring Boot 4.x 及相关生态组件的演进持续推动企业级微服务架构向更新的框架版本和安全标准靠拢。"
       ],
-      "stack_correlation": [],
+      "stack_correlation": [
+        "JHipster 9.5.0 的发布直接关联了 Spring Boot 4.x 和 Spring Cloud 演进路线，对使用 Spring Cloud 微服务架构的平台建设具有直接参考价值。"
+      ],
       "follow_up_observations": [
-        "观察 2028 年中期的常态化代币化证券发行与结算监管体制的落地进展。",
-        "跟踪英格兰银行在 2028 年推出的实时同步服务（Synchronisation Service）的实际集成情况。",
-        "关注数字证券沙盒（Digital Securities Sandbox）中 18 家参与企业的后续实践与扩展规模。"
+        "持续关注 2027 年 3 月 JDK 28 的正式 GA 发布及各项 JEP（如 Value Objects、Vector API 等）的实际生产表现。",
+        "跟踪 JDK 29 专家组后续的公共评审进展（预计 2027 年 6 月至 8 月）。"
       ],
-      "tech_tags": [],
-      "description": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "pub_dt": "2026-12-07T08:30:00+00:00",
+      "tech_tags": [
+        "Spring Boot",
+        "Spring Cloud",
+        "Spring",
+        "Java",
+        "JDK"
+      ],
+      "description": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
+      "pub_dt": "2026-12-07T15:30:00+00:00",
       "event_id": null,
       "event_status": "NEW",
       "event_decision": {
@@ -83,87 +91,85 @@
         "event_id": null,
         "match": {
           "event_id": null,
-          "score": 0.09,
+          "score": 0.2,
           "level": "NONE",
-          "reason": "below_threshold(0.09)",
+          "reason": "below_threshold(0.2)",
           "new_facts": [],
-          "facts_sim": 0.0661,
-          "title_sim": 0.0196
+          "facts_sim": 0.0426,
+          "title_sim": 0.6
         },
         "reason": "未匹配到历史事件，按新事件处理"
       }
     },
     {
-      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
-      "link": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/",
-      "source": "InfoQ",
-      "source_kind": "infoq",
-      "published_time": "2026-12-07T14:31:00+00:00",
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+      "source": "FCA 新闻",
+      "source_kind": "regulator",
+      "published_time": "2026-12-04T10:27:47+00:00",
       "status": "FULL_TEXT",
-      "domain": "AI",
-      "domain_reason": "原文主要讨论 OpenAI 为 ChatGPT 构建基于大语言模型的对话式广告系统（LLM-Based Ad Stack），涵盖意图理解、语义检索、编排器与响应解耦等 AI 系统架构。",
-      "event_summary": "OpenAI 为 ChatGPT 构建了一套基于大语言模型的对话式广告系统，在上线不到 200 天内年化营收运转率达到 10 亿美元。该架构采用独立的广告服务边界，通过 LLM 编排器、语义检索与拍卖服务实现广告投放，确保核心问答路径与广告基础设施无依赖。",
+      "domain": "FinTech",
+      "domain_reason": "原文描述了英国金融行为监管局（FCA）与英格兰银行共同发布通过代币化转型英国批发金融市场的路线图，属于典型的金融科技（FinTech）与监管合规领域。",
+      "event_summary": "英国金融行为监管局（FCA）与英格兰银行联合发布了一项包含 18 项举措的路线图，旨在通过代币化改造英国批发金融市场。该路线图涵盖了资产发行、使用、支付与结算等全生命周期的监管规划，并计划在 2028 年推出央行货币实时同步服务及永久性代币化证券发行结算机制。",
       "core_facts": [
-        "OpenAI 为 ChatGPT 构建了一个对话式广告系统，该系统使用定制的后训练大语言模型来解释用户意图、检索相关广告并协调广告选择。",
-        "ChatGPT Ads 在发布后不到 200 天的时间里，年化营收运转率达到了 10 亿美元，已有超过 10 万名广告商在该平台上投放了广告。",
-        "广告系统包含一个独立的架构服务边界，将广告选择与 ChatGPT 的响应生成隔离开，核心响应路径对广告基础设施没有任何依赖。",
-        "编排器将对话上下文总结为检索查询，将其转换为语义嵌入，并通过多个索引的近似最近邻搜索来查找候选广告。"
+        "英国金融行为监管局与英格兰银行联合发布了一项包含 18 项举措的路线图，旨在通过代币化技术改造英国批发金融市场。",
+        "该路线图计划在 2028 年中之前建立发行和结算代币化证券的永久性监管政权，并通过英格兰银行的实时同步服务实现代币化活动与央行货币的全方位集成。",
+        "PwC 和 Barclays 的报告估计，到 2035 年，代币化每年可能为英国国内生产总值（GDP）贡献高达 33 英镑的收益，其中三分之二的收益来自金融行业之外。"
       ],
       "fact_quotes": [
-        "OpenAI has built a conversational advertising system for ChatGPT that uses a custom post-trained large language model (LLM ) to interpret user intent, retrieve relevant advertisements, and coordinate ad selection.",
-        "ChatGPT Ads reached a $1 billion annualized revenue run rate in less than 200 days after launch, with more than 100,000 advertisers having run ads on the platform.",
-        "A separate service boundary isolates ad selection from ChatGPT&#39;s response generation. The two paths use different services, models, and code, with no dependency from the core response path on advertising infrastructure.",
-        "The orchestrator summarizes conversation context into retrieval queries, converts them into semantic embeddings, and uses approximate nearest neighbor (ANN) search across multiple indices to find candidate advertisements."
+        "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank).",
+        "Issuance : a permanent regime for issuing and settling tokenised securities by mid-2028.",
+        "A report by PwC and Barclays estimates that tokenisation could benefit UK GDP by around £33 billion annually by 2035."
       ],
       "quote_support_ratio": 1.0,
       "tech_analysis": [
-        "系统采用了解耦的架构设计，通过独立的模型、服务与代码边界隔离核心问答路径与广告投放，确保广告服务延迟或不可用时核心问答不受影响。",
-        "利用大模型编排器将多轮对话上下文转化为检索查询，并结合语义嵌入与近似最近邻（ANN）搜索进行候选广告匹配，随后通过独立拍卖服务进行竞价与最终选择。",
-        "技术挑战在于如何在利用敏感对话上下文进行精准广告定位的同时兼顾用户隐私与系统abstention（弃权）质量。"
+        "采用代币化（Tokenisation）技术在数字账本上创建现实世界资产的数字表示，可能改变证券和资产的发行、交易与结算模式。",
+        "英格兰银行计划推出实时同步服务（Synchronisation Service），将代币化活动与央行货币进行全面集成，这需要在底层分布式账本与传统央行结算系统之间实现高效的通信与状态同步机制。",
+        "系统架构需要支持资产的安全保障（Safeguarding）、抵押品管理、操作韧性以及审慎监管要求，确保数字资产在交易生命周期中的安全可控。"
       ],
       "impact": [
-        "为大模型商业化变现探索了一条高营收运转率的路径，展示了对话式 AI 与精准广告系统深度结合的技术可行性。",
-        "通过服务解耦的架构模式，为高吞吐、低延迟的生成式 AI 应用在引入非核心增值服务时提供了架构隔离的参考范例。"
+        "为英国批发金融市场提供了更清晰的监管与市场基础设施指引，有助于推动金融机构在合规前提下进行大规模的技术创新和投资。",
+        "通过建立永久性代币化证券发行结算机制以及央行数字货币/央行货币的同步集成，显著提升资本市场的交易效率并降低结算成本。"
       ],
       "stack_relations": [],
       "follow_ups": [
-        "观察 OpenAI 未来是否会公开更多关于广告系统弃权质量（abstention quality）评估的技术细节。",
-        "跟进该对话式广告系统在更多广告主规模扩大后的系统稳定性和检索延迟指标变化。"
+        "观察 2028 年中之前代币化证券发行和结算永久性监管政权的落地进展。",
+        "跟进 2028 年英格兰银行实时同步服务（Synchronisation Service）的正式上线情况。",
+        "关注数字证券沙盒（Digital Securities Sandbox）中 18 家参与企业的后续技术验证与落地成效。"
       ],
-      "score": 85.5,
+      "score": 84.8,
       "breakdown": {
-        "R": 80,
-        "I": 85,
+        "R": 85,
+        "I": 80,
         "T": 90,
-        "A": 85,
-        "C": 90
+        "A": 75,
+        "C": 95
       },
-      "grade": "重点情报",
-      "score_reason": "R(80): 属于大模型应用与系统架构设计。I(85): 涉及 10 亿美元运转率的 AI 广告系统架构，具有很高行业影响力。T(90): 发布于 2026 年 12 月，为最新技术情报。A(85): 深入探讨了响应路径解耦、ANN 检索、编排器等架构实现。C(90): 来源 InfoQ 官方新闻且引用了官方及行业专家的详细技术观点。",
-      "dedupe_key": "OpenAI ChatGPT LLM ad stack architecture",
-      "cross_verified_publishers": 1,
-      "cross_publishers": [
-        "news.lavx.hu"
-      ],
+      "grade": "值得关注",
+      "score_reason": "R(85)：属于金融科技核心政策与分布式账本基础设施演进；I(80)：对英国乃至全球批发金融市场的数字化转型有实质推动作用；T(90)：发布时间为 2026 年 12 月，属于近期重要政策发布；A(75)：涉及代币化、实时同步结算服务等现代金融基础设施技术；C(95)：源自 FCA 官方新闻发布，内容权威且事实可核验。",
+      "dedupe_key": "FCA and Bank of England tokenisation roadmap for UK wholesale markets",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
       "fetch_status": "FULL_TEXT",
-      "event_overview": "OpenAI 为 ChatGPT 构建了一套基于大语言模型的对话式广告系统，在上线不到 200 天内年化营收运转率达到 10 亿美元。该架构采用独立的广告服务边界，通过 LLM 编排器、语义检索与拍卖服务实现广告投放，确保核心问答路径与广告基础设施无依赖。",
+      "event_overview": "英国金融行为监管局（FCA）与英格兰银行联合发布了一项包含 18 项举措的路线图，旨在通过代币化改造英国批发金融市场。该路线图涵盖了资产发行、使用、支付与结算等全生命周期的监管规划，并计划在 2028 年推出央行货币实时同步服务及永久性代币化证券发行结算机制。",
       "technical_interpretation": [
-        "系统采用了解耦的架构设计，通过独立的模型、服务与代码边界隔离核心问答路径与广告投放，确保广告服务延迟或不可用时核心问答不受影响。",
-        "利用大模型编排器将多轮对话上下文转化为检索查询，并结合语义嵌入与近似最近邻（ANN）搜索进行候选广告匹配，随后通过独立拍卖服务进行竞价与最终选择。",
-        "技术挑战在于如何在利用敏感对话上下文进行精准广告定位的同时兼顾用户隐私与系统abstention（弃权）质量。"
+        "采用代币化（Tokenisation）技术在数字账本上创建现实世界资产的数字表示，可能改变证券和资产的发行、交易与结算模式。",
+        "英格兰银行计划推出实时同步服务（Synchronisation Service），将代币化活动与央行货币进行全面集成，这需要在底层分布式账本与传统央行结算系统之间实现高效的通信与状态同步机制。",
+        "系统架构需要支持资产的安全保障（Safeguarding）、抵押品管理、操作韧性以及审慎监管要求，确保数字资产在交易生命周期中的安全可控。"
       ],
       "impact_analysis": [
-        "为大模型商业化变现探索了一条高营收运转率的路径，展示了对话式 AI 与精准广告系统深度结合的技术可行性。",
-        "通过服务解耦的架构模式，为高吞吐、低延迟的生成式 AI 应用在引入非核心增值服务时提供了架构隔离的参考范例。"
+        "为英国批发金融市场提供了更清晰的监管与市场基础设施指引，有助于推动金融机构在合规前提下进行大规模的技术创新和投资。",
+        "通过建立永久性代币化证券发行结算机制以及央行数字货币/央行货币的同步集成，显著提升资本市场的交易效率并降低结算成本。"
       ],
       "stack_correlation": [],
       "follow_up_observations": [
-        "观察 OpenAI 未来是否会公开更多关于广告系统弃权质量（abstention quality）评估的技术细节。",
-        "跟进该对话式广告系统在更多广告主规模扩大后的系统稳定性和检索延迟指标变化。"
+        "观察 2028 年中之前代币化证券发行和结算永久性监管政权的落地进展。",
+        "跟进 2028 年英格兰银行实时同步服务（Synchronisation Service）的正式上线情况。",
+        "关注数字证券沙盒（Digital Securities Sandbox）中 18 家参与企业的后续技术验证与落地成效。"
       ],
       "tech_tags": [],
-      "description": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Leela Kumili",
-      "pub_dt": "2026-12-07T14:31:00+00:00",
+      "description": "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank). Tokenisation can make capital markets more efficient and effective and in doing so could help drive UK economic growth. One estimate suggests it could add up to £33 billion a year to UK GDP by 2035, with two-thirds of that gain outside the financial sector. The roadmap builds on the FCA and the Bank’s shared vision for tokenisation, published in May, supporting the Government’s Wholesale Financial Markets Digital Strategy and its ambition for the UK to lead in digital wholesale markets. The roadmap provides greater clarity on regulation and market infrastructure to help industry turn that ambition into reality. It outlines how the authorities will support tokenisation across the trade lifecycle including:Issuance: a permanent regime for issuing and settling tokenised securities by mid-2028.Use: giving firms greater clarity on safeguarding, operational resilience, collateral and the prudential treatment of tokenised assets, helping firms use tokenised assets in similar ways to traditional assets where possible. Payments and settlement: launching full integration of tokenised activity with central bank money in 2028 through the Bank’s live Synchronisation Service.Firms do not need to wait for all these changes. They can already issue, trade and settle digital securities through the Digital Securities Sandbox, which will continue to support firms as they scale up and prepare for the future regulatory framework. Over the next year there are a series of milestones and deliverables to further improve regulatory clarity and usability of tokenised assets – covering themes such as prudential, safeguarding, collateral, and settlement.Nikhil Rathi, chief executive of the FCA, said:'Tokenisation could make issuing, trading and settling securities and assets faster and cheaper. This roadmap sets out practical next steps, giving firms the clarity to invest and innovate, and helping the UK remain at the forefront of global financial markets.'Andrew Bailey, governor of the Bank of England, said:'Tokenisation has the potential to reshape wholesale financial markets, but lasting change depends on maintaining the trust and resilience on which those markets rely. This roadmap sets out how the authorities will work with industry to ensure innovation can scale safely, supported by robust regulation and safe settlement.' Lucy Rigby MP, economic secretary to the Treasury, said:'Britain is a global leader in financial services and to ensure that continues to be the case we must consistently embrace technological innovations that can make our markets more efficient. Tokenisation has the potential to enable faster and more efficient transactions, attracting investment, supporting businesses and driving economic growth. I welcome this roadmap which sets out practical steps to facilitate the scaling of tokenised markets here in the UK.'Next stepsThe FCA and the Bank will continue to work closely with industry, HM Treasury and the Wholesale Digital Markets Champion to deliver the roadmap and support firms to scale tokenised markets.Notes to editorsThe roadmap contains 18 commitments from the FCA, the Bank and the Prudential Regulation Authority, with practical next steps and timelines on areas including collateral and prudential treatment, safeguarding, operational resilience and tokenised payments. Read the roadmap (PDF).The roadmap is supported by the convening role of the Government’s Wholesale Digital Markets Champion, Chris Woolard.The Bank also published the Pathway to the UK’s permanent settlement regime today.David Raw, managing director of Markets, Commercial Finance and Resilience at UK Finance, said: 'Tokenisation is set to reshape financial markets, and the UK is well placed to be a global leader. The publication of the roadmap is an important step in providing a shared vision and clear timetable for delivery, supporting industry to invest and bring innovation to market at scale. We look forward to working closely with regulators, HM Treasury and the Wholesale Digital Markets Champion to support its successful delivery.'A report by PwC and Barclays estimates that tokenisation could benefit UK GDP by around £33 billion annually by 2035.In May 2026, the FCA and the Bank published a Call for Input: The future of tokenisation: a joint vision from the authorities for UK wholesale financial markets.In September 2026, the FCA and the Bank published a Feedback Statement, summarising the 123 responses to the Call for Input.In September 2026, the FCA published a Call for Input: Tokenised gold – opportunities and risks for UK wholesale markets.The Bank have committed to launching a live synchronisation service in 2028.The Bank and the FCA continue to work with 18 firms on the live issuance and settlement of tokenised assets through the Digital Securities Sandbox.The Bank recently published a consultation paper on tokenised collateral for central counterparties.Tokenisation is the process of creating a digital representation of a real-world asset, such as a share, bond or unit of currency, on a digital ledger.",
+      "pub_dt": "2026-12-07T08:34:00+00:00",
       "event_id": null,
       "event_status": "NEW",
       "event_decision": {
@@ -172,12 +178,12 @@
         "event_id": null,
         "match": {
           "event_id": null,
-          "score": 0.2847,
+          "score": 0.123,
           "level": "NONE",
-          "reason": "below_threshold(0.2847)",
+          "reason": "below_threshold(0.123)",
           "new_facts": [],
-          "facts_sim": 0.0206,
-          "title_sim": 0.65
+          "facts_sim": 0.068,
+          "title_sim": 0.0196
         },
         "reason": "未匹配到历史事件，按新事件处理"
       }
@@ -232,13 +238,13 @@
       "grade": "值得关注",
       "score_reason": "R：与 AI 技术体系、软件工程和企业研发深度相关。I：反映了企业级 AI Coding 从提效走向工程交付的行业观察与实践样本。T：发布于 2026 年 12 月 7 日，时效性强。A：深入探讨了多 Agent 协作、遗留系统迁移与自主修复的技术挑战与实现路径。C：来源于 InfoQ 的一手深度赛事报道，细节丰富事实可查。",
       "dedupe_key": "2026 码上有解开发者挑战赛 AI Coding 实践观察",
-      "cross_verified_publishers": 6,
+      "cross_verified_publishers": 5,
       "cross_publishers": [
         "InfoQ.cn",
         "InfoQ 中文",
-        "投资界",
         "智慧城市行业分析",
-        "品玩"
+        "品玩",
+        "36Kr"
       ],
       "fetch_status": "FULL_TEXT",
       "event_overview": "阿里云、Qoder、InfoQ 联合主办的码上有「解」开发者挑战赛在“码上 2027”AI Coding 嘉年华期间顺利举办。25 支参赛队伍围绕 REBUILD、DELIVER、RECOVER 三个赛道，以 Qoder 为核心开发工具在 20 小时内完成真实工程任务。",
@@ -282,79 +288,83 @@
       }
     },
     {
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "link": "https://www.qbitai.com/2026/12/515845.html",
-      "source": "量子位",
-      "source_kind": "rss",
-      "published_time": "2026-12-07T09:22:45+00:00",
-      "status": "PARTIAL_TEXT",
-      "domain": "FinTech",
-      "domain_reason": "原文涉及蚂蚁链开源零知识证明虚拟机zkDTVM，可用于区块链交易记账、数字身份验证等金融科技相关场景。",
-      "event_summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM。该系统基于纯哈希算法构建，在以太坊基金会发起的全球公开基准评测EthProofs中刷新了区块证明时间纪录，并成为首个在单张消费级显卡RTX 5090上达到以太坊实时证明标准的zkVM。",
+      "title": "Choosing a vendor-neutral AI coding harness",
+      "link": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+      "source": "CNCF Blog",
+      "source_kind": "cncf",
+      "published_time": "2026-12-07T12:30:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文主要讨论 AI 编码助手 harnesses（如 Claude Code、Codex、Goose CLI 等）在 CNCF 项目中的供应商中立性评估与选择标准。",
+      "event_summary": "CNCF 的 TAG Developer Experience 社区针对 AI 编码 harnesses 开展了评估，分析了开源状态、多模型支持、自动化控制、隔离机制及开放标准（如 AGENTS.md 和 MCP）等关键维度。评估指出，供应商中立性并非简单的二元选择，项目应标准化其指令和工具集成，以降低对单一 AI 客户端的依赖。",
       "core_facts": [
-        "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM。",
-        "zkDTVM基于纯哈希算法构建，具备安全假设更少、无代数结构，易于审计等优势。",
-        "在EthProofs评测中，zkDTVM将区块证明时间提升至3.7秒，刷新此前4.2秒的纪录。",
-        "zkDTVM是首个在单张消费级显卡RTX 5090上达到以太坊实时证明标准的zkVM。"
+        "TAG Developer Experience 社区对当前社区中使用的多款 CLI 编码 harnesses 进行了评估矩阵测试，包括 Claude Code、Codex、OpenCode、Pi、Goose CLI、Cline、Cursor CLI 和 Copilot CLI。",
+        "评估发现提供商选择与提供商可移植性是不同的概念，一些 harnesses 直接连接多个提供商，另一些则通过代理或兼容 API 使用，还有一些通过单一商业订阅暴露多个供应商的模型。",
+        "开源状态并不能单独预测 harnesses 的各项能力，开源和闭源 harnesses 在各项评估准则中均展现出了各自的优势与不足。",
+        "评估采用的关键考察标准包括：是否支持多个提供商的订阅或模型、 harnesses 自身是否开源及治理归属、是否支持 AGENTS.md 和 MCP 配置等常见项目约定。"
       ],
       "fact_quotes": [
-        "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-        "蚂蚁数科zkDTVM基于纯哈希算法构建，与依赖椭圆曲线等代数结构的传统密码方案不同，具备安全假设更少、无代数结构，易于审计等优势，在应对AI和量子计算带来的新型安全挑战方面，具备更强的安全韧性。",
-        "在今年由以太坊基金会发起的全球公开基准评测EthProofs中，zkDTVM在统一硬件和测试规则下，将区块证明时间提升至3.7秒，刷新此前4.2秒的纪录。",
-        "在硬件适配方面，zkDTVM也是首个在单张消费级显卡RTX 5090上达到以太坊实时证明标准的zkVM。"
+        "We applied the questions above to a sample of current CLI coding harnesses used within the community: Claude Code, Codex, OpenCode, Pi, Goose CLI, Cline, Cursor CLI, and Copilot CLI.",
+        "Provider choice and provider portability are different things. Some harnesses connect directly to multiple providers. Others are centered on one provider but can use proxies or compatible APIs. Some expose models from several vendors through a single commercial subscription.",
+        "In the end, open source did not predict any of these capabilities on its own. Open-source and proprietary harnesses both had strengths and gaps across the criteria, and there is no single axis that tells you how portable and vendor-neutral a harness is.",
+        "Can you use subscriptions or models from more than one provider?\nIs the harness itself open source, and who governs it?\nDoes it support common project conventions such as AGENTS.md and MCP configuration?"
       ],
       "quote_support_ratio": 1.0,
       "tech_analysis": [
-        "采用纯哈希密码学技术路线，避开了依赖特定代数结构的传统密码方案，在应对量子计算和AI潜在挑战时表现出更强的安全韧性。",
-        "通过算法创新和工程优化，克服了纯哈希算法通常会牺牲性能的缺点，兼顾了证明效率、硬件成本和验证轻量化需求。",
-        "在单张消费级显卡RTX 5090上实现了以太坊实时证明标准，最终证明大小不到250KB，验证方仅需保存32字节的验证密钥即可在普通电脑或浏览器中完成毫秒级验证。",
-        "需要验证其在复杂的企业级金融分布式账本和高并发交易记账场景下的实际吞吐量和稳定性表现。"
+        "AI coding harness 作为连接 AI 模型与开发者环境的桥梁，负责管理上下文、工具执行权限以及在 CI/CD 中的无头自动化运行。",
+        "MCP（Model Context Protocol）配置和 AGENTS.md 等开放约定的普及，使得项目指令和工具集成趋于标准化，但不同 harnesses 在实际实现和凭证权限上仍存在差异。",
+        "供应商中立性的评估需要综合考虑直接模型连接、订阅兼容性、沙箱隔离机制以及本地工作流重构成本，单纯依赖开源属性无法完全避免技术锁定。"
       ],
       "impact": [
-        "为后量子时代的安全方向提供了新的工程化实践路径，有助于提升区块链及隐私计算场景下的安全韧性。",
-        "通过开源降低了高性能零知识证明技术的硬件门槛，推动相关技术在区块链交易记账和数字身份验证等场景的落地。"
+        "为开源项目和企业在引入 AI 编码代理工具时提供了多维度的评估框架，避免过度绑定单一 AI 供应商。",
+        "推动了开放标准（如 MCP 配置和项目规范文档）在 AI 编码生态中的落地与统一，有助于提高开发工具链的可移植性。"
       ],
-      "stack_relations": [],
+      "stack_relations": [
+        "与 Spring AI 及相关 AI 智能体体系在工具集建设和模型抽象上有架构理念上的相通性。",
+        "涉及的 MCP 配置与 MCP Registry 在多工具协同和标准化集成方面具有参考价值。"
+      ],
       "follow_ups": [
-        "观察 zkDTVM 在开源社区的后续演进及在区块链交易记账等实际场景中的落地案例。",
-        "跟踪后续 EthProofs 等全球公开基准评测中该虚拟机的性能指标更新。"
+        "关注 CNCF TAG Developer Experience 社区后续关于多 harness 互操作层（interoperability layer）的讨论与实践进展。",
+        "关注 #initiative-vendor-agnostic-harnesses 频道上的后续提案与多 harness 标准化实践。"
       ],
-      "score": 70,
+      "score": 81.2,
       "breakdown": {
         "R": 75,
         "I": 80,
-        "T": 90,
-        "A": 85,
-        "C": 80
+        "T": 85,
+        "A": 80,
+        "C": 90
       },
       "grade": "值得关注",
-      "score_reason": "相关性(75)：属于区块链与密码学底层隐私计算，与金融科技底层安全关联紧密；影响力(80)：开源了具备行业基准突破的零知识证明虚拟机，在单张消费级显卡上实现实时证明；时效性(90)：发布于2026年12月7日的最新开源动态；技术价值(85)：采用纯哈希算法构建并实现了硬件适配和性能突破；可信度(80)：来源于量子位对蚂蚁数科官方开源动作的报道。",
-      "dedupe_key": "蚂蚁链开源零知识证明虚拟机zkDTVM",
-      "cross_verified_publishers": 2,
-      "cross_publishers": [
-        "InfoQ.cn",
-        "Odaily星球日报"
-      ],
-      "fetch_status": "PARTIAL_TEXT",
-      "event_overview": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM。该系统基于纯哈希算法构建，在以太坊基金会发起的全球公开基准评测EthProofs中刷新了区块证明时间纪录，并成为首个在单张消费级显卡RTX 5090上达到以太坊实时证明标准的zkVM。",
+      "score_reason": "R：涉及 AI 智能体开发与工具链选择，与 AI 领域契合度较高；I：为社区及企业选型 AI 编码工具提供了评估维度，具有现实指导意义；T：发布于 2026 年 12 月，属于近期的前沿观察；A：对编码 harnesses 的多维度拆解具备良好的技术深度；C：由 CNCF 官方博客及 TAG DevEx 团队发布，内容翔实可信。",
+      "dedupe_key": "CNCF TAG DevEx vendor-neutral AI coding harness evaluation",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "CNCF 的 TAG Developer Experience 社区针对 AI 编码 harnesses 开展了评估，分析了开源状态、多模型支持、自动化控制、隔离机制及开放标准（如 AGENTS.md 和 MCP）等关键维度。评估指出，供应商中立性并非简单的二元选择，项目应标准化其指令和工具集成，以降低对单一 AI 客户端的依赖。",
       "technical_interpretation": [
-        "采用纯哈希密码学技术路线，避开了依赖特定代数结构的传统密码方案，在应对量子计算和AI潜在挑战时表现出更强的安全韧性。",
-        "通过算法创新和工程优化，克服了纯哈希算法通常会牺牲性能的缺点，兼顾了证明效率、硬件成本和验证轻量化需求。",
-        "在单张消费级显卡RTX 5090上实现了以太坊实时证明标准，最终证明大小不到250KB，验证方仅需保存32字节的验证密钥即可在普通电脑或浏览器中完成毫秒级验证。",
-        "需要验证其在复杂的企业级金融分布式账本和高并发交易记账场景下的实际吞吐量和稳定性表现。"
+        "AI coding harness 作为连接 AI 模型与开发者环境的桥梁，负责管理上下文、工具执行权限以及在 CI/CD 中的无头自动化运行。",
+        "MCP（Model Context Protocol）配置和 AGENTS.md 等开放约定的普及，使得项目指令和工具集成趋于标准化，但不同 harnesses 在实际实现和凭证权限上仍存在差异。",
+        "供应商中立性的评估需要综合考虑直接模型连接、订阅兼容性、沙箱隔离机制以及本地工作流重构成本，单纯依赖开源属性无法完全避免技术锁定。"
       ],
       "impact_analysis": [
-        "为后量子时代的安全方向提供了新的工程化实践路径，有助于提升区块链及隐私计算场景下的安全韧性。",
-        "通过开源降低了高性能零知识证明技术的硬件门槛，推动相关技术在区块链交易记账和数字身份验证等场景的落地。"
+        "为开源项目和企业在引入 AI 编码代理工具时提供了多维度的评估框架，避免过度绑定单一 AI 供应商。",
+        "推动了开放标准（如 MCP 配置和项目规范文档）在 AI 编码生态中的落地与统一，有助于提高开发工具链的可移植性。"
       ],
-      "stack_correlation": [],
+      "stack_correlation": [
+        "与 Spring AI 及相关 AI 智能体体系在工具集建设和模型抽象上有架构理念上的相通性。",
+        "涉及的 MCP 配置与 MCP Registry 在多工具协同和标准化集成方面具有参考价值。"
+      ],
       "follow_up_observations": [
-        "观察 zkDTVM 在开源社区的后续演进及在区块链交易记账等实际场景中的落地案例。",
-        "跟踪后续 EthProofs 等全球公开基准评测中该虚拟机的性能指标更新。"
+        "关注 CNCF TAG Developer Experience 社区后续关于多 harness 互操作层（interoperability layer）的讨论与实践进展。",
+        "关注 #initiative-vendor-agnostic-harnesses 频道上的后续提案与多 harness 标准化实践。"
       ],
-      "tech_tags": [],
-      "description": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-      "pub_dt": "2026-12-07T09:22:45+00:00",
+      "tech_tags": [
+        "MCP",
+        "Agent"
+      ],
+      "description": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
+      "pub_dt": "2026-12-07T12:30:00+00:00",
       "event_id": null,
       "event_status": "NEW",
       "event_decision": {
@@ -363,12 +373,190 @@
         "event_id": null,
         "match": {
           "event_id": null,
-          "score": 0.0404,
+          "score": 0.0485,
           "level": "NONE",
-          "reason": "below_threshold(0.0404)",
+          "reason": "below_threshold(0.0485)",
           "new_facts": [],
-          "facts_sim": 0.0161,
-          "title_sim": 0.0278
+          "facts_sim": 0.0147,
+          "title_sim": 0.1
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "link": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE",
+      "source": "InfoQ 中文",
+      "source_kind": "infoq_cn",
+      "published_time": "2026-12-07T19:00:32+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文核心报道了Arm AGI CPU与OpenCloudOS 9完成兼容性认证，聚焦于面向智能体AI（Agent AI）的软硬件协同基础设施与计算平台演进。",
+      "event_summary": "2026年12月5日在2026 OpenCloudOS生态大会上，Arm宣布Arm AGI CPU与OpenCloudOS 9已完成相互兼容性测试认证。双方合作从开源社区协作延伸至新一代计算平台，旨在为大规模运行的智能体AI工作负载提供底层软硬件协同支持。",
+      "core_facts": [
+        "2026 年 12 月 5 日，在 2026 OpenCloudOS 生态大会上，Arm 宣布 Arm AGI CPU 与 OpenCloudOS 9 完成相互兼容性测试认证。",
+        "基于 Arm Neoverse 平台打造的 Arm AGI CPU 专为下一代 AI 基础设施设计，测试期间运行稳定、兼容性良好、功能正常，相关兼容信息已收录于 OpenCloudOS 硬件兼容性列表。",
+        "基于 Arm 平台服务器在领先超大规模云服务提供商中的市场份额从 2024 年的 15% 增长至 2025 年的 50% 以上，增幅超过三倍，预计到 2026 年底这一比例将超过 60%。"
+      ],
+      "fact_quotes": [
+        "2026 年 12 月 5 日， 在 2026 OpenCloudOS 生态大会上，Arm 分享了智能体 AI 基础设施的发展趋势，并宣布 Arm AGI CPU 与 OpenCloudOS 9 完成相互兼容性测试认证。",
+        "基于 Arm Neoverse 平台打造的 Arm AGI CPU 专为下一代 AI 基础设施而设计，面向大规模运行的智能体 AI 工作负载提供持续稳定的性能、扩展性与能效。Arm AGI CPU 与 OpenCloudOS 9 已完成相互兼容性测试认证，测试期间运行稳定、兼容性良好、功能正常，相关兼容信息已收录于 OpenCloudOS硬件兼容性列表 。",
+        "这一趋势也反映在基于 Arm 平台服务器在领先超大规模云服务提供商中的快速增长，其市场份额从 2024 年的 15%增长至 2025 年的 50%以上，增幅超过三倍， 预计到2026年底这一比例将超过60% 。"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "智能体AI从单点模型输出转向由检索、推理规划、工具调用等构成的完整工作流，对CPU、操作系统及跨层协同提出了高并发与低延迟的底层新要求。",
+        "Arm AGI CPU基于Arm Neoverse平台打造，结合OpenCloudOS 9操作系统，在软硬件协同上针对智能体工作负载的持续性能与能效进行了优化。"
+      ],
+      "impact": [
+        "Arm AGI CPU与OpenCloudOS 9的兼容认证推进了国产开源操作系统在面向智能体AI场景下的基础设施落地。",
+        "通过软硬件协同优化与开源社区协作，有助于降低开发者在Arm架构与国产开源系统上的平台适配工作与优化门槛。"
+      ],
+      "stack_relations": [
+        "信创技术栈（国产数据库/中间件/操作系统）：OpenCloudOS作为国产操作系统生态的重要部分，其与Arm AGI CPU的适配认证深化了信创技术栈在AI新底座上的建设。"
+      ],
+      "follow_ups": [
+        "观察双方未来围绕云和AI工作负载开展的配置验证与经验分享成果。",
+        "持续关注安全沙箱、智能体记忆、智能体框架及并发扩展等热门课题在开源社区中的落地进展。"
+      ],
+      "score": 80.5,
+      "breakdown": {
+        "R": 80,
+        "I": 75,
+        "T": 85,
+        "A": 75,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R(80)：紧密契合AI基础设施与信创操作系统底层；I(75)：反映了Arm与国内开源生态在智能体AI算力底座上的重要合作；T(85)：基于2026年12月最新发布的信息；A(75)：聚焦软硬件协同与智能体工作负载优化；C(90)：InfoQ一手报道，有明确的时间与大会背景可验证。",
+      "dedupe_key": "Arm AGI CPU OpenCloudOS 9 兼容认证",
+      "cross_verified_publishers": 1,
+      "cross_publishers": [
+        "InfoQ.cn"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "2026年12月5日在2026 OpenCloudOS生态大会上，Arm宣布Arm AGI CPU与OpenCloudOS 9已完成相互兼容性测试认证。双方合作从开源社区协作延伸至新一代计算平台，旨在为大规模运行的智能体AI工作负载提供底层软硬件协同支持。",
+      "technical_interpretation": [
+        "智能体AI从单点模型输出转向由检索、推理规划、工具调用等构成的完整工作流，对CPU、操作系统及跨层协同提出了高并发与低延迟的底层新要求。",
+        "Arm AGI CPU基于Arm Neoverse平台打造，结合OpenCloudOS 9操作系统，在软硬件协同上针对智能体工作负载的持续性能与能效进行了优化。"
+      ],
+      "impact_analysis": [
+        "Arm AGI CPU与OpenCloudOS 9的兼容认证推进了国产开源操作系统在面向智能体AI场景下的基础设施落地。",
+        "通过软硬件协同优化与开源社区协作，有助于降低开发者在Arm架构与国产开源系统上的平台适配工作与优化门槛。"
+      ],
+      "stack_correlation": [
+        "信创技术栈（国产数据库/中间件/操作系统）：OpenCloudOS作为国产操作系统生态的重要部分，其与Arm AGI CPU的适配认证深化了信创技术栈在AI新底座上的建设。"
+      ],
+      "follow_up_observations": [
+        "观察双方未来围绕云和AI工作负载开展的配置验证与经验分享成果。",
+        "持续关注安全沙箱、智能体记忆、智能体框架及并发扩展等热门课题在开源社区中的落地进展。"
+      ],
+      "tech_tags": [],
+      "description": "点击查看原文>",
+      "pub_dt": "2026-12-07T19:00:32+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.0468,
+          "level": "NONE",
+          "reason": "below_threshold(0.0468)",
+          "new_facts": [],
+          "facts_sim": 0.0226,
+          "title_sim": 0.0333
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Bank of America targets treasury teams’ time crunch",
+      "link": "https://www.bankingdive.com/news/bank-of-america-cashpro-digital-business-banking-treasury-teams/876571/",
+      "source": "Banking Dive",
+      "source_kind": "bankingdive",
+      "published_time": "2026-12-07T11:31:20-05:00",
+      "status": "FULL_TEXT",
+      "domain": "FinTech",
+      "domain_reason": "原文报道了美国银行（Bank of America）为其 CashPro 企业数字银行业务平台增加了账户层级、签名人管理和数字化存款账户开立等核心金融服务功能。",
+      "event_summary": "美国银行在其 CashPro 平台上新增了账户层级、签名人管理以及数字化存款账户开立三项能力，旨在简化企业财务团队的日常行政任务并节省时间。该平台目前为约 35,000 家企业提供服务，今年前三季度处理了约 3.0 亿笔支付业务。",
+      "core_facts": [
+        "美国银行在 CashPro 平台上增加了三项旨在简化企业银行账户管理的功能，包括账户层级、签名人管理以及数字化存款账户开立。",
+        "CashPro 平台为约 35,000 家公司处理财务和支付需求，服务对象涵盖小型企业到全球跨国公司。",
+        "今年前三季度，CashPro 处理了约 3.0 亿笔支付，同比增长 9%，并在 9 月推出了支付洞察功能。"
+      ],
+      "fact_quotes": [
+        "Charlotte, North Carolina-based Bank of America said last week it has added three capabilities to its CashPro platform designed to simplify bank account administration for corporate treasury teams: account hierarchies, signer administration and digitally enabled deposit account opening.",
+        "CashPro handles treasury and payment needs for about 35,000 companies, ranging from small businesses to global corporations.",
+        "CashPro processed about 300 million payments in the first three quarters of this year, up 9% year over year, the bank said last week."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "平台通过将原本分散在后端服务和实现系统中的数据进行中心化处理，使客户端能够实时、主动地访问数据和洞察，反映了企业金融平台从传统单一的支付和报表工具向数据与洞察平台的演进。",
+        "针对企业复杂的组织架构与高频的权限变更需求，系统通过自助式签名人管理和账户层级配置，降低了人工服务成本并缩短了审批链路。",
+        "数字化存款账户开立（digitally enabled deposit account opening）依赖于前后端连通的实时状态追踪，解决了财务人员在跨部门协作和业务实体扩展时的时效压力。"
+      ],
+      "impact": [
+        "推动了企业数字银行业务向自动化和自助化演进，提升了大型银行平台对企业客户的粘性。",
+        "通过消除数字银行平台的使用摩擦，为同类商业银行在优化企业客户开户和权限管理体验方面提供了实践参考。"
+      ],
+      "stack_relations": [
+        "企业财务系统在处理账户层级、权限变更与复杂审批时，对 BPMN 工作流引擎与企业级状态机的依赖度极高，可作为金融平台工作流编排的架构参考。"
+      ],
+      "follow_ups": [
+        "观察 CashPro 平台后续在数字化开户和签名人管理模块上的技术架构升级及客户采用率指标。",
+        "关注 Bank of America 在 CashPro 数据智能套件中引入更多高级实时分析能力的具体发布节点。"
+      ],
+      "score": 80.0,
+      "breakdown": {
+        "R": 85,
+        "I": 75,
+        "T": 80,
+        "A": 70,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R：高度契合 FinTech 领域企业数字银行与财务管理平台演进；I：展示了头部大行在企业级金融平台架构上的功能扩展；T：基于近期发布的业务更新；A：体现了后端数据集中化和自助服务设计；C：来源于 Banking Dive 权威报道及银行官方高管访谈。",
+      "dedupe_key": "Bank of America CashPro platform updates account hierarchies signer administration",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "美国银行在其 CashPro 平台上新增了账户层级、签名人管理以及数字化存款账户开立三项能力，旨在简化企业财务团队的日常行政任务并节省时间。该平台目前为约 35,000 家企业提供服务，今年前三季度处理了约 3.0 亿笔支付业务。",
+      "technical_interpretation": [
+        "平台通过将原本分散在后端服务和实现系统中的数据进行中心化处理，使客户端能够实时、主动地访问数据和洞察，反映了企业金融平台从传统单一的支付和报表工具向数据与洞察平台的演进。",
+        "针对企业复杂的组织架构与高频的权限变更需求，系统通过自助式签名人管理和账户层级配置，降低了人工服务成本并缩短了审批链路。",
+        "数字化存款账户开立（digitally enabled deposit account opening）依赖于前后端连通的实时状态追踪，解决了财务人员在跨部门协作和业务实体扩展时的时效压力。"
+      ],
+      "impact_analysis": [
+        "推动了企业数字银行业务向自动化和自助化演进，提升了大型银行平台对企业客户的粘性。",
+        "通过消除数字银行平台的使用摩擦，为同类商业银行在优化企业客户开户和权限管理体验方面提供了实践参考。"
+      ],
+      "stack_correlation": [
+        "企业财务系统在处理账户层级、权限变更与复杂审批时，对 BPMN 工作流引擎与企业级状态机的依赖度极高，可作为金融平台工作流编排的架构参考。"
+      ],
+      "follow_up_observations": [
+        "观察 CashPro 平台后续在数字化开户和签名人管理模块上的技术架构升级及客户采用率指标。",
+        "关注 Bank of America 在 CashPro 数据智能套件中引入更多高级实时分析能力的具体发布节点。"
+      ],
+      "tech_tags": [],
+      "description": "The bank&rsquo;s CashPro platform included account hierarchies among a handful of new tools meant to simplify digital banking administrative tasks for corporate clients.",
+      "pub_dt": "2026-12-07T11:31:20-05:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.025,
+          "title_sim": 0.6
         },
         "reason": "未匹配到历史事件，按新事件处理"
       }
@@ -376,34 +564,36 @@
   ],
   "meta": {
     "run_date": "2026-12-08",
-    "total_collected": 56,
-    "total_researched": 7,
-    "total_selected": 4,
+    "total_collected": 71,
+    "total_researched": 12,
+    "total_selected": 6,
     "distribution": {
-      "AI": 2,
+      "AI": 3,
       "FinTech": 2,
-      "Java": 0,
+      "Java": 1,
       "Industry": 0
     },
     "read_status_counts": {
-      "FULL_TEXT": 26,
-      "PARTIAL_TEXT": 4,
-      "ABSTRACT_ONLY": 2,
+      "FULL_TEXT": 25,
+      "PARTIAL_TEXT": 2,
+      "ABSTRACT_ONLY": 3,
       "TITLE_ONLY": 4,
-      "INACCESSIBLE": 0
+      "INACCESSIBLE": 2
     },
     "source_type_counts": {
-      "rss": 2,
       "infoq": 1,
-      "infoq_cn": 1
+      "regulator": 1,
+      "infoq_cn": 2,
+      "cncf": 1,
+      "bankingdive": 1
     },
-    "cross_verified": 2,
+    "cross_verified": 1,
     "excluded_reasons": {
       "excluded_keyword:高考": 1,
-      "stock_rating_noise": 3,
+      "status_INACCESSIBLE": 2,
+      "stock_rating_noise": 4,
+      "status_ABSTRACT_ONLY": 3,
       "status_TITLE_ONLY": 4,
-      "status_ABSTRACT_ONLY": 2,
-      "analysis_failed": 5,
       "score_below_70": 1,
       "same_event_duplicate": 1,
       "event_duplicate": 1
@@ -425,16 +615,16 @@
         "new_facts": []
       },
       {
-        "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-        "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+        "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+        "link": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/",
         "status": "NEW",
         "event_id": null,
         "reason": "未匹配到历史事件，按新事件处理",
         "new_facts": []
       },
       {
-        "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
-        "link": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/",
+        "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+        "link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
         "status": "NEW",
         "event_id": null,
         "reason": "未匹配到历史事件，按新事件处理",
@@ -443,6 +633,46 @@
       {
         "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
         "link": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Choosing a vendor-neutral AI coding harness",
+        "link": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+        "link": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Bank of America targets treasury teams’ time crunch",
+        "link": "https://www.bankingdive.com/news/bank-of-america-cashpro-digital-business-banking-treasury-teams/876571/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+        "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Spring Office Hours Podcast: S5E32 - Discover Spring AI Agent with Sébastien Deleuze",
+        "link": "https://spring.io/blog/2026/12/07/spring-office-hours-podcast-S5E32",
         "status": "NEW",
         "event_id": null,
         "reason": "未匹配到历史事件，按新事件处理",
@@ -462,21 +692,76 @@
       "items": 95,
       "created": 0,
       "updated": 95,
-      "skipped_unposted": 6
+      "skipped_unposted": 7
     },
     "cross_day_window_days": 7,
     "cross_day_published_window_days": 30
   },
   "synthesis": {
-    "ok": false,
-    "error": "day_synthesis_llm_failed",
-    "highlights": [],
-    "domain_summaries": {},
-    "insights": [],
-    "tracking": [],
-    "notes": "当日综合分析模型调用失败，本次日报不输出技术研判（避免生成无依据结论）。"
+    "highlights": [
+      "JDK 28 正式进入 Rampdown 第一阶段并确定了 12 个 GA 特性，同时 Java 生态中的 JHipster 和 Apache Camel 发布了重要更新。根据 Java News Roundup 的报道，JDK 28 主线源码库已分叉，为 2027 年 3 月的正式发布奠定基础。",
+      "英国金融行为监管局与英格兰银行联合发布了旨在通过代币化改造英国批发金融市场的路线图，计划在 2028 年推出永久性代币化证券发行结算机制与央行货币实时同步服务。"
+    ],
+    "domain_summaries": {
+      "AI": "AI 编码工具正在向企业级存量系统改造、多 Agent 协作和平台中立性演进。开源与商业项目在 harness 评估中持续围绕 MCP 协议和 AGENTS.md 推进标准化，同时底层硬件与操作系统（如 Arm AGI CPU 与 OpenCloudOS 9）正加速完成面向智能体工作负载的兼容认证。",
+      "FinTech": "金融机构正加速推进支付与结算体系的数字化改造。英国发布批发金融市场代币化路线图，而美国银行则在 CashPro 平台上扩展了自动化账户层级、签名人管理及数字化开户功能，提升企业财务端到端的自助管理效率。",
+      "Java": "Java 生态持续保持稳健的版本演进节奏。JDK 28 进入 Rampdown 第一阶段并锁定 12 个特性，JDK 29 专家组正式获得批准；同时，JHipster 9.5.0 跟进支持了 Spring Boot 4.2.0，Apache Camel 4.24.0 则通过更换命令行底层解析库实现了十倍的性能提升。",
+      "Industry": "今日暂无值得重点关注的新进展"
+    },
+    "insights": [
+      {
+        "title": "Java 生态微服务框架与底层工具链加速演进",
+        "fact": "根据 Java News Roundup 的报道，JHipster 9.5.0 发布并带来了对 Spring Boot 4.2.0 与 Spring Cloud 2026.0.0 的支持，Apache Camel 4.24.0 通过将 CLI 从 Picocli 迁移到 aesh 实现了十倍的性能提升。",
+        "trend": "现代 Java 企业级微服务框架正紧密对齐主线版本，基础开发工具链通过底层库重构实现显著性能优化。",
+        "impact": "有助于企业级应用在升级至最新 Spring 框架时获得更好的安全防护与性能体验。",
+        "implication": "技术团队在升级 Spring Boot 4.x 技术栈时，应同步评估底层开发工具链与安全配置（如防范漏洞策略）的兼容性。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "批发金融市场代币化与央行数字结算进入实质规划",
+        "fact": "根据英国金融行为监管局与英格兰银行联合发布的路线图，英国计划在 2028 年中之前建立发行和结算代币化证券的永久性监管政权，并通过实时同步服务实现代币化活动与央行货币的全方位集成。",
+        "trend": "批发金融市场正通过代币化和央行货币实时同步服务加速基础设施的数字化重构。",
+        "impact": "将显著提升批发金融市场的资本交易效率并降低结算成本，为全球金融机构带来新的合规与系统集成要求。",
+        "implication": "金融科技系统架构设计需要提前布局分布式账本与传统央行结算系统之间的通信、状态同步及合规保障机制。",
+        "confidence": "高",
+        "evidence_titles": [
+          "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "AI 编码代理工具正向多供应商中立与标准化集成演进",
+        "fact": "根据 CNCF TAG Developer Experience 社区的评估报告，开发者正通过评估多模型支持、沙箱隔离机制以及 AGENTS.md 和 MCP 等开放标准来选择供应商中立的 AI 编码 harnesses。",
+        "trend": "AI 编码代理工具正在从单一厂商绑定向依赖开放协议与多模型兼容的中立架构演进。",
+        "impact": "降低了企业引入 AI 编码工具时的技术锁定风险，推动了项目指令和工具集成的标准化。",
+        "implication": "在研发平台建设中，应优先采用支持 Model Context Protocol 与开放规范的 AI 编码代理方案，确保工具链的可移植性。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Choosing a vendor-neutral AI coding harness"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "JDK 28 GA 版本",
+        "focus": "跟踪 2027 年 3 月发布的 12 个 GA 特性（如 JEP 548 与 JEP 401）的最终实现状态。",
+        "reason": "评估高性能计算与内存优化特性的企业级落地可行性。",
+        "priority": "高"
+      },
+      {
+        "item": "英格兰银行实时同步服务 (Synchronisation Service)",
+        "focus": "跟踪 2028 年批发金融市场代币化及央行货币集成路线图的落地进展。",
+        "reason": "作为跨境与批发金融底层结算架构演进的重要风向标。",
+        "priority": "中"
+      }
+    ],
+    "notes": "今日入选情报覆盖了 Java 技术栈、AI 编码标准、金融科技代币化及数字银行账户管理，证据充分，支持各项研判。",
+    "ok": true
   },
-  "gate_errors": [
-    "G7_no_grounded_insight"
-  ]
+  "gate_errors": []
 }
