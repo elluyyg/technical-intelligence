@@ -1,0 +1,607 @@
+{
+  "tic_id": "TIC-D-20261210",
+  "run_date": "2026-12-10",
+  "tag": "#技术情报/2026/12/10",
+  "revision": null,
+  "selected": [
+    {
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "link": "https://www.qbitai.com/2026/12/516163.html",
+      "source": "量子位",
+      "source_kind": "rss",
+      "published_time": "2026-12-09T09:56:30+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文报道了英伟达开源推理模型工作《Nemotron-Cascade》荣获 NeurIPS 2026 最佳论文及其技术细节。",
+      "event_summary": "英伟达开源推理模型工作《Nemotron-Cascade》荣获 NeurIPS 2026 最佳论文。该模型抛弃了多领域混合强化学习，提出分阶段逐领域串行训练（Cascade RL）方法，实现了中小尺寸开源模型在编程和推理能力上的突破。",
+      "core_facts": [
+        "英伟达凭借开源推理模型工作《Nemotron-Cascade》夺得 NeurIPS 2026 主赛道四篇最佳论文之一。",
+        "《Nemotron-Cascade》团队抛弃了行业惯用的多领域混合强化学习，提出分阶段逐领域串行训练（Cascade RL）方法。",
+        "仅 14B 的开源模型在 LiveCodeBench 编程基准上反超了参数量近 48 倍的教师模型 DeepSeek-R1-0528（671B），并拿下 IOI 2025 银牌。"
+      ],
+      "fact_quotes": [
+        "英伟达凭借开源推理模型工作 《Nemotron-Cascade》 ，从 30709篇 有效投稿中杀出重围，夺得一席。",
+        "在《Nemotron-Cascade》论文中，团队抛弃了行业惯用的「多领域混合强化学习」，提出 分阶段逐领域串行训练 （Cascade RL） 。",
+        "凭借这社套方法，仅 14B 的开源模型在LiveCodeBench编程基准上，直接反超了参数量近 48倍 的教师模型 DeepSeek-R1-0528 （671B） ，并一举拿下 IOI 2025 （国际信息学奥赛） 银牌 。"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "Cascade RL 方法采用按领域逐级串行做强化学习的架构，避免了多领域混训时不同任务验证器耗时差异大及难以量身定制超参数的问题，同时实验表明后续逐领域的 RLVR 阶段极少削弱前置领域成绩。",
+        "在具体实现上全流程统一采用 verl 框架与严格在线的 GRPO 算法，并移除了 KL 散度惩罚项，通过双模无损融合、动态课程与异步加速、免沙盒的软件工程 RL 等工程手段提升了训练与推理效率。"
+      ],
+      "impact": [
+        "展示了通过创新的串行强化学习训练管线，中小尺寸开源模型（如 14B）能够在特定推理和编程基准上越级对标甚至超越超大规模模型，降低了前沿通用推理大模型的工程门槛。",
+        "彰显了学术界对英伟达完全开放权重、数据与训练配方开源路线的高度认可，有助于推动大模型后训练技术的进一步公开与普惠。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "关注英伟达后续发布的 Cascade 3 在同尺寸下编程与推理能力的实际表现。",
+        "验证 Cascade RL 框架在其他开源大模型（如 Spring AI 或 Java 生态结合的大模型推理管线）后训练中的实际迁移效果。"
+      ],
+      "score": 89.8,
+      "breakdown": {
+        "R": 85,
+        "I": 90,
+        "T": 95,
+        "A": 90,
+        "C": 90
+      },
+      "grade": "重点情报",
+      "score_reason": "R：聚焦于大模型推理强化学习与开源模型架构突破，与 AI 领域紧密相关；I：英伟达开源工作荣获 NeurIPS 2026 最佳论文，对大模型后训练路线具有重要示范意义；T：发布于 2026 年 12 月的最新顶会获奖成果，时效性极强；A：详细剖析了 Cascade RL、免沙盒软件工程 RL 等创新方法，技术价值极高；C：量子位等权威媒体报道，且有明确的论文与顶会获奖信息支撑。",
+      "dedupe_key": "Nvidia Nemotron Cascade NeurIPS 2026 best paper Cascade RL",
+      "cross_verified_publishers": 2,
+      "cross_publishers": [
+        "36Kr",
+        "凤凰网"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "英伟达开源推理模型工作《Nemotron-Cascade》荣获 NeurIPS 2026 最佳论文。该模型抛弃了多领域混合强化学习，提出分阶段逐领域串行训练（Cascade RL）方法，实现了中小尺寸开源模型在编程和推理能力上的突破。",
+      "technical_interpretation": [
+        "Cascade RL 方法采用按领域逐级串行做强化学习的架构，避免了多领域混训时不同任务验证器耗时差异大及难以量身定制超参数的问题，同时实验表明后续逐领域的 RLVR 阶段极少削弱前置领域成绩。",
+        "在具体实现上全流程统一采用 verl 框架与严格在线的 GRPO 算法，并移除了 KL 散度惩罚项，通过双模无损融合、动态课程与异步加速、免沙盒的软件工程 RL 等工程手段提升了训练与推理效率。"
+      ],
+      "impact_analysis": [
+        "展示了通过创新的串行强化学习训练管线，中小尺寸开源模型（如 14B）能够在特定推理和编程基准上越级对标甚至超越超大规模模型，降低了前沿通用推理大模型的工程门槛。",
+        "彰显了学术界对英伟达完全开放权重、数据与训练配方开源路线的高度认可，有助于推动大模型后训练技术的进一步公开与普惠。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "关注英伟达后续发布的 Cascade 3 在同尺寸下编程与推理能力的实际表现。",
+        "验证 Cascade RL 框架在其他开源大模型（如 Spring AI 或 Java 生态结合的大模型推理管线）后训练中的实际迁移效果。"
+      ],
+      "tech_tags": [],
+      "description": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "pub_dt": "2026-12-09T09:56:30+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.0462,
+          "level": "NONE",
+          "reason": "below_threshold(0.0462)",
+          "new_facts": [],
+          "facts_sim": 0.0318,
+          "title_sim": 0.0465
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席",
+      "link": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP",
+      "source": "InfoQ 中文",
+      "source_kind": "infoq_cn",
+      "published_time": "2026-12-09T22:53:58+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文主要报道了英伟达、微软、OpenAI 与 Notion 联合发起跨厂商 Agent 上下文互操作联盟，聚焦 AI 智能体上下文资产的可携带性。",
+      "event_summary": "当地时间 12 月 7 日，英伟达、微软、OpenAI 与 Notion 共同发布《可互操作上下文》公开信，宣布组建行业联盟并设立工作组。该联盟旨在推动 MCP、AGENTS.md、Agent Skills 和 Agent Plugins 四大现有规范的协同扩展与补全，实现 AI 智能体之间数据、记忆与上下文的跨平台迁移与共享，而 Anthropic 缺席该联盟。",
+      "core_facts": [
+        "英伟达、微软、OpenAI 与生产力软件公司 Notion 于当地时间 12 月 7 日共同发布了一封名为《可互操作上下文》的公开信，宣布组建行业联盟并设立工作组。",
+        "联盟的核心目标是让用户的 Agent 资产具备可携带性，具体涵盖 MCP、AGENTS.md、Agent Skills 以及 Agent Plugins 四大现有技术规范的扩展与补全。",
+        "联名信明确指出，用户的对话历史、长期记忆、个性化偏好设置以及厂商的专有模型参数完全可以留在单个 Agent 或宿主平台内部不对外开放。",
+        "MCP 的最初创造者 Anthropic 并不在四大联名发起方之列。"
+      ],
+      "fact_quotes": [
+        "当地时间 12 月 7 日，英伟达（Nvidia）、微软（Microsoft）、OpenAI 联合生产力软件公司 Notion 共同发布了一封名为 《可互操作上下文》（Interoperable Context） 的公开信，宣布组建行业联盟并设立工作组，推动不同 AI 智能体（Agent）之间实现数据、记忆与上下文的跨平台迁移与共享。",
+        "公开信明确点出了推动跨平台互通的四项现有技术规范，包括 MCP（模型上下文协议） 、 AGENTS.md 、 Agent Skills（智能体技能） 以及 Agent Plugins（智能体插件） 。",
+        "联名信明确写明， 用户的对话历史（Conversation histories）、长期记忆（Memories）、个性化偏好设置 ，以及厂商的专有模型参数，完全可以留在单个 Agent 或宿主平台内部不对外开放。",
+        "有意思的是，公开信虽然将 MCP（Model Context Protocol） 列为首要基础标准，但 MCP 的最初创造者 Anthropic 并不在此次四大联名发起方之列 。"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "联盟将 MCP、Agent Skills、AGENTS.md 和 Agent Plugins 打包作为起点，试图打通知识库共享、技能与插件跨端复用以及工件交接的完整工作流。",
+        "在技术边界上，联盟对数据主权进行了划分，要求企业知识库、项目操作指令、技能包等必须能自由带走，而对话历史、长期记忆和个性化偏好可以保留在私有状态，避免了隐私泄露风险。",
+        "通过将 MCP 纳入多方共治的联盟框架并叠加其他规范，可能有助于稀释单一厂商对底层协议的独占解释权。"
+      ],
+      "impact": [
+        "该联盟的成立标志着 AI 基础设施的竞争焦点从单点模型能力转向底层上下文协议的话语权争夺，将加速 Agent 运行时的标准化。",
+        "对用户与企业而言，上下文互通有助于终结数字失忆，降低多模型混用和工具迁移的重复劳动成本。"
+      ],
+      "stack_relations": [
+        "Spring AI、Java Agent、Agent 微服务生态在未来可能需要对接或兼容跨厂商的上下文互操作标准与 MCP 协议扩展。",
+        "MCP Server 与工具集建设需要关注底层上下文协议与技能规范在多平台互认层面的演进。"
+      ],
+      "follow_ups": [
+        "关注该联盟工作组后续开放招募的进展及新规范的发布情况。",
+        "观察 Anthropic 是否会对该跨厂商联盟采取应对措施或推出新的生态标准。"
+      ],
+      "score": 88.2,
+      "breakdown": {
+        "R": 85,
+        "I": 90,
+        "T": 95,
+        "A": 80,
+        "C": 90
+      },
+      "grade": "重点情报",
+      "score_reason": "相关性(85)：内容聚焦 AI 智能体上下文互操作与协议标准，契合 Agent 架构演进方向；影响力(90)：英伟达、微软、OpenAI 与 Notion 联合发起，对 AI 基础设施及生态格局具有重大影响；时效性(95)：报道发布于 2026 年 12 月 9 日，属于近期发生的重要行业事件；技术价值(80)：涉及多规范协同扩展、数据可携带性与私密状态划分等架构设计；可信度(90)：InfoQ 报道并引用了公开信及彭博社细节，信息源明确。",
+      "dedupe_key": "nvidia-microsoft-openai-notion-interoperable-context-alliance",
+      "cross_verified_publishers": 4,
+      "cross_publishers": [
+        "36Kr",
+        "news.qq.com",
+        "zgeo.com.cn",
+        "https://zgeo.net/"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "当地时间 12 月 7 日，英伟达、微软、OpenAI 与 Notion 共同发布《可互操作上下文》公开信，宣布组建行业联盟并设立工作组。该联盟旨在推动 MCP、AGENTS.md、Agent Skills 和 Agent Plugins 四大现有规范的协同扩展与补全，实现 AI 智能体之间数据、记忆与上下文的跨平台迁移与共享，而 Anthropic 缺席该联盟。",
+      "technical_interpretation": [
+        "联盟将 MCP、Agent Skills、AGENTS.md 和 Agent Plugins 打包作为起点，试图打通知识库共享、技能与插件跨端复用以及工件交接的完整工作流。",
+        "在技术边界上，联盟对数据主权进行了划分，要求企业知识库、项目操作指令、技能包等必须能自由带走，而对话历史、长期记忆和个性化偏好可以保留在私有状态，避免了隐私泄露风险。",
+        "通过将 MCP 纳入多方共治的联盟框架并叠加其他规范，可能有助于稀释单一厂商对底层协议的独占解释权。"
+      ],
+      "impact_analysis": [
+        "该联盟的成立标志着 AI 基础设施的竞争焦点从单点模型能力转向底层上下文协议的话语权争夺，将加速 Agent 运行时的标准化。",
+        "对用户与企业而言，上下文互通有助于终结数字失忆，降低多模型混用和工具迁移的重复劳动成本。"
+      ],
+      "stack_correlation": [
+        "Spring AI、Java Agent、Agent 微服务生态在未来可能需要对接或兼容跨厂商的上下文互操作标准与 MCP 协议扩展。",
+        "MCP Server 与工具集建设需要关注底层上下文协议与技能规范在多平台互认层面的演进。"
+      ],
+      "follow_up_observations": [
+        "关注该联盟工作组后续开放招募的进展及新规范的发布情况。",
+        "观察 Anthropic 是否会对该跨厂商联盟采取应对措施或推出新的生态标准。"
+      ],
+      "tech_tags": [
+        "MCP",
+        "Agent"
+      ],
+      "description": "点击查看原文>",
+      "pub_dt": "2026-12-09T22:53:58+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.3391,
+          "level": "NONE",
+          "reason": "below_threshold(0.3391)",
+          "new_facts": [],
+          "facts_sim": 0.0331,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "OpenAI Agents SDK v1.0.0-alpha.6",
+      "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+      "source": "OpenAI Agents SDK Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-09T05:58:13Z",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文介绍了 OpenAI Agents SDK v1.0.0-alpha.6 的发布及模型提供商选择、ChatGPT 本地登录、服务器托管对话历史等 AI Agent 框架相关更新。",
+      "event_summary": "OpenAI 发布了 Agents SDK v1.0.0-alpha.6 版本。该版本允许为每个 Agent 选择模型提供商并使用 ChatGPT 本地登录，取消了模型调用的默认限制（max_turns=None），并引入了服务器托管的对话历史及对 MCP 工具的 Guardian 审核机制等破坏性变更与功能改进。",
+      "core_facts": [
+        "Alpha.6 取消了每个运行默认 10 个模型调用的限制，将其设为无默认限制（max_turns=None），工具或 handoff 循环可能会持续运行并增加成本。",
+        "Alpha.6 引入了 Model Context Protocol (MCP) 工具的 Guardian 审核机制，通过 Agent(guardian=True) 可以让 Guardian 审核每个由 mcp_tools() 发现的工具调用。",
+        "Alpha.6 新增了通过捆绑的 Codex CLI 使用 ChatGPT 账号进行本地登录的功能，并通过传递 provider=ChatGPTProvider() 供运行或会话使用。"
+      ],
+      "fact_quotes": [
+        "Alpha.6 has no default limit (max_turns=None).",
+        "With Agent(guardian=True), Guardian now reviews each call to a tool discovered by mcp_tools(), including read-only tools.",
+        "Sign in with the bundled Codex CLI and pass provider=ChatGPTProvider() to the run or session."
+      ],
+      "quote_support_ratio": 0.667,
+      "tech_analysis": [
+        "框架通过引入 max_turns=None 取消了默认调用轮次限制，需显式配置参数防止死循环带来的资源耗尽。",
+        "通过支持多个模型提供商（ResponsesProvider、ChatCompletionsProvider、CallbackProvider、ChatGPTProvider）来增强多模型适配能力。",
+        "集成 Model Context Protocol (MCP) 并在调用链中加入 Guardian 审核，提升了外部工具调用的安全管控能力。"
+      ],
+      "impact": [
+        "为基于 OpenAI Agents SDK 的开发者提供了更灵活的模型供应选择和本地 ChatGPT 身份集成。",
+        "调整了默认的调用循环限制，促使开发者在实际生产中更加注意无限制循环对 Token 成本和网关稳定性的影响。"
+      ],
+      "stack_relations": [
+        "该 SDK 的架构设计涉及 Agent 微服务及工具集建设，对 Java 体系中探索 Spring AI 及 Agent 协同架构具有一定的参考价值。"
+      ],
+      "follow_ups": [
+        "关注后续版本是否会把此 alpha 版本推进到正式的 v1.0.0 稳定版。",
+        "观察 OpenAI Agents SDK 在多模型适配和 MCP 安全控制方面的后续 API 演进。"
+      ],
+      "score": 78.8,
+      "breakdown": {
+        "R": 75,
+        "I": 70,
+        "T": 85,
+        "A": 80,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R: 与 AI Agent 框架及工具集建设相关度较高；I: 带来多模型提供商选择和 MCP 安全审核等实际架构调整；T: 发布时间为 2026 年 12 月 9 日，时效性强；A: 涉及 Agent 循环控制、模型提供商抽象及 MCP 治理；C: 来源于 OpenAI 官方 GitHub Releases，事实完全可验证。",
+      "dedupe_key": "OpenAI Agents SDK v1.0.0-alpha.6 release",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "OpenAI 发布了 Agents SDK v1.0.0-alpha.6 版本。该版本允许为每个 Agent 选择模型提供商并使用 ChatGPT 本地登录，取消了模型调用的默认限制（max_turns=None），并引入了服务器托管的对话历史及对 MCP 工具的 Guardian 审核机制等破坏性变更与功能改进。",
+      "technical_interpretation": [
+        "框架通过引入 max_turns=None 取消了默认调用轮次限制，需显式配置参数防止死循环带来的资源耗尽。",
+        "通过支持多个模型提供商（ResponsesProvider、ChatCompletionsProvider、CallbackProvider、ChatGPTProvider）来增强多模型适配能力。",
+        "集成 Model Context Protocol (MCP) 并在调用链中加入 Guardian 审核，提升了外部工具调用的安全管控能力。"
+      ],
+      "impact_analysis": [
+        "为基于 OpenAI Agents SDK 的开发者提供了更灵活的模型供应选择和本地 ChatGPT 身份集成。",
+        "调整了默认的调用循环限制，促使开发者在实际生产中更加注意无限制循环对 Token 成本和网关稳定性的影响。"
+      ],
+      "stack_correlation": [
+        "该 SDK 的架构设计涉及 Agent 微服务及工具集建设，对 Java 体系中探索 Spring AI 及 Agent 协同架构具有一定的参考价值。"
+      ],
+      "follow_up_observations": [
+        "关注后续版本是否会把此 alpha 版本推进到正式的 v1.0.0 稳定版。",
+        "观察 OpenAI Agents SDK 在多模型适配和 MCP 安全控制方面的后续 API 演进。"
+      ],
+      "tech_tags": [
+        "MCP",
+        "Agent"
+      ],
+      "description": "Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance. Upgrading Breaking change in v1. Alpha.5 limited each run to 10 model calls by default. Alpha.6 has no default limit ( max_turns=None ). A tool or handoff loop can keep running and adding to your costs. Classic still defaults to 10 calls. #6541 To keep the alpha.5 limit, pass max_turns=10 whenever you call run() or stream() on an agent or session. For example, change await agent.run(prompt) to await agent.run(prompt, max_turns=10) . Set a finite limit for untrusted prompts. Handoffs share the limit. Each model call counts once, even if it requests several tools. The limit excludes native child agents and resets on the next turn. With max_turns=10 , the SDK raises MaxTurnsExceeded with code max_turns_exceeded before the 11th call. Check which tools have already run before retrying. Other behavior changes Model Context Protocol (MCP) tools. With Agent(guardian=True) , Guardian now reviews each call to a tool discovered by mcp_tools() , including read-only tools. Each review adds a model request and can block the call. To exempt a trusted tool, use its original name in mcp_tools(..., guardian={\"lookup\": False}) . Other tools inherit the agent setting. #6525 HTTP 401 errors. With a fixed API key, a 401 now ends the run without a RunRetrying event. If you handle connection errors or MaxTurnsExceeded , also catch RunError . For a 401, err.code == \"unauthorized\" , err.http_status_code == 401 , and err.retryable == False . Check both the key and gateway access before retrying. A 401 alone can't tell you which failed. #6538 Local workspaces. The SDK protects the user cache from command writes. It rejects cache paths with a symlink that local commands could replace. This can block a session even without hooks. Fix the link or move the cache outside directories the agent can write to. On Linux, check XDG_CACHE_HOME and its parents. #6538 Logging and serialization. ModelRequest now includes tool schemas and settings that can contain sensitive data, such as cache keys. Update strict serializers and log only the fields you need. #6556 Saved sessions and worker upgrades Back up shared session data. Upgrade all readers and writers before you enable new settings. Older experimental model-step workers reject the new cache fields. Before you roll back , check the snapshot version. Alpha.5 rejects snapshots that require blocking hooks (settings version 11), an explicit Codex home (12), or both (13). Even if alpha.5 can open a session, saving it again can discard cache, handoff, and tool output settings. Keep these sessions on compatible workers. Settings to restore on resume or check before rollback When you resume a session, supply its providers, credentials, callbacks, filters, and any explicit codex_home again. If handoffs need a default provider, set provider on the session. Do this even if the first agent has its own provider. Restore required tool policies and blocking hooks. Missing settings can raise session_bindings_required . Saving a session in alpha.5 can discard prompt_cache_key , prompt_cache_ttl , handoff_history , code_mode_max_output_tokens , and tool_output_token_limit . If you restore a backup, check for later turns and tool actions before replaying work. Changes since alpha.5 Model providers Agent.provider overrides the default you pass to run() , stream() , or session() . On handoff, the receiver uses its own provider or the session default. A model name alone doesn't select a provider. API keys remain the default, and ModelProvider still works. #6530 Import these providers from openai_agents.codex . Provider Use it for ResponsesProvider The Responses API, including hosted tools and Code Mode ChatCompletionsProvider Streaming Chat Completions with client-side history, direct function tools, and optional WAV input CallbackProvider An app-supplied adapter that streams Responses events ChatGPTProvider Local runs with a ChatGPT account and a model your plan supports Configure endpoints, callbacks, and WAV input Native child agents inherit the parent's provider. An agent called through as_tool() can choose its own. For remote endpoints, use HTTPS. HTTP works only on loopback addresses. The SDK leaves endpoints, credentials, and callbacks out of saved provider settings. With ChatCompletionsProvider(base_url=..., api_key=...) , set tool_mode=\"direct\" and subagents=False . An incomplete stream fails the run. With CallbackProvider(adapter=...) , your app manages history. The adapter receives a complete Responses request and returns an async iterator of Responses events. The SDK closes the iterator on completion or cancellation. The adapter also handles requests from native child agents and private Guardian reviews. Keep those requests out of logs. With a compatible Chat Completions model, pass WavInput(text=..., data=...) to run() or stream() on the agent or session. Supply a nonempty prompt and a PCM WAV recording smaller than 12 MiB. The audio must start within the first 128 RIFF chunks. The encoded request, including history, must fit in 16 MiB. The SDK saves the recording in history and sends it again on replay. Text-only input guardrails and providers that cannot replay audio reject this input. WavInput accepts recording bytes, with no support for file references or audio output. Local ChatGPT sign-in Sign in with the bundled Codex CLI and pass provider=ChatGPTProvider() to the run or session. The CLI refreshes your credentials. Missing, blank, or incomplete credentials stop the run with unauthorized before a model call. The SDK never falls back to an API key. #6559 #6581 #6582 Sign in, check the account, and configure local sessions Run these commands in the Python environment where you installed alpha.6. Login commands require -I . The login command opens a browser. To use a device code, add --device-auth to that command. python -I -m openai_agents.codex login python -I -m openai_agents.codex login status Look for Logged in using ChatGPT . A saved API key can also produce a successful exit code. Use await agent.run(prompt, provider=ChatGPTProvider()) for a single run. For handoffs, set the provider on the session so all agents use ChatGPT. You can't mix providers in these handoffs. Run with environment=None or LocalEnvironment and the built-in OpenAI endpoints. Account access and usage limits apply. Keep your login private. Third-party apps that register their own clients need the separate Sign in with ChatGPT flow . This mode excludes sandboxes, workload identity, and overrides for endpoints or login settings. It also excludes model input filters, model request and response hooks, and server-managed history. The SDK removes the creator's account and user IDs from session metadata when saving or restoring a session. This includes child sessions and interrupted history. Messages, tool data, and paths can still contain sensitive information. Server-managed conversation history The Responses API can now keep conversation history for Agent.run() and Agent.stream() . Server storage is off by default ( store_response=False ). #6531 #6558 Goal Argument Store the first response store_response=True Continue from a stored response previous_response_id=first.usage.responses[-1].response_id Continue an existing server conversation server_conversation_id=your_conversation_id All three options select standard Responses. Either ID enables storage, so pass only one. The deprecated conversation_id still identifies a local store entry. Set tool_mode=\"direct\" , subagents=False , and environment=None . Even agents with no declared tools can expose implicit Code Mode tools. Server history supports only direct function tools. Input guardrails still run. When the server stores history, omit local state and storage. Leave auto_compact_token_limit unset. Server history also excludes handoffs, Guardian, model input filters, output guardrails, and structured output. Python example and limits for server-managed history Run this example only if your project allows server storage. Set OPENAI_API_KEY to your API key and OPENAI_MODEL to a model that supports standard Responses. The script makes two billable requests. The second uses the first response's ID. Expect the model to name Seattle. import asyncio import os from openai_agents import Agent async def main (): agent = Agent ( model = os . environ [ \"OPENAI_MODEL\" ], tool_mode = \"direct\" , subagents = False ) first = await agent . run ( \"Remember Seattle.\" , store_response = True ) second = await agent . run ( \"Which city did I name?\" , previous_response_id = first . usage . responses [ - 1 ]. response_id , ) print ( second . output_text ) asyncio . run ( main ()) The returned local state covers only the current turn. The SDK disables local compaction. In a tool loop, the SDK matches results by call ID and sends only new results. It rejects duplicate call IDs. If a reply is lost, check the server's history before retrying. The SDK stops when it can't confirm whether the server recorded the previous response. Prompt caching and Responses settings By default, the SDK derives a cache key from the session. To share a key across agents, set Agent.prompt_cache_key on each one. Scope it to a customer or workspace. Sharing a key doesn't guarantee a cache hit. #6560 On supported Responses models, prompt_cache_ttl accepts \"30m\" or \"12h\" . Omit it to keep the provider default. Longer lifetimes can increase cache-write costs. Saved sessions and experimental model steps carry the key and lifetime. Set cache breakpoints and select standard Responses For one request, set ModelInput.prompt_cache_options in a model_input_filter . For example, use {\"mode\": \"explicit\", \"ttl\": \"30m\"} and add prompt_cache_breakpoint={\"mode\": \"explicit\"} to supported content blocks. None keeps the runtime's options. Filter edits affect the main agent's request and stay out of saved history. Set standard_responses=True on ResponsesProvider to override a model's Responses Lite default. The following controls also select standard Responses. Check that your model supports each one. #6558 parallel_tool_calls controls whether the model can call tools in parallel. verbosity accepts \"low\" , \"medium\" , or \"high\" . prompt_cache_retention accepts \"in_memory\" or \"24h\" . This older setting is separate from prompt_cache_ttl . All three controls use the local HTTP relay. Setting only standard_responses=True on the session's default provider doesn't start it. Local relay and proxy settings If you use a proxy, include 127.0.0.1 in NO_PROXY . The SDK routes some requests through a private HTTP relay on your machine. Server history, per-agent Responses endpoints, callbacks, Chat Completions, model hooks, and input filters use this relay. Each request must fit in 16 MiB, including history and media. #6530 #6531 #6558 Classic SQLite imports You can now import a completed Classic text conversation into a Codex session with the same ID. Back up the database and stop Classic writers first. Open the database with SQLiteSessionStorage , then call await storage.import_classic(session_id, agent=agent) once. Opening a session alone doesn't import it. #6529 #6573 The import copies user and assistant text from the default agent_sessions and agent_messages tables. It leaves the Classic rows intact and makes no model or tool calls. Later turns go into the new Codex snapshot. Python example and import errors Save this as import_session.py . Set OPENAI_API_KEY and OPENAI_MODEL . Run python import_session.py history.db seattle , replacing history.db and seattle with your database path and session ID. The follow-up question makes a billable request and saves the new turn. Omit the import_classic call on later runs. import asyncio import os import sys from openai_agents import Agent from openai_agents . codex import SQLiteSessionStorage async def main ( path , session_id ): agent = Agent ( model = os . environ [ \"OPENAI_MODEL\" ], subagents = False ) storage = SQLiteSessionStorage ( path ) await storage . import_classic ( session_id , agent = agent ) async with agent . session ( storage = storage , session_id = session_id , environment = None ) as session : result = await session . run ( \"What did we discuss?\" ) print ( result . output_text ) asyncio . run ( main ( * sys . argv [ 1 :])) Error What to check classic_session_not_found Check the database path, default table names, and Classic session ID. session_exists A v1 session already has this ID. Open that session if you already imported it. unsupported_classic_history Keep using openai_agents.classic for empty, incomplete, malformed, or mixed-branch histories, and for histories with privileged messages, tool calls, or media. For Advanced SQLite, the message IDs must match the main branch in order. The importer rejects messages from other branches, including orphaned messages from deleted branches. It checks the history before creating a v1 snapshot. Reopening saved sessions Retired tools. To reopen a completed session after removing a function, omit it from tools . Pass the old name to the current agent, as in retired_tools=[\"old_lookup\"] . Its previous results stay in history. You can drop the list after the next successful save. Retiring a tool can't change an interrupted turn or bypass required handlers, approvals, or policies. #6557 Personal files. Pass an existing, trusted directory as codex_home for one session. Codex uses it for login settings, personal files, and local skills without changing the process environment. Set CODEX_HOME to the same directory when signing in. #6538 #6559 How Codex finds personal files and resumes approvals If you omit codex_home , Codex uses CODEX_HOME or ~/.codex . An invalid explicit path fails. To load personal instructions, set load_user_instructions=True . To load configuration, set load_config=True . Runtime files stay in a private temporary directory, but saved history can include personal instructions and skill content. When you resume a pending agent-tool approval with Agent.resume_approval() , supply the provider and directory again. Handoff history and tool output By default, handoff_history=\"all\" keeps the full context. Set handoff_history=\"messages\" on the receiving agent to pass only visible user and assistant messages plus trusted runtime guidance. The receiver uses its own instructions and tools. The setting applies when an agent takes over and when control returns to it. #6561 Messages-only handoffs leave out reasoning, tool calls, results, and internal compaction records. Put any tool facts the receiver needs in a visible message. The saved audit history stays intact. A messages-only handoff can't enter or leave a Guardian agent. Two Agent settings control how much tool output the model sees. You may need to raise both to show more of a large Code Mode result. Neither setting limits the final answer. #6562 Setting What it limits Default code_mode_max_output_tokens The result of each Code Mode exec or wait 10,000 tokens tool_output_token_limit Tool output in model history, including direct function results Model or loaded configuration Output limit ranges and overrides An explicit exec pragma or a wait call's max_tokens takes precedence over code_mode_max_output_tokens . Set whole numbers from zero through 2**53 - 1 for Code Mode and zero through 2**63 - 1 for tool history. Saved sessions keep both settings when you reopen them. Use None to restore the default. The host's byte and media limits still apply. Guardian and tool policies When enabled, Guardian reviews individual MCP calls before dispatch, including calls inside Code Mode. An app denial or failed review blocks the call. Private reviews stay out of model hooks, streams, and saved history. #6525 Command hooks. You can now load a reviewed hooks.json file with Hook.from_file() . For a synchronous PreToolUse command, set on_failure=\"block\" to deny a tool call if the command fails or times out. The default remains \"continue\" . An explicit denial always blocks the call. #6528 #6532 Private policy checks. Use Hook.mcp_tool() in a LocalEnvironment to ask an MCP server whether a tool call can proceed. The check also covers matching calls from native child agents. An allow decision still leaves normal checks, including app approval, in place. #6540 Configure Guardian, load trusted hooks, and restore them on resume Guardian checks the conversation, server name, tool name and description, and transformed arguments. On mcp_tools() , guardian={\"save\": True} requires a Guardian-enabled agent. Steering can revoke a queued call before the transport sends it. Rediscover tools and supply the required policies on resume or reconnect. Call Hook.from_file(path, trusted_sha256=digest) with an absolute path to a personal or project file. Use the lowercase SHA-256 digest of the bytes you reviewed. Passing trusted_sha256=None skips the file. The SDK limits files to 1 MiB and rejects duplicate or unsupported fields. The SDK checks the digest again on open and resume. Review changed files before loading them. The SDK doesn't discover files automatically or verify the scripts they invoke. Review those scripts separately. In a hook file, use \"onFailure\": \"block\" . On resume, supply every blocking hook with the same command, matcher, and timeout. You can reorder hooks or add new ones. A handoff activates the receiver's hooks. Run a private MCP policy server Use Hook.mcp_tool(command=..., tool=..., args=..., matcher=..., timeout=30) . Supply a trusted absolute executable path and pass arguments separately. The SDK launches the server without a shell. On resume, use the same working directory. Keep the executable, its dependencies, and the Python environment outside the agent's control. Sandboxed commands cannot write to the SDK runtime. The SDK rejects launchers those commands could replace. Leave the policy tool out of Agent.tools . The policy tool receives tool_name , tool_input , and tool_use_id . Request metadata includes threadId . Return one text item containing allow or deny . A denial, error, timeout, or ambiguous reply blocks the call. The SDK never retries a submitted decision. Streaming and diagnostics StreamText clears unfinished text when a stream retries and keeps completed messages. Raw events stay unchanged. #6555 RunHooks.on_model_request exposes the final tool declarations and selected request settings for each attempt. #6556 Bash PostToolUse hooks can now report tool_exit_code , including for commands that finish through write_stdin . If the field is missing, the status is unknown. #6538 Set startup_stderr=True on sandbox_stdio_server() to capture up to the last 8 KiB of startup stderr. The output can contain secrets. Capture is off by default. #6538 Update a streaming display and inspect request or error details Import StreamText from openai_agents.codex.extensions.output . Create a new display = StreamText() for each turn and pass every event to display.update(event) . Leave the display unchanged for None . Otherwise, replace the displayed text with the return value, even for \"\" . For append-only output, print display.text at the end, as in the updated multi-turn example. Use accept_output() when your app must approve the text. ModelRequest.tools contains copies of the final top-level tool declarations. Incremental tool catalogs stay in input . ModelRequest.request_options includes selected cache, reasoning, output, and tool settings. The SDK omits unset options, arbitrary metadata, headers, endpoint URLs, and credentials. Editing the copy doesn't change the request. The runtime supplies an integer tool_exit_code when it can identify the completed process. The tool_response field still contains text. For sandbox MCP startup failures, read the raw bytes from SandboxMCPStartupError.stderr_tail . The exception message omits them. Capture ends after initialization. Runtime, packaging, and documentation The Python package is now 1.0.0a6 . The embedded Codex runtime and openai-codex-cli-bin move from 0.172.0 to 0.173.0 . #6532 #6590 Experimental model steps can still read older tool-output metadata. They reject per-agent providers, WAV input, and required Guardian checks. #6530 #6525 Changes to guides, examples, and source builds The README, quickstart, and docs home page now agree on the four alpha.5 wheel links, checksums, and version checks. Tests check all four install URLs and source links. #6527 The guides clarify SQLite worker upgrades, Temporal examples, and how custom instructions replace the default prompt. To append instructions, use instructions_mode=\"codex\" . New reference pages cover model input, providers, input and output guardrails, and skills. #6527 The runtime guide now explains per-session settings and call limits. The release checklist now calls for a comparison with the previous alpha and migration advice for changed defaults. #6538 #6541 Guardian and command hooks now depend directly on codex-analytics , codex-guardian-context , codex-guardian-reviewer , codex-websocket-client , axum , base64 , hyper , hyper-util , regex , tokio-tungstenite , and uuid . The build enables Tokio's io-util and time features. Wheel users have no extra build steps. #6525 #6538 The native crate version is 1.0.0-alpha.6 . Both the Python and native lockfiles reflect the new package versions. #6590 Install alpha.6 Use a fresh virtual environment with 64-bit CPython 3.10 through 3.14. Both v0 and v1 use the package name openai-agents . Installing v1 replaces v0 in that environment. A plain pip install openai-agents can select v0. In Python, import v1 as openai_agents . Choose your platform below. Each command checks the wheel's SHA-256 hash against the release build . The wheel includes the native runtime. You don't need a separate Codex CLI. macOS 11 or later on Apple Silicon python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.6/openai_agents-1.0.0a6-cp310-abi3-macosx_11_0_arm64.whl#sha256=d5c33cfc5e437daa2b6c14100fdb7404a2d828163615425bbd9c7d4055e4b9bb \" Linux x86-64 with glibc 2.28 or later python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.6/openai_agents-1.0.0a6-cp310-abi3-manylinux_2_28_x86_64.whl#sha256=413ba61eddf2dc6a1a8162c72f6e9c803ecf93687c5b51f1fda4151856552f8d \" Linux ARM64 with glibc 2.28 or later python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.6/openai_agents-1.0.0a6-cp310-abi3-manylinux_2_28_aarch64.whl#sha256=39eee4ebb696b41abc56a9b642cbeaa2b33988737f792a96879b0beacb8d199f \" Windows x64 python - m pip install -- only - binary = :all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.6/openai_agents-1.0.0a6-cp310-abi3-win_amd64.whl#sha256=d8aac749b7dd75c0b41b8f599709d0f79b6909b2225a0c28e7cbba4b62aecb99 \" Check the installation These checks make no model requests. The first command should print 1.0.0a6 for the Python SDK. The second should print 0.173.0 for Codex, with or without --version . python -I -c \" from openai_agents import __version__; print(__version__) \" python -I -m openai_agents.codex Run a history tutor Set OPENAI_API_KEY to your API key and OPENAI_MODEL to a model your project can use. Save the following code as tutor.py , then run python tutor.py . The request is billable. Expect an answer such as \"The Western Roman Empire fell in 476 CE.\" import asyncio import os from openai_agents import Agent async def main (): agent = Agent ( model = os . environ [ \"OPENAI_MODEL\" ], instructions = \"Answer history questions clearly and concisely.\" , ) prompt = \"When did the Western Roman Empire fall?\" result = await agent . run ( prompt ) print ( result . output_text ) asyncio . run ( main ()) Compare all changes since alpha.5 · View the release commit",
+      "pub_dt": "2026-12-09T05:58:13+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.039,
+          "title_sim": 0.9167
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "source": "Kubernetes Blog",
+      "source_kind": "k8s",
+      "published_time": "2026-12-08T10:00:00-08:00",
+      "status": "FULL_TEXT",
+      "domain": "Industry",
+      "domain_reason": "原文介绍 Kubernetes 批处理任务队列管理组件 Kueue 与自动扩缩容工具 Karpenter 的集成，属于云计算与容器编排基础设施领域。",
+      "event_summary": "Kueue 发布 v0.21 版本并引入了 CapacityBuffer 准入检查机制，允许其在作业调度前通过 CapacityBuffer API 向 Karpenter 请求容量并等待容量就绪。该功能解决了过去作业在节点尚未准备好时即被准入、导致资源空占或分布式训练空转的问题。",
+      "core_facts": [
+        "Kueue v0.21 引入了 CapacityBuffer 准入检查，这是一个 alpha 阶段的特性，用于填补 Kueue 在 Karpenter 集群上无法等待容量就绪的空白。",
+        "CapacityBuffer 会请求 autoscaler 在集群中为给定形状的多个 Pod 预留空间，Kueue 在 Karpenter 报告缓冲区有空间后才准入工作负载。",
+        "该功能需要 Kueue v0.21 或更高版本并启用 CapacityBufferACC 特性门槛，以及 Karpenter v1.14 或更高版本并启用 CapacityBuffer 特性门槛。",
+        "当前集成存在局限性，例如 Kueue 会在 Pod 创建后立即删除 CapacityBuffer，且 Karpenter 的状态上报可能在节点仍在启动时就显示缓冲区有空间。"
+      ],
+      "fact_quotes": [
+        "Kueue v0.21 adds a CapacityBuffer admission check , an alpha feature that closes this gap.",
+        "A CapacityBuffer asks an autoscaler to keep room in the cluster for a number of Pods with a given shape.",
+        "You need Kueue v0.21 or later, with the alpha APIs installed and the CapacityBufferACC feature gate enabled , and Karpenter v1.14 or later, with its alpha CapacityBuffer feature gate enabled.",
+        "Today, Kueue deletes a workload's CapacityBuffer once the workload's Pods are created."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "技术实现机制：通过引入 CapacityBuffer API 和 CapacityBufferConfig 资源，让 Kueue 与 Karpenter 建立容量感知的准入流程，将原先基于配额（Quota）的准入推进到基于实际底层计算容量（Capacity）的准入。",
+        "解决的问题：避免了作业过早准入导致的 Pod 长期处于 Pending 状态、无效占用配额，以及分布式训练中部分 worker 启动后在昂贵加速卡上空转的低效问题。",
+        "架构局限性：由于是 alpha 阶段，当前存在 Karpenter 状态误报（节点尚在启动时即判定有空间）以及缺乏“无法配置容量”的失败反馈信号等局限，导致 Kueue 只能被动等待超时。"
+      ],
+      "impact": [
+        "提升了 Kubernetes 集群上运行大规模批处理和 AI/ML 工作负载时的资源利用效率和调度准确性。",
+        "完善了 Kueue 生态与 Karpenter 的集成能力，为云原生自动扩缩容与批处理队列管理的协同提供了标准设计路径（KEP-5133）。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "关注 Kueue 与 Karpenter 后续版本中 CapacityBuffer 特性从 alpha 向 beta/stable 的演进情况。",
+        "跟进 KEP-5133 后续关于可重叠容量缓冲区（Capped CapacityBuffers）和跨 autoscaler 通用状态条件的 upstream 进展。"
+      ],
+      "score": 75.5,
+      "breakdown": {
+        "R": 50,
+        "I": 75,
+        "T": 90,
+        "A": 80,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R 分数适中，因该情报属于云原生基础设施，与 Java/微服务栈无直接耦合；I 分数较高，解决了 AI/ML 和批处理在弹性集群中的调度痛点；T 时效性极高，发布于 2026 年 12 月；A 具备良好的架构创新性（容量感知准入机制）；C 信源来自 Kubernetes 官方博客，细节详实完全可验证。",
+      "dedupe_key": "Kueue Karpenter CapacityBuffer admission check",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Kueue 发布 v0.21 版本并引入了 CapacityBuffer 准入检查机制，允许其在作业调度前通过 CapacityBuffer API 向 Karpenter 请求容量并等待容量就绪。该功能解决了过去作业在节点尚未准备好时即被准入、导致资源空占或分布式训练空转的问题。",
+      "technical_interpretation": [
+        "技术实现机制：通过引入 CapacityBuffer API 和 CapacityBufferConfig 资源，让 Kueue 与 Karpenter 建立容量感知的准入流程，将原先基于配额（Quota）的准入推进到基于实际底层计算容量（Capacity）的准入。",
+        "解决的问题：避免了作业过早准入导致的 Pod 长期处于 Pending 状态、无效占用配额，以及分布式训练中部分 worker 启动后在昂贵加速卡上空转的低效问题。",
+        "架构局限性：由于是 alpha 阶段，当前存在 Karpenter 状态误报（节点尚在启动时即判定有空间）以及缺乏“无法配置容量”的失败反馈信号等局限，导致 Kueue 只能被动等待超时。"
+      ],
+      "impact_analysis": [
+        "提升了 Kubernetes 集群上运行大规模批处理和 AI/ML 工作负载时的资源利用效率和调度准确性。",
+        "完善了 Kueue 生态与 Karpenter 的集成能力，为云原生自动扩缩容与批处理队列管理的协同提供了标准设计路径（KEP-5133）。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "关注 Kueue 与 Karpenter 后续版本中 CapacityBuffer 特性从 alpha 向 beta/stable 的演进情况。",
+        "跟进 KEP-5133 后续关于可重叠容量缓冲区（Capped CapacityBuffers）和跨 autoscaler 通用状态条件的 upstream 进展。"
+      ],
+      "tech_tags": [],
+      "description": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready. Kueue v0.21 adds a CapacityBuffer admission check , an alpha feature that closes this gap. Kueue now asks the autoscaler for capacity through the CapacityBuffer API, which Karpenter supports, and admits a workload only after Karpenter reports that it has room for it. Quota is not capacity Kueue admits a workload when its ClusterQueue has enough quota for it. Quota is a budget: it says how much CPU, GPUs, or other resources a team may use, not how many nodes exist right now. On a cluster that scales with demand, the nodes for that quota may not exist yet. For example, a team can have quota for 16 GPUs while the cluster has no GPU nodes at all, because they are only added when needed. When Kueue admits such a workload, the job starts and creates its Pods, but there is nowhere to run them yet. The Pods stay Pending until the new nodes are ready, and while they wait, the workload holds quota that other workloads in the queue could have used. For a distributed training job, whose workers only make progress together, it is worse: the workers that start first sit idle on expensive accelerators until the nodes for the other workers are ready. Kueue already solves this for Cluster Autoscaler with the ProvisioningRequest admission check : Kueue asks Cluster Autoscaler for the capacity and admits the workload once it is provisioned. Karpenter does not implement ProvisioningRequest, so clusters that use Karpenter had no way to make Kueue wait for capacity. The CapacityBuffer admission check brings the same idea to Karpenter. How it works A CapacityBuffer asks an autoscaler to keep room in the cluster for a number of Pods with a given shape. The CapacityBuffer admission check uses it to make Kueue wait for capacity: Kueue reserves quota for the workload, as usual. Kueue creates a CapacityBuffer for the workload's Pods. Karpenter sees the CapacityBuffer and tries to make room for the Pods, adding nodes if needed. Once Karpenter reports that the buffer has room, Kueue admits the workload, and the job starts on that capacity. If the capacity does not arrive before the configured timeout, Kueue releases the quota so other workloads can use it, puts the workload back in the queue, and tries again later. The CapacityBuffer admission check documentation describes the details, such as which parts of a workload get a CapacityBuffer and the states the check goes through. Getting started You need Kueue v0.21 or later, with the alpha APIs installed and the CapacityBufferACC feature gate enabled , and Karpenter v1.14 or later, with its alpha CapacityBuffer feature gate enabled. The setup is small. A CapacityBufferConfig says which resources need capacity first and how long to wait for it: apiVersion : kueue.x-k8s.io/v1alpha1 kind : CapacityBufferConfig metadata : name : capacity-buffer-config spec : managedResources : - nvidia.com/gpu timeoutSeconds : 600 timeoutSeconds is optional. If it is unset, Kueue waits for the capacity without a limit. Set it long enough to cover how long new nodes take to start in your cluster. An AdmissionCheck with the kueue.x-k8s.io/capacity-buffer controller refers to it, and a ClusterQueue lists that AdmissionCheck. From then on, Kueue waits for Karpenter's capacity before it admits workloads that request GPUs from that ClusterQueue. The documentation has the complete setup and an example Job. What's next The CapacityBuffer admission check is alpha, and the documentation lists its current limitations. Upstream work on CapacityBuffers would improve the integration: Today, Kueue deletes a workload's CapacityBuffer once the workload's Pods are created. Capped CapacityBuffers would let the autoscaler count the workload's own Pods against the buffer, so Kueue could keep the buffer for as long as the workload runs. Each autoscaler currently reports CapacityBuffer status in its own way, and Karpenter's can say that a buffer has room while its new nodes are still starting. A common status condition across autoscalers would report capacity only on nodes that are ready to run Pods, so Kueue could read the same signal from any autoscaler that implements CapacityBuffers. Karpenter does not yet report whether missing capacity is only temporarily unavailable or cannot be provisioned at all, so Kueue cannot decide whether a workload should keep waiting or be rejected, and waits until the timeout. A signal for capacity that cannot be provisioned would let Kueue reject such workloads instead of waiting. Get involved The design is described in KEP-5133 . If you try the feature, feedback is very welcome, whether it works well for you or you run into problems. You can share it in the Kueue or Karpenter repositories, or in the #wg-batch or #karpenter channels on Kubernetes Slack.",
+      "pub_dt": "2026-12-08T10:00:00-08:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0429,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    }
+  ],
+  "meta": {
+    "run_date": "2026-12-10",
+    "total_collected": 104,
+    "total_researched": 12,
+    "total_selected": 4,
+    "distribution": {
+      "AI": 3,
+      "FinTech": 0,
+      "Java": 0,
+      "Industry": 1
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 21,
+      "PARTIAL_TEXT": 4,
+      "ABSTRACT_ONLY": 1,
+      "TITLE_ONLY": 4,
+      "INACCESSIBLE": 6
+    },
+    "source_type_counts": {
+      "rss": 1,
+      "infoq_cn": 1,
+      "github": 1,
+      "k8s": 1
+    },
+    "cross_verified": 2,
+    "excluded_reasons": {
+      "excluded_keyword:明星": 1,
+      "stock_rating_noise": 7,
+      "status_INACCESSIBLE": 6,
+      "status_TITLE_ONLY": 4,
+      "status_ABSTRACT_ONLY": 1,
+      "score_below_70": 1,
+      "same_event_duplicate": 1,
+      "event_duplicate": 2,
+      "final_gate_duplicate": 2
+    },
+    "merged_duplicates": [
+      {
+        "dropped": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+        "kept": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+        "reason": "same_event_duplicate"
+      }
+    ],
+    "event_decisions": [
+      {
+        "title": "This Week in Spring - December 8th, 2026",
+        "link": "https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026",
+        "status": "DUPLICATE",
+        "event_id": "EV-b73960804086523b",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+        "link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+        "status": "DUPLICATE",
+        "event_id": "EV-231119333eeb86ba",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+        "link": "https://www.qbitai.com/2026/12/516163.html",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席",
+        "link": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Is your language runtime part of the app or part of the platform?",
+        "link": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+        "status": "UPDATED",
+        "event_id": "EV-50d5c054e0b30cbc",
+        "reason": "已有事件出现可验证新事实（4 条）",
+        "new_facts": [
+          "Kubernetes 提供了三种分发语言运行时的模式，包括应用镜像内部置运行时、使用镜像卷分离运行时与应用，以及通过 containerd shim 实现节点级运行时。",
+          "镜像卷（KEP-4639）允许 Pod 将 OCI 镜像作为只读卷挂载，该特性在 Kubernetes 1.36 中达到稳定状态。",
+          "Brewlet 是一个开源项目，将 WebAssembly 的 containerd shim 模式应用到 Java、Python、Node.js、.NET 和 PHP 等语言运行时中。",
+          "第三种模式下，应用镜像仅包含 /app 下的文件和一个启动描述符，工作负载在标准 Deployment 中引用批准的运行时 ID 和 RuntimeClass。"
+        ]
+      },
+      {
+        "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+        "link": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/",
+        "status": "UPDATED",
+        "event_id": "EV-6afbb61b751c6b80",
+        "reason": "已有事件出现可验证新事实（3 条）",
+        "new_facts": [
+          "Mark Reinhold 正式宣布 JDK 28 进入 Rampdown Phase One 阶段，主线源码库已分叉至 JDK 稳定库，最终将包含 12 项功能并在 2027 年 3 月发布 GA 版本。",
+          "JSR 404（Java SE 29）正式批准了四成员专家组，成员包括 Simon Ritter、Iris Clark、Stephan Herrmann 和 Christoph Langer，由 Clark 担任规范主管。",
+          "JobRunr 9.1.0 发布，支持 Quarkus 4，并在运行 JDK 25 及以上版本的应用中通过 Class-File API 解析 JobLambda 实例。"
+        ]
+      },
+      {
+        "title": "OpenAI Agents SDK v1.0.0-alpha.6",
+        "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+        "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+        "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Spring Office Hours Podcast: S5E32 - Discover Spring AI Agent with Sébastien Deleuze",
+        "link": "https://spring.io/blog/2026/12/07/spring-office-hours-podcast-S5E32",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Is your language runtime part of the app or part of the platform?",
+        "link": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+        "status": "DROPPED_BY_FINAL_GATE",
+        "event_id": "EV-50d5c054e0b30cbc",
+        "reason": "发布前门禁判定为重复/无新事实，已重新筛选并重新渲染",
+        "new_facts": []
+      },
+      {
+        "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+        "link": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/",
+        "status": "DROPPED_BY_FINAL_GATE",
+        "event_id": "EV-6afbb61b751c6b80",
+        "reason": "发布前门禁判定为重复/无新事实，已重新筛选并重新渲染",
+        "new_facts": []
+      }
+    ],
+    "event_sync": {
+      "archives": 21,
+      "items": 105,
+      "created": 0,
+      "updated": 105,
+      "skipped_unposted": 6
+    },
+    "cross_day_window_days": 7,
+    "cross_day_published_window_days": 30
+  },
+  "synthesis": {
+    "highlights": [
+      "英伟达开源的 14B 推理模型《Nemotron-Cascade》荣获 NeurIPS 2026 最佳论文，采用分阶段逐领域串行训练（Cascade RL）方法，在编程基准上反超超大规模模型。相关情报见《浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕》。",
+      "英伟达、微软、OpenAI 与 Notion 联合发布《可互操作上下文》公开信并组建行业联盟，推动 MCP、AGENTS.md 等四大规范协同扩展，而 Anthropic 缺席。相关情报见《英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席》。",
+      "JDK 28 正式进入 Rampdown Phase One 阶段并冻结包含 12 项功能的 GA 发布集，同时 JSR 404 获批成立 JDK 29 专家组。相关情报见《Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster》。"
+    ],
+    "domain_summaries": {
+      "AI": "AI 领域在开源模型训练和多 Agent 协议生态上进展显著。英伟达凭借《Nemotron-Cascade》展示了中小尺寸模型通过串行强化学习越级对标巨型模型的潜力；同时，英伟达、微软、OpenAI 等厂商发起可互操作上下文联盟，加速 Agent 运行时与底层协议标准化。",
+      "FinTech": "今日暂无值得重点关注的新进展。",
+      "Java": "Java 生态正稳步推进版本演进，JDK 28 进入 Rampdown 阶段确定了 12 项功能，JSR 404 正式批准成立 JDK 29 专家组。同时，主流生态框架（如 JHipster 9.5.0 和 JobRunr 9.1.0）持续更新以适配 Spring Boot 4.x 并集成 JDK 新特性及漏洞防御机制。",
+      "Industry": "云原生与容器编排领域迎来基础设施协同升级，Kubernetes 的 Kueue v0.21 引入 CapacityBuffer 准入检查机制，打通了与 Karpenter 的容量感知调度，减少了 AI/ML 和批处理工作负载的资源空占问题。"
+    },
+    "insights": [
+      {
+        "title": "中小尺寸模型串行强化学习突破",
+        "fact": "根据《浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕》，英伟达开源的 14B 模型《Nemotron-Cascade》采用 Cascade RL 串行训练方法，在 LiveCodeBench 上反超参数量达 671B 的 DeepSeek-R1-0528。",
+        "trend": "强化学习训练管线从复杂的多领域混训向分阶段、逐领域串行化演进，以降低超参数调优难度并发挥中小尺寸模型的推理极限。",
+        "impact": "显著降低了前沿通用推理和编程大模型的工程训练门槛，使中小尺寸模型在特定垂直领域具备越级对标超大规模模型的能力。",
+        "implication": "在企业内部私有模型训练和轻量化微调技术选型中，可引入串行强化学习管线评估中小尺寸模型的垂直领域落地效益。",
+        "confidence": "高",
+        "evidence_titles": [
+          "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "AI 智能体上下文协议标准分化",
+        "fact": "根据《英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席》，英伟达、微软、OpenAI 与 Notion 联合组建《可互操作上下文》联盟推动 MCP 等四大规范扩展，而 MCP 原始创造者 Anthropic 缺席。",
+        "trend": "AI 基础设施竞争正从模型单点能力转向底层上下文与多端互操作协议的话语权争夺，行业呈现多方共治与生态分化的格局。",
+        "impact": "有助于消除 Agent 之间的数字失忆并推动运行时标准化，但生态分裂风险可能增加多平台集成复杂度。",
+        "implication": "企业在构建 Spring AI 或 Java Agent 微服务架构时，需要密切关注底层上下文互操作协议的多厂商演进路线，增强对不同协议的兼容适配能力。",
+        "confidence": "高",
+        "evidence_titles": [
+          "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "容器镜像与语言运行时交付解耦",
+        "fact": "根据《Is your language runtime part of the app or part of the platform?》，Kubernetes 生态探讨了利用镜像卷（KEP-4639 稳定特性）或 containerd shim 将语言运行时从应用镜像中剥离的模式。",
+        "trend": "语言运行时（如 Java 的 Eclipse Temurin）从自包含的应用内组件逐步向平台级基础服务演进。",
+        "implication": "平台工程团队可以借助镜像卷或 Shim 模式独立升级语言运行时，无需重复构建微服务应用镜像，从而优化云原生 Java 应用的生命周期管理。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Is your language runtime part of the app or part of the platform?"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "JDK 28 GA 版本与 JSR 404 进展",
+        "focus": "跟踪 JDK 28 在 Rampdown 阶段的 Bug 修复情况以及 GA 版本的最终功能集，关注 JDK 29 专家组后续技术规范输出。",
+        "reason": "决定未来企业级 Java 平台升级规划与技术路线评估。",
+        "priority": "高"
+      },
+      {
+        "item": "《可互操作上下文》联盟与 MCP 协议演进",
+        "focus": "关注英伟达、微软、OpenAI 联盟后续在 MCP、AGENTS.md 等规范上的标准落地及 Anthropic 的生态回应。",
+        "reason": "影响未来 Agent 微服务架构及跨平台上下文互通的技术选型。",
+        "priority": "中"
+      },
+      {
+        "item": "Kueue CapacityBuffer 特性演进",
+        "focus": "跟踪 Kueue 与 Karpenter 集成中关于 CapacityBuffer 的 alpha 特性转 GA 进展及误报问题的修复。",
+        "reason": "直接关系到云原生环境中大规模 AI 与批处理任务的资源调度效率。",
+        "priority": "中"
+      }
+    ],
+    "notes": "今日入选的 6 条情报覆盖了 AI 模型训练、Agent 协议联盟、云原生语言运行时交付、Java 版本演进及容器调度，证据充分，支撑可靠。",
+    "ok": true
+  },
+  "gate_errors": []
+}
