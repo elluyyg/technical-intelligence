@@ -65,7 +65,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-d33ceda162d90963": {
       "event_id": "EV-d33ceda162d90963",
@@ -201,7 +201,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-5b6a9c4d039f7327": {
       "event_id": "EV-5b6a9c4d039f7327",
@@ -317,7 +317,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-fdbe17c0fe6c010a": {
       "event_id": "EV-fdbe17c0fe6c010a",
@@ -423,7 +423,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-006f9a88cd0e21d2": {
       "event_id": "EV-006f9a88cd0e21d2",
@@ -538,7 +538,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-096063bf548e5455": {
       "event_id": "EV-096063bf548e5455",
@@ -622,7 +622,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-0b0a144440d6eb1c": {
       "event_id": "EV-0b0a144440d6eb1c",
@@ -731,7 +731,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-a2518f7922fbc362": {
       "event_id": "EV-a2518f7922fbc362",
@@ -839,7 +839,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-4976011e36d92e89": {
       "event_id": "EV-4976011e36d92e89",
@@ -918,7 +918,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-69a2cbdda2e02216": {
       "event_id": "EV-69a2cbdda2e02216",
@@ -999,7 +999,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-db0c8b4d46b70be6": {
       "event_id": "EV-db0c8b4d46b70be6",
@@ -1127,7 +1127,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-d73e09cc60ada181": {
       "event_id": "EV-d73e09cc60ada181",
@@ -1135,6 +1135,7 @@
       "normalized_title": "英伟达 微软 openai 结盟打通 agent 上下文 anthropic 缺席",
       "domain": "AI",
       "entities": [
+        "host:openai.com",
         "host:www.infoq.cn",
         "org:anthropic",
         "org:openai",
@@ -1142,10 +1143,20 @@
         "proper:agent",
         "proper:agents.md",
         "proper:anthropic",
+        "proper:bpf",
+        "proper:bsd",
+        "proper:cisco",
+        "proper:clause",
+        "proper:codex",
+        "proper:elasticsearch",
+        "proper:gpl",
+        "proper:java4shell",
+        "proper:linux",
         "proper:mcp",
         "proper:notion",
         "proper:openai",
         "proper:plugins",
+        "proper:shirudo",
         "proper:skills"
       ],
       "event_type": "announcement",
@@ -1157,28 +1168,41 @@
       "last_published": "2026-12-10",
       "lifecycle": "ACTIVE",
       "article_ids": [
-        "a1f5e3c6fe96885e"
+        "a1f5e3c6fe96885e",
+        "1d0c151fefed0dea"
       ],
       "source_urls": [
-        "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP"
+        "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP",
+        "https://openai.com/index/introducing-shirudo"
       ],
       "normalized_urls": [
-        "https://infoq.cn/article/9difPfS5lKqh2oeP6yJP"
+        "https://infoq.cn/article/9difPfS5lKqh2oeP6yJP",
+        "https://openai.com/index/introducing-shirudo"
       ],
       "core_facts_hash": "5151649c5e862470",
       "last_published_facts_hash": "5151649c5e862470",
       "facts_text": "英伟达 微软 openai 与生产力软件公司 notion 于当地时间 12 月 7 日共同发布了一封名为 可互操作上下文 的公开信 宣布组建行业联盟并设立工作组 联盟的核心目标是让用户的 agent 资产具备可携带性 具体涵盖 mcp agents md agent skills 以及 agent plugins 四大现有技术规范的扩展与补全 联名信明确指出 用户的对话历史 长期记忆 个性化偏好设置以及厂商的专有模型参数完全可以留在单个 agent 或宿主平台内部不对外开放 mcp 的最初创造者 anthropic 并不在四大联名发起方之列",
       "published_facts": [
         "19d4c40184e5",
+        "26b0e0d47901",
+        "37863b9b6825",
+        "3df3a8023517",
         "43b375db22fc",
         "7384537925e7",
-        "831b6fb82255"
+        "831b6fb82255",
+        "98b8d19003e9",
+        "d7601ad75d95"
       ],
       "published_fact_texts": [
         "英伟达、微软、OpenAI 与生产力软件公司 Notion 于当地时间 12 月 7 日共同发布了一封名为《可互操作上下文》的公开信，宣布组建行业联盟并设立工作组。",
         "联盟的核心目标是让用户的 Agent 资产具备可携带性，具体涵盖 MCP、AGENTS.md、Agent Skills 以及 Agent Plugins 四大现有技术规范的扩展与补全。",
         "联名信明确指出，用户的对话历史、长期记忆、个性化偏好设置以及厂商的专有模型参数完全可以留在单个 Agent 或宿主平台内部不对外开放。",
-        "MCP 的最初创造者 Anthropic 并不在四大联名发起方之列。"
+        "MCP 的最初创造者 Anthropic 并不在四大联名发起方之列。",
+        "OpenAI 与 Cisco 推出 Shirudo，一个帮助团队在推送补丁期间保护 Linux 系统的开源运行时。",
+        "在受控测试中，Codex 生成的 shield 拦截了针对运行中 Elasticsearch 服务的 Java4Shell 利用尝试，且无需重启。",
+        "Shirudo 使用 eBPF 技术，使小程序在操作系统内部特定点运行，从而观察可疑活动并施加定向防护。",
+        "Shirudo 围绕四项核心能力设计：实时防护、机器速度防御、可信部署、硬件级验证。",
+        "Shirudo 以 BSD 2-Clause 许可开源，其 BPF 程序采用 BSD 与 GPL 双许可。"
       ],
       "new_facts": [],
       "publish_history": [
@@ -1189,10 +1213,18 @@
           "article_id": "a1f5e3c6fe96885e",
           "new_facts": [],
           "ts": "2026-12-10T00:36:07"
+        },
+        {
+          "run_date": "2026-11-24",
+          "tic_id": "TIC-D-20261124",
+          "status": "NEW",
+          "article_id": "1d0c151fefed0dea",
+          "new_facts": [],
+          "ts": "2026-12-11T00:35:42"
         }
       ],
       "created_at": "2026-12-10T00:36:07",
-      "updated_at": "2026-12-10T00:36:07"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-133950f476bf76d7": {
       "event_id": "EV-133950f476bf76d7",
@@ -1269,7 +1301,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-69a67f06c7fd1cc6": {
       "event_id": "EV-69a67f06c7fd1cc6",
@@ -1339,7 +1371,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-29a425e1e2c703e4": {
       "event_id": "EV-29a425e1e2c703e4",
@@ -1412,7 +1444,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-4e0c959fed02564b": {
       "event_id": "EV-4e0c959fed02564b",
@@ -1506,7 +1538,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-51c98aa52b866503": {
       "event_id": "EV-51c98aa52b866503",
@@ -1580,7 +1612,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-6139a65f60cb661e": {
       "event_id": "EV-6139a65f60cb661e",
@@ -1651,7 +1683,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-5044ee0b23c5acc2": {
       "event_id": "EV-5044ee0b23c5acc2",
@@ -1741,7 +1773,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-75d0f42e10a0c92b": {
       "event_id": "EV-75d0f42e10a0c92b",
@@ -1827,7 +1859,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-2895c9c2c69b6227": {
       "event_id": "EV-2895c9c2c69b6227",
@@ -1886,7 +1918,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-eb5c9e2789b8ef29": {
       "event_id": "EV-eb5c9e2789b8ef29",
@@ -1978,7 +2010,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-377cc4f4fa29bde5": {
       "event_id": "EV-377cc4f4fa29bde5",
@@ -2064,7 +2096,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-006afe2862176e28": {
       "event_id": "EV-006afe2862176e28",
@@ -2146,7 +2178,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-abbef1edec3e09e0": {
       "event_id": "EV-abbef1edec3e09e0",
@@ -2216,7 +2248,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-5df7e7b3e8e37c95": {
       "event_id": "EV-5df7e7b3e8e37c95",
@@ -2278,7 +2310,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-c0f6169775c53aaa": {
       "event_id": "EV-c0f6169775c53aaa",
@@ -2355,7 +2387,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-de5eb4861ef872d6": {
       "event_id": "EV-de5eb4861ef872d6",
@@ -2435,7 +2467,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-9e7ef03ded83642b": {
       "event_id": "EV-9e7ef03ded83642b",
@@ -2513,7 +2545,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-64cf916373dc7ec5": {
       "event_id": "EV-64cf916373dc7ec5",
@@ -2575,7 +2607,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-6aca0ea5958df8e9": {
       "event_id": "EV-6aca0ea5958df8e9",
@@ -2633,7 +2665,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-a023b8ca8e85a550": {
       "event_id": "EV-a023b8ca8e85a550",
@@ -2715,7 +2747,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-730748fc075cbb19": {
       "event_id": "EV-730748fc075cbb19",
@@ -2812,7 +2844,7 @@
         }
       ],
       "created_at": "2026-12-09T00:34:51",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-8d42ef90d910f51a": {
       "event_id": "EV-8d42ef90d910f51a",
@@ -2874,7 +2906,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-e45cc4b45f53e876": {
       "event_id": "EV-e45cc4b45f53e876",
@@ -2941,7 +2973,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-c76446ec424e4865": {
       "event_id": "EV-c76446ec424e4865",
@@ -3023,7 +3055,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-1c1037088a4d8a3b": {
       "event_id": "EV-1c1037088a4d8a3b",
@@ -3090,7 +3122,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-5231461949bbb1df": {
       "event_id": "EV-5231461949bbb1df",
@@ -3229,7 +3261,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-32d4695893f37c70": {
       "event_id": "EV-32d4695893f37c70",
@@ -3309,7 +3341,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-0966820a6de902c2": {
       "event_id": "EV-0966820a6de902c2",
@@ -3384,7 +3416,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-1d5368f4b4c41cfc": {
       "event_id": "EV-1d5368f4b4c41cfc",
@@ -3444,7 +3476,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-2953cd0def7754e8": {
       "event_id": "EV-2953cd0def7754e8",
@@ -3513,7 +3545,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-97d498cb2ffe717e": {
       "event_id": "EV-97d498cb2ffe717e",
@@ -3592,7 +3624,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-29ffa7de89483cc4": {
       "event_id": "EV-29ffa7de89483cc4",
@@ -3663,7 +3695,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-0fe27e66b0396e65": {
       "event_id": "EV-0fe27e66b0396e65",
@@ -3724,7 +3756,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-5768b161d18ac817": {
       "event_id": "EV-5768b161d18ac817",
@@ -3802,7 +3834,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-31f0598ffd31b89a": {
       "event_id": "EV-31f0598ffd31b89a",
@@ -3882,7 +3914,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-c271d33a2b38feaf": {
       "event_id": "EV-c271d33a2b38feaf",
@@ -3940,7 +3972,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-cb883ed65f2349ba": {
       "event_id": "EV-cb883ed65f2349ba",
@@ -4004,7 +4036,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-a5da9a89f8d40527": {
       "event_id": "EV-a5da9a89f8d40527",
@@ -4070,7 +4102,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-32d5b438ea7f7f55": {
       "event_id": "EV-32d5b438ea7f7f55",
@@ -4141,7 +4173,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-0cac5335e367944f": {
       "event_id": "EV-0cac5335e367944f",
@@ -4205,7 +4237,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-b96ff355ca38bbe1": {
       "event_id": "EV-b96ff355ca38bbe1",
@@ -4270,7 +4302,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:01",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-425126ff2ba4f8ed": {
       "event_id": "EV-425126ff2ba4f8ed",
@@ -4342,7 +4374,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:08",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-a1a027c6b255e2fe": {
       "event_id": "EV-a1a027c6b255e2fe",
@@ -4405,7 +4437,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:09",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-0cebb13330a7c6e5": {
       "event_id": "EV-0cebb13330a7c6e5",
@@ -4463,72 +4495,79 @@
         }
       ],
       "created_at": "2026-12-06T00:33:09",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-ba4d522bb9a01d8a": {
       "event_id": "EV-ba4d522bb9a01d8a",
-      "event_title": "Managed Secrets with Spring Vault revisited",
-      "normalized_title": "managed secrets with spring vault revisited",
+      "event_title": "Managed Certificates with Spring Vault",
+      "normalized_title": "managed certificates with spring vault",
       "domain": "Java",
       "entities": [
         "host:spring.io",
         "org:spring",
         "product:managed",
-        "proper:api",
+        "proper:boot",
+        "proper:certificatecontainer",
+        "proper:certificates",
         "proper:cloud",
-        "proper:config",
-        "proper:data",
+        "proper:keystore",
         "proper:managed",
-        "proper:managedsecret",
-        "proper:secretleasecontainer",
-        "proper:secrets",
+        "proper:managedcertificate",
+        "proper:security",
         "proper:spring",
+        "proper:ssl",
+        "proper:sslbundle",
+        "proper:sslbundleregistry",
+        "proper:tls",
         "proper:vault",
+        "proper:x.509",
         "version:4.1"
       ],
       "event_type": "other",
       "product_key": "managed",
       "version_key": "4.1",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "first_published": "2026-12-06",
-      "last_published": "2026-12-06",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_published": "2026-12-11",
+      "last_published": "2026-12-11",
       "lifecycle": "ACTIVE",
       "article_ids": [
-        "8f44cc31907a464f"
+        "65dae2b6450c2e59"
       ],
       "source_urls": [
-        "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited"
+        "https://spring.io/blog/2026/12/10/vault-managed-certificates"
       ],
       "normalized_urls": [
-        "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited"
+        "https://spring.io/blog/2026/12/10/vault-managed-certificates"
       ],
-      "core_facts_hash": "7f237e7692a00e46",
-      "last_published_facts_hash": "7f237e7692a00e46",
-      "facts_text": "spring vault 4 1 引入了 managedsecret api 通过函数式编程模型将密钥声明与其消费者及可选的错误消费者结合在了一起 vault 采用动态角色和静态角色两种凭证轮换方法 其中动态角色通过权限方案创建并由 vault 续期关联租约直至过期 使用 spring cloud vault 管理密钥并与连接池配合时 config data 导入会通过 secretleasecontainer 较早请求密钥 而 managedsecret bean 则在稍后的 bean 工厂引导期间注册",
+      "core_facts_hash": "e408fbf93a676649",
+      "last_published_facts_hash": "e408fbf93a676649",
+      "facts_text": "spring vault 提供了基础原语 允许 vault 签发用于 keystore 的证书 而 managedcertificate 和 certificatecontainer 则进一步将证书请求 角色和消费代码关联 并自动调度证书在过期前的轮换 spring cloud vault 通过提供配置属性变体的 sslbundle 注册器 填补了 spring boot 的 sslbundleregistry 与 vault 构件之间的空白 允许开发者直接通过配置声明由 vault 派生的 ssl 捆绑包 spring cloud vault 的单一捆绑包支持双向 tls mtls 身份验证 同时携带 ca 链作为客户端证书旁边的信任材料 结合 spring security 的 x 509 认证可将客户端证书通用名映射到用户 spring vault 4 1 和 spring cloud vault 5 1 的 spring cloud vault config samples 中包含了完整的可运行示例 展示了托管密钥和证书的具体用法",
       "published_facts": [
-        "406de759a3dd",
-        "cc0fab947da9",
-        "cd5f5f67acae"
+        "6df3a979c045",
+        "8911505c36bf",
+        "c9517bf2ddc0",
+        "d1c0fa7156bc"
       ],
       "published_fact_texts": [
-        "Spring Vault 4.1 引入了 ManagedSecret API，通过函数式编程模型将密钥声明与其消费者及可选的错误消费者结合在了一起。",
-        "Vault 采用动态角色和静态角色两种凭证轮换方法，其中动态角色通过权限方案创建并由 Vault 续期关联租约直至过期。",
-        "使用 Spring Cloud Vault 管理密钥并与连接池配合时，Config Data 导入会通过 SecretLeaseContainer 较早请求密钥，而 ManagedSecret bean 则在稍后的 bean 工厂引导期间注册。"
+        "Spring Vault 提供了基础原语，允许 Vault 签发用于 KeyStore 的证书，而 ManagedCertificate 和 CertificateContainer 则进一步将证书请求、角色和消费代码关联，并自动调度证书在过期前的轮换。",
+        "Spring Cloud Vault 通过提供配置属性变体的 SslBundle 注册器，填补了 Spring Boot 的 SslBundleRegistry 与 Vault 构件之间的空白，允许开发者直接通过配置声明由 Vault 派生的 SSL 捆绑包。",
+        "Spring Cloud Vault 的单一捆绑包支持双向 TLS（mTLS）身份验证，同时携带 CA 链作为客户端证书旁边的信任材料，结合 Spring Security 的 X.509 认证可将客户端证书通用名映射到用户。",
+        "Spring Vault 4.1 和 Spring Cloud Vault 5.1 的 spring-cloud-vault-config-samples 中包含了完整的可运行示例，展示了托管密钥和证书的具体用法。"
       ],
       "new_facts": [],
       "publish_history": [
         {
-          "run_date": "2026-12-06",
-          "tic_id": "TIC-D-20261206",
+          "run_date": "2026-12-11",
+          "tic_id": "TIC-D-20261211",
           "status": "NEW",
-          "article_id": "8f44cc31907a464f",
+          "article_id": "65dae2b6450c2e59",
           "new_facts": [],
-          "ts": "2026-12-06T00:33:09"
+          "ts": "2026-12-11T00:35:59"
         }
       ],
-      "created_at": "2026-12-06T00:33:09",
-      "updated_at": "2026-12-10T00:35:41"
+      "created_at": "2026-12-11T00:35:59",
+      "updated_at": "2026-12-11T00:35:59"
     },
     "EV-54e419e96afcd50f": {
       "event_id": "EV-54e419e96afcd50f",
@@ -4593,7 +4632,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:09",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-0c732bb9763f013d": {
       "event_id": "EV-0c732bb9763f013d",
@@ -4654,7 +4693,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-0f3826e93b5fa370": {
       "event_id": "EV-0f3826e93b5fa370",
@@ -4715,7 +4754,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-07f1d0a59764aaf9": {
       "event_id": "EV-07f1d0a59764aaf9",
@@ -4794,7 +4833,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-dfb06a13cce333f8": {
       "event_id": "EV-dfb06a13cce333f8",
@@ -4859,7 +4898,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-3218f37b0f12c175": {
       "event_id": "EV-3218f37b0f12c175",
@@ -4923,7 +4962,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-6afbb61b751c6b80": {
       "event_id": "EV-6afbb61b751c6b80",
@@ -5011,7 +5050,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-231119333eeb86ba": {
       "event_id": "EV-231119333eeb86ba",
@@ -5098,7 +5137,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-b20110cf2ef117c0": {
       "event_id": "EV-b20110cf2ef117c0",
@@ -5160,7 +5199,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-3e8b339620994d93": {
       "event_id": "EV-3e8b339620994d93",
@@ -5231,7 +5270,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-efbdd7f32a9361f8": {
       "event_id": "EV-efbdd7f32a9361f8",
@@ -5289,7 +5328,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-aa1d6beb425490b7": {
       "event_id": "EV-aa1d6beb425490b7",
@@ -5346,7 +5385,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-b73960804086523b": {
       "event_id": "EV-b73960804086523b",
@@ -5418,7 +5457,7 @@
         }
       ],
       "created_at": "2026-12-09T00:34:51",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-50d5c054e0b30cbc": {
       "event_id": "EV-50d5c054e0b30cbc",
@@ -5483,7 +5522,7 @@
         }
       ],
       "created_at": "2026-12-09T00:34:51",
-      "updated_at": "2026-12-10T00:35:41"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-4c0fb385eb452b98": {
       "event_id": "EV-4c0fb385eb452b98",
@@ -5542,7 +5581,7 @@
         }
       ],
       "created_at": "2026-12-10T00:36:07",
-      "updated_at": "2026-12-10T00:36:07"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-812f435061d0307f": {
       "event_id": "EV-812f435061d0307f",
@@ -5613,7 +5652,7 @@
         }
       ],
       "created_at": "2026-12-10T00:36:07",
-      "updated_at": "2026-12-10T00:36:07"
+      "updated_at": "2026-12-11T00:35:42"
     },
     "EV-050d162fd468b093": {
       "event_id": "EV-050d162fd468b093",
@@ -5679,7 +5718,346 @@
         }
       ],
       "created_at": "2026-12-10T00:36:07",
-      "updated_at": "2026-12-10T00:36:07"
+      "updated_at": "2026-12-11T00:35:42"
+    },
+    "EV-e368deac12af7443": {
+      "event_id": "EV-e368deac12af7443",
+      "event_title": "1.25.0 and 1.25.0-beta35",
+      "normalized_title": "1 25 0 and 1 25 0 beta35",
+      "domain": "Java",
+      "entities": [
+        "host:github.com",
+        "product:langchain4j/langchain4j",
+        "proper:agentic",
+        "proper:couchbaseembeddingstore",
+        "proper:decision",
+        "proper:error",
+        "proper:future",
+        "proper:langchain4j",
+        "proper:mcp",
+        "proper:mcptransportcustomizer",
+        "proper:services",
+        "proper:streamingchatmodel.chat",
+        "proper:tokenstream.start",
+        "proper:unsupportedfeatureexception",
+        "proper:vespaembeddingstore",
+        "proper:weaviateembeddingstore",
+        "version:1.25.0-beta35"
+      ],
+      "event_type": "incident",
+      "product_key": "langchain4j/langchain4j",
+      "version_key": "1.25.0-beta35",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_published": "2026-12-11",
+      "last_published": "2026-12-11",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "49b47d6833a2683e"
+      ],
+      "source_urls": [
+        "https://github.com/langchain4j/langchain4j/releases/tag/1.25.0"
+      ],
+      "normalized_urls": [
+        "https://github.com/langchain4j/langchain4j/releases/tag/1.25.0"
+      ],
+      "core_facts_hash": "e84e1691f1cf91cc",
+      "last_published_facts_hash": "e84e1691f1cf91cc",
+      "facts_text": "langchain4j 官方发布了 1 25 0 和 1 25 0 beta35 版本 包含了 ai services agentic mcp decision models 以及模型集成等多个模块的改进 流式和异步调用在发生故障时不再直接抛出异常 而是通过 onerror 回调或返回的 future 报告错误 例如 streamingchatmodel chat request handler 与 tokenstream start 的行为变化 weaviateembeddingstore vespaembeddingstore 和 couchbaseembeddingstore 的 search 方法在请求包含过滤器时会抛出 unsupportedfeatureexception 异常 引入了 mcptransportcustomizer 并在监听失败时重新订阅 mcp list change 通知 增强了 mcp 协议集成能力",
+      "published_facts": [
+        "a0ff0be35a64",
+        "ac6b0964eb59",
+        "e28a1c511a98",
+        "e39d9554bae9"
+      ],
+      "published_fact_texts": [
+        "LangChain4j 官方发布了 1.25.0 和 1.25.0-beta35 版本，包含了 AI Services、Agentic、MCP、Decision models 以及模型集成等多个模块的改进。",
+        "流式和异步调用在发生故障时不再直接抛出异常，而是通过 onError 回调或返回的 Future 报告错误，例如 StreamingChatModel.chat(request, handler) 与 TokenStream.start() 的行为变化。",
+        "WeaviateEmbeddingStore、VespaEmbeddingStore 和 CouchbaseEmbeddingStore 的 search() 方法在请求包含过滤器时会抛出 UnsupportedFeatureException 异常。",
+        "引入了 McpTransportCustomizer 并在监听失败时重新订阅 MCP list-change 通知，增强了 MCP 协议集成能力。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-11",
+          "tic_id": "TIC-D-20261211",
+          "status": "NEW",
+          "article_id": "49b47d6833a2683e",
+          "new_facts": [],
+          "ts": "2026-12-11T00:35:59"
+        }
+      ],
+      "created_at": "2026-12-11T00:35:59",
+      "updated_at": "2026-12-11T00:35:59"
+    },
+    "EV-c1100e4068bd85d6": {
+      "event_id": "EV-c1100e4068bd85d6",
+      "event_title": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule",
+      "normalized_title": "cncf announces kubecon cloudnativecon europe 2027 schedule",
+      "domain": "AI",
+      "entities": [
+        "host:www.cncf.io",
+        "org:cncf",
+        "org:kubernetes",
+        "product:cncf",
+        "proper:agent",
+        "proper:agentic",
+        "proper:announces",
+        "proper:cloudnativecon",
+        "proper:cncf",
+        "proper:dapr",
+        "proper:europe",
+        "proper:inference",
+        "proper:infrastructure",
+        "proper:kubecon",
+        "proper:kuberay",
+        "proper:kubernetes",
+        "proper:kueue",
+        "proper:mcp",
+        "proper:schedule",
+        "proper:substrate"
+      ],
+      "event_type": "announcement",
+      "product_key": "cncf",
+      "version_key": "",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_published": "2026-12-11",
+      "last_published": "2026-12-11",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "7df18ed453ce91e0"
+      ],
+      "source_urls": [
+        "https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/"
+      ],
+      "normalized_urls": [
+        "https://cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule"
+      ],
+      "core_facts_hash": "382e3064be6b3a8c",
+      "last_published_facts_hash": "382e3064be6b3a8c",
+      "facts_text": "cncf 公布了 kubecon cloudnativecon europe 2027 的完整日程 大会定于 2027 年 3 月 15 日至 18 日在西班牙巴塞罗那举行 大会设有 13 个技术轨道 涵盖自主 ai 系统 模型服务基础设施 平台工程和安全 并包含 16 场于 3 月 15 日星期一举办的同场活动 agentic ai 轨道涵盖使用 kubernetes 和 agent substrate dapr 等框架开发自主智能体部署策略的内容 主题包括多智能体编排和模型上下文协议 mcp ai inference and infrastructure 轨道聚焦于硬件效率优化及在云原生平台上扩展大语言模型 涉及 kuberay llm d 和 kueue 等项目",
+      "published_facts": [
+        "1d35870a40f5",
+        "9901a01a31c8",
+        "b47e72f4ffbf",
+        "e7b8760cccab"
+      ],
+      "published_fact_texts": [
+        "CNCF 公布了 KubeCon + CloudNativeCon Europe 2027 的完整日程，大会定于 2027 年 3 月 15 日至 18 日在西班牙巴塞罗那举行。",
+        "大会设有 13 个技术轨道，涵盖自主 AI 系统、模型服务基础设施、平台工程和安全，并包含 16 场于 3 月 15 日星期一举办的同场活动。",
+        "Agentic AI 轨道涵盖使用 Kubernetes 和 Agent Substrate、Dapr 等框架开发自主智能体部署策略的内容，主题包括多智能体编排和模型上下文协议 (MCP)。",
+        "AI Inference and Infrastructure 轨道聚焦于硬件效率优化及在云原生平台上扩展大语言模型，涉及 KubeRay、llm-d 和 Kueue 等项目。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-11",
+          "tic_id": "TIC-D-20261211",
+          "status": "NEW",
+          "article_id": "7df18ed453ce91e0",
+          "new_facts": [],
+          "ts": "2026-12-11T00:36:00"
+        }
+      ],
+      "created_at": "2026-12-11T00:36:00",
+      "updated_at": "2026-12-11T00:36:00"
+    },
+    "EV-66c00862bd594470": {
+      "event_id": "EV-66c00862bd594470",
+      "event_title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "normalized_title": "bank resilience in the age of ai and emerging risks to cryptography",
+      "domain": "FinTech",
+      "entities": [
+        "host:www.ecb.europa.eu",
+        "org:ecb",
+        "product:ecb",
+        "proper:bank",
+        "proper:direct",
+        "proper:ecb",
+        "proper:elderson",
+        "proper:frank",
+        "proper:more",
+        "proper:nearly",
+        "proper:since",
+        "proper:usd",
+        "version:1.2"
+      ],
+      "event_type": "other",
+      "product_key": "ecb",
+      "version_key": "1.2",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_published": "2026-12-11",
+      "last_published": "2026-12-11",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "8a2563748ea5860d"
+      ],
+      "source_urls": [
+        "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+      ],
+      "normalized_urls": [
+        "https://ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+      ],
+      "core_facts_hash": "2624d403bf46eb09",
+      "last_published_facts_hash": "2624d403bf46eb09",
+      "facts_text": "nearly all eu banks use ai and 85 of banks under ecb supervision use generative ai up from 45 in 2024 more than 80 of ecb supervised banks identify process automation as an important means of reducing costs while 64 use ai for fraud and cybercrime prevention since early 2025 ai developers and adopters have increased their leverage by around 1 to 1 5 percentage points more than comparable firms not engaged in ai and major technology firms accumulated over usd 4 trillion in off balance sheet commitments by the second quarter of 2026 direct financing of data centres accounts for just 1 2 of banks corporate credit exposures and the ecb will be conducting targeted deep dives and on site inspections on data centre lending focusing on hyperscalers in 2027",
+      "published_facts": [
+        "2736462071ad",
+        "7c9c0274e433",
+        "a8529c6bc0fa",
+        "c27c970b5a7f"
+      ],
+      "published_fact_texts": [
+        "Nearly all EU banks use AI, and 85% of banks under ECB supervision use generative AI, up from 45% in 2024.",
+        "More than 80% of ECB supervised banks identify process automation as an important means of reducing costs, while 64% use AI for fraud and cybercrime prevention.",
+        "Since early 2025, AI developers and adopters have increased their leverage by around 1 to 1.5 percentage points more than comparable firms not engaged in AI, and major technology firms accumulated over USD 4 trillion in off-balance-sheet commitments by the second quarter of 2026.",
+        "Direct financing of data centres accounts for just 1.2% of banks' corporate credit exposures, and the ECB will be conducting targeted deep dives and on-site inspections on data centre lending focusing on hyperscalers in 2027."
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-11",
+          "tic_id": "TIC-D-20261211",
+          "status": "NEW",
+          "article_id": "8a2563748ea5860d",
+          "new_facts": [],
+          "ts": "2026-12-11T00:36:00"
+        }
+      ],
+      "created_at": "2026-12-11T00:36:00",
+      "updated_at": "2026-12-11T00:36:00"
+    },
+    "EV-86957f38d33438c7": {
+      "event_id": "EV-86957f38d33438c7",
+      "event_title": "OpenAI Agents SDK v1.0.0-alpha.5",
+      "normalized_title": "openai agents sdk v1 0 0 alpha 5",
+      "domain": "AI",
+      "entities": [
+        "host:github.com",
+        "org:openai",
+        "product:openai/openai-agents-python",
+        "proper:agents",
+        "proper:codex",
+        "proper:cpython",
+        "proper:openai",
+        "proper:pydantic",
+        "proper:rust",
+        "proper:sandbox",
+        "proper:sdk",
+        "version:1.0.0-alpha.5"
+      ],
+      "event_type": "release",
+      "product_key": "openai/openai-agents-python",
+      "version_key": "1.0.0-alpha.5",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_published": "2026-12-11",
+      "last_published": "2026-12-11",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "3a0d12dfa8d74517"
+      ],
+      "source_urls": [
+        "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5"
+      ],
+      "normalized_urls": [
+        "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5"
+      ],
+      "core_facts_hash": "fd6116b0a7aa2bb5",
+      "last_published_facts_hash": "fd6116b0a7aa2bb5",
+      "facts_text": "openai 发布了 openai agents sdk v1 0 0 alpha 5 版本 支持沙箱命令和命令钩子读取执行器中的变量 创建或恢复会话时可通过 sandbox 设置 inherit env all 可以通过传递 pydantic 模型作为 output type 来验证回答 并通过 result final output 读取类型化后的值 同时提供 result output text 获取原始文本 新版本支持将对话交接给命名智能体或注册本地子智能体角色 并使用 usage turn with subagents 将子智能体 token 计入总轮次中 wheel 支撑标准的 64 位 cpython 3 10 至 3 14 并且内含 codex 运行环境而无需安装 rust",
+      "published_facts": [
+        "2aa4bfc49609",
+        "3b20e617b6d9",
+        "c60beb3a77e2",
+        "fee1a621ebdb"
+      ],
+      "published_fact_texts": [
+        "OpenAI 发布了 OpenAI Agents SDK v1.0.0-alpha.5 版本，支持沙箱命令和命令钩子读取执行器中的变量，创建或恢复会话时可通过 Sandbox 设置 inherit_env='all'。",
+        "可以通过传递 Pydantic 模型作为 output_type 来验证回答，并通过 result.final_output 读取类型化后的值，同时提供 result.output_text 获取原始文本。",
+        "新版本支持将对话交接给命名智能体或注册本地子智能体角色，并使用 usage.turn_with_subagents 将子智能体 token 计入总轮次中。",
+        "wheel 支撑标准的 64 位 CPython 3.10 至 3.14，并且内含 Codex 运行环境而无需安装 Rust。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-11",
+          "tic_id": "TIC-D-20261211",
+          "status": "NEW",
+          "article_id": "3a0d12dfa8d74517",
+          "new_facts": [],
+          "ts": "2026-12-11T00:36:00"
+        }
+      ],
+      "created_at": "2026-12-11T00:36:00",
+      "updated_at": "2026-12-11T00:36:00"
+    },
+    "EV-66e269decab3c709": {
+      "event_id": "EV-66e269decab3c709",
+      "event_title": "Spring Tools 5.5.0 released",
+      "normalized_title": "spring tools 5 5 0 released",
+      "domain": "Java",
+      "entities": [
+        "host:spring.io",
+        "org:spring",
+        "product:spring",
+        "proper:claude",
+        "proper:code",
+        "proper:cursor",
+        "proper:cve-2026-123885",
+        "proper:eclipse",
+        "proper:spring",
+        "proper:studio",
+        "proper:theia",
+        "proper:tools",
+        "proper:visual",
+        "version:5.5.0"
+      ],
+      "event_type": "security",
+      "product_key": "spring",
+      "version_key": "5.5.0",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_published": "2026-12-11",
+      "last_published": "2026-12-11",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "2a743be68a4d995b"
+      ],
+      "source_urls": [
+        "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released"
+      ],
+      "normalized_urls": [
+        "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released"
+      ],
+      "core_facts_hash": "21a0dd0c8b99303f",
+      "last_published_facts_hash": "21a0dd0c8b99303f",
+      "facts_text": "spring tools 5 5 0 正式发布 支持 visual studio code claude code cursor eclipse 和 theia 等多个开发环境 该版本修复了编号为 cve 2026 123885 的漏洞 漏洞描述为 live information startup mode is vulnerable for remote code execution 下个版本 5 6 0 目前计划在 2027 年 3 月中旬发布",
+      "published_facts": [
+        "5ee93d46b57f",
+        "86f5d317f7ec",
+        "a6086ee24d50"
+      ],
+      "published_fact_texts": [
+        "Spring Tools 5.5.0 正式发布，支持 Visual Studio Code、Claude Code、Cursor、Eclipse 和 Theia 等多个开发环境。",
+        "该版本修复了编号为 CVE-2026-123885 的漏洞，漏洞描述为 live information startup mode is vulnerable for remote code execution。",
+        "下个版本 5.6.0 目前计划在 2027 年 3 月中旬发布。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-11",
+          "tic_id": "TIC-D-20261211",
+          "status": "NEW",
+          "article_id": "2a743be68a4d995b",
+          "new_facts": [],
+          "ts": "2026-12-11T00:36:00"
+        }
+      ],
+      "created_at": "2026-12-11T00:36:00",
+      "updated_at": "2026-12-11T00:36:00"
     }
   },
   "articles": {
@@ -8914,7 +9292,239 @@
       ],
       "event_id": "EV-050d162fd468b093",
       "last_seen": "2026-12-10"
+    },
+    "49b47d6833a2683e": {
+      "article_id": "49b47d6833a2683e",
+      "url": "https://github.com/langchain4j/langchain4j/releases/tag/1.25.0",
+      "normalized_url": "https://github.com/langchain4j/langchain4j/releases/tag/1.25.0",
+      "title": "1.25.0 and 1.25.0-beta35",
+      "normalized_title": "1 25 0 and 1 25 0 beta35",
+      "domain": "Java",
+      "event_type": "incident",
+      "product_key": "langchain4j/langchain4j",
+      "version_key": "1.25.0-beta35",
+      "entities": [
+        "host:github.com",
+        "product:langchain4j/langchain4j",
+        "proper:agentic",
+        "proper:couchbaseembeddingstore",
+        "proper:decision",
+        "proper:error",
+        "proper:future",
+        "proper:langchain4j",
+        "proper:mcp",
+        "proper:mcptransportcustomizer",
+        "proper:services",
+        "proper:streamingchatmodel.chat",
+        "proper:tokenstream.start",
+        "proper:unsupportedfeatureexception",
+        "proper:vespaembeddingstore",
+        "proper:weaviateembeddingstore",
+        "version:1.25.0-beta35"
+      ],
+      "content_hash": "e84e1691f1cf91cc",
+      "published_time": "2026-12-10T13:43:17Z",
+      "fact_fps": [
+        "ac6b0964eb59",
+        "a0ff0be35a64",
+        "e28a1c511a98",
+        "e39d9554bae9"
+      ],
+      "event_id": "EV-e368deac12af7443",
+      "last_seen": "2026-12-11"
+    },
+    "65dae2b6450c2e59": {
+      "article_id": "65dae2b6450c2e59",
+      "url": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+      "normalized_url": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+      "title": "Managed Certificates with Spring Vault",
+      "normalized_title": "managed certificates with spring vault",
+      "domain": "Java",
+      "event_type": "other",
+      "product_key": "managed",
+      "version_key": "4.1",
+      "entities": [
+        "host:spring.io",
+        "org:spring",
+        "product:managed",
+        "proper:boot",
+        "proper:certificatecontainer",
+        "proper:certificates",
+        "proper:cloud",
+        "proper:keystore",
+        "proper:managed",
+        "proper:managedcertificate",
+        "proper:security",
+        "proper:spring",
+        "proper:ssl",
+        "proper:sslbundle",
+        "proper:sslbundleregistry",
+        "proper:tls",
+        "proper:vault",
+        "proper:x.509",
+        "version:4.1"
+      ],
+      "content_hash": "e408fbf93a676649",
+      "published_time": "2026-12-10T00:00:00+00:00",
+      "fact_fps": [
+        "c9517bf2ddc0",
+        "6df3a979c045",
+        "8911505c36bf",
+        "d1c0fa7156bc"
+      ],
+      "event_id": "EV-ba4d522bb9a01d8a",
+      "last_seen": "2026-12-11"
+    },
+    "7df18ed453ce91e0": {
+      "article_id": "7df18ed453ce91e0",
+      "url": "https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/",
+      "normalized_url": "https://cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule",
+      "title": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule",
+      "normalized_title": "cncf announces kubecon cloudnativecon europe 2027 schedule",
+      "domain": "AI",
+      "event_type": "announcement",
+      "product_key": "cncf",
+      "version_key": "",
+      "entities": [
+        "host:www.cncf.io",
+        "org:cncf",
+        "org:kubernetes",
+        "product:cncf",
+        "proper:agent",
+        "proper:agentic",
+        "proper:announces",
+        "proper:cloudnativecon",
+        "proper:cncf",
+        "proper:dapr",
+        "proper:europe",
+        "proper:inference",
+        "proper:infrastructure",
+        "proper:kubecon",
+        "proper:kuberay",
+        "proper:kubernetes",
+        "proper:kueue",
+        "proper:mcp",
+        "proper:schedule",
+        "proper:substrate"
+      ],
+      "content_hash": "382e3064be6b3a8c",
+      "published_time": "2026-12-09T23:16:59+00:00",
+      "fact_fps": [
+        "9901a01a31c8",
+        "1d35870a40f5",
+        "e7b8760cccab",
+        "b47e72f4ffbf"
+      ],
+      "event_id": "EV-c1100e4068bd85d6",
+      "last_seen": "2026-12-11"
+    },
+    "8a2563748ea5860d": {
+      "article_id": "8a2563748ea5860d",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "normalized_url": "https://ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "normalized_title": "bank resilience in the age of ai and emerging risks to cryptography",
+      "domain": "FinTech",
+      "event_type": "other",
+      "product_key": "ecb",
+      "version_key": "1.2",
+      "entities": [
+        "host:www.ecb.europa.eu",
+        "org:ecb",
+        "product:ecb",
+        "proper:bank",
+        "proper:direct",
+        "proper:ecb",
+        "proper:elderson",
+        "proper:frank",
+        "proper:more",
+        "proper:nearly",
+        "proper:since",
+        "proper:usd",
+        "version:1.2"
+      ],
+      "content_hash": "2624d403bf46eb09",
+      "published_time": "2026-12-09T18:30:00+01:00",
+      "fact_fps": [
+        "7c9c0274e433",
+        "c27c970b5a7f",
+        "a8529c6bc0fa",
+        "2736462071ad"
+      ],
+      "event_id": "EV-66c00862bd594470",
+      "last_seen": "2026-12-11"
+    },
+    "3a0d12dfa8d74517": {
+      "article_id": "3a0d12dfa8d74517",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "normalized_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+      "normalized_title": "openai agents sdk v1 0 0 alpha 5",
+      "domain": "AI",
+      "event_type": "release",
+      "product_key": "openai/openai-agents-python",
+      "version_key": "1.0.0-alpha.5",
+      "entities": [
+        "host:github.com",
+        "org:openai",
+        "product:openai/openai-agents-python",
+        "proper:agents",
+        "proper:codex",
+        "proper:cpython",
+        "proper:openai",
+        "proper:pydantic",
+        "proper:rust",
+        "proper:sandbox",
+        "proper:sdk",
+        "version:1.0.0-alpha.5"
+      ],
+      "content_hash": "fd6116b0a7aa2bb5",
+      "published_time": "2026-12-07T19:05:24Z",
+      "fact_fps": [
+        "c60beb3a77e2",
+        "fee1a621ebdb",
+        "3b20e617b6d9",
+        "2aa4bfc49609"
+      ],
+      "event_id": "EV-86957f38d33438c7",
+      "last_seen": "2026-12-11"
+    },
+    "2a743be68a4d995b": {
+      "article_id": "2a743be68a4d995b",
+      "url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "normalized_url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "title": "Spring Tools 5.5.0 released",
+      "normalized_title": "spring tools 5 5 0 released",
+      "domain": "Java",
+      "event_type": "security",
+      "product_key": "spring",
+      "version_key": "5.5.0",
+      "entities": [
+        "host:spring.io",
+        "org:spring",
+        "product:spring",
+        "proper:claude",
+        "proper:code",
+        "proper:cursor",
+        "proper:cve-2026-123885",
+        "proper:eclipse",
+        "proper:spring",
+        "proper:studio",
+        "proper:theia",
+        "proper:tools",
+        "proper:visual",
+        "version:5.5.0"
+      ],
+      "content_hash": "21a0dd0c8b99303f",
+      "published_time": "2026-12-09T00:00:00+00:00",
+      "fact_fps": [
+        "86f5d317f7ec",
+        "5ee93d46b57f",
+        "a6086ee24d50"
+      ],
+      "event_id": "EV-66e269decab3c709",
+      "last_seen": "2026-12-11"
     }
   },
-  "updated_at": "2026-12-10T00:36:07"
+  "updated_at": "2026-12-11T00:36:00"
 }

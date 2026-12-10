@@ -1,0 +1,737 @@
+{
+  "tic_id": "TIC-D-20261211",
+  "run_date": "2026-12-11",
+  "tag": "#技术情报/2026/12/11",
+  "revision": null,
+  "selected": [
+    {
+      "title": "1.25.0 and 1.25.0-beta35",
+      "link": "https://github.com/langchain4j/langchain4j/releases/tag/1.25.0",
+      "source": "LangChain4j Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-10T13:43:17Z",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文正文是关于 Java AI 框架 langchain4j 发布 1.25.0 版本的更新日志，涉及 Java 库的 API 改动与架构调整。",
+      "event_summary": "LangChain4j 发布了 1.25.0 和 1.25.0-beta35 版本。本次更新在 AI Services 和 tools、Agentic 模式、MCP（Model Context Protocol）以及模型集成等方面进行了多项功能增强，并引入了流式和异步调用不再抛出异常、特定嵌入存储过滤限制等重大变更。",
+      "core_facts": [
+        "LangChain4j 官方发布了 1.25.0 和 1.25.0-beta35 版本，包含了 AI Services、Agentic、MCP、Decision models 以及模型集成等多个模块的改进。",
+        "流式和异步调用在发生故障时不再直接抛出异常，而是通过 onError 回调或返回的 Future 报告错误，例如 StreamingChatModel.chat(request, handler) 与 TokenStream.start() 的行为变化。",
+        "WeaviateEmbeddingStore、VespaEmbeddingStore 和 CouchbaseEmbeddingStore 的 search() 方法在请求包含过滤器时会抛出 UnsupportedFeatureException 异常。",
+        "引入了 McpTransportCustomizer 并在监听失败时重新订阅 MCP list-change 通知，增强了 MCP 协议集成能力。"
+      ],
+      "fact_quotes": [
+        "langchain4j/langchain4j released 1.25.0 and 1.25.0-beta35 (tag 1.25.0)",
+        "Streaming and async calls no longer throw on a failure. They report it through onError or the returned future (#7106).",
+        "search() on WeaviateEmbeddingStore, VespaEmbeddingStore and CouchbaseEmbeddingStore now throws UnsupportedFeatureException when the request has a filter (#7482).",
+        "Introduce McpTransportCustomizer by @geoand in https://github.com/langchain4j/langchain4j/pull/7170"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "流式和异步调用错误处理机制从抛出异常转为走 onError 回调或 Future，倾向于优化响应式编程流（如 Reactive Streams）与异步架构的错误契约，避免了外层 try/catch 无法捕获的问题。",
+        "部分向量数据库存储（Weaviate、Vespa、Couchbase）在带过滤器的查询中改为抛出 UnsupportedFeatureException，需要使用者在架构上进行元数据过滤存储选型的适配验证。"
+      ],
+      "impact": [
+        "升级到 1.25.0 的 Java 平台项目需要评估流式与异步调用的异常处理逻辑改造，调整 try/catch 与 onError 的回调编写方式。",
+        "使用上述向量存储且依赖过滤查询的系统需要排查兼容性，避免触发新增的 UnsupportedFeatureException 异常。"
+      ],
+      "stack_relations": [
+        "Spring AI、Java Agent、Agent 微服务",
+        "MCP Server 与工具集建设"
+      ],
+      "follow_ups": [
+        "验证升级 1.25.0 后项目中流式调用和异步 chatAsync 的错误处理回归测试情况。",
+        "检查团队使用的向量数据库存储实现是否受到 Weaviate、Vespa、Couchbase 过滤器异常变更的影响。"
+      ],
+      "score": 86.2,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 90,
+        "A": 85,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R: 高度契合 Java AI 框架升级及 Agent 技术栈；I: 包含了核心 API 的 Breaking Changes，对工程实践有实质影响；T: 发布时间为 2026-12-10，属于最新版本情报；A: 涉及流式响应错误契约与向量检索限制的架构调整；C: 来源于 GitHub Releases 官方版本发布说明，可信度高。",
+      "dedupe_key": "langchain4j release 1.25.0",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "LangChain4j 发布了 1.25.0 和 1.25.0-beta35 版本。本次更新在 AI Services 和 tools、Agentic 模式、MCP（Model Context Protocol）以及模型集成等方面进行了多项功能增强，并引入了流式和异步调用不再抛出异常、特定嵌入存储过滤限制等重大变更。",
+      "technical_interpretation": [
+        "流式和异步调用错误处理机制从抛出异常转为走 onError 回调或 Future，倾向于优化响应式编程流（如 Reactive Streams）与异步架构的错误契约，避免了外层 try/catch 无法捕获的问题。",
+        "部分向量数据库存储（Weaviate、Vespa、Couchbase）在带过滤器的查询中改为抛出 UnsupportedFeatureException，需要使用者在架构上进行元数据过滤存储选型的适配验证。"
+      ],
+      "impact_analysis": [
+        "升级到 1.25.0 的 Java 平台项目需要评估流式与异步调用的异常处理逻辑改造，调整 try/catch 与 onError 的回调编写方式。",
+        "使用上述向量存储且依赖过滤查询的系统需要排查兼容性，避免触发新增的 UnsupportedFeatureException 异常。"
+      ],
+      "stack_correlation": [
+        "Spring AI、Java Agent、Agent 微服务",
+        "MCP Server 与工具集建设"
+      ],
+      "follow_up_observations": [
+        "验证升级 1.25.0 后项目中流式调用和异步 chatAsync 的错误处理回归测试情况。",
+        "检查团队使用的向量数据库存储实现是否受到 Weaviate、Vespa、Couchbase 过滤器异常变更的影响。"
+      ],
+      "tech_tags": [
+        "MCP",
+        "Agent",
+        "LangChain4j"
+      ],
+      "description": "Notable Changes AI Services and tools AI Services: tool call approval and policies by @dliubarskyi in #7404 Add tool input and output guardrails to AI services by @edeandrea in #7202 Tool compensation: roll back on rethrown tool errors and on cancellation in every AI Service mode by @dliubarskyi in #7168 Add description to @tool as an alias of value by @dliubarskyi in #7405 Keep chat memory valid when a tool error ends an AI Service call by @dliubarskyi in #7297 Agentic Fix resume of every agentic pattern from a persisted AgenticScope by @mariofusco in #7426 Per-invocation streaming model for AiServiceTokenStream and compensating actions for AiServiceTool by @mariofusco in #7490 Give agent listeners the responses of the models called by agentic patterns by @mariofusco in #7333 feat(agentic-a2a): SPI to configure every A2A client agent by @carlesarnal in #7158 MCP Introduce McpTransportCustomizer by @geoand in #7170 Re-subscribe to MCP list-change notifications when listen fails by @ZYZ666-RGB in #7286 Decision models Decision models: add DecisionRequest#instructions for rules shared by all questions by @dliubarskyi in #7428 Models and integrations feat(google-genai): combine built-in tools with function calling by @subhashpolisetti in #6772 Mistral AI: add reasoningEffort and customParameters by @dliubarskyi in #7460 Infinispan: async support for embedding search and chat memory store by @karesti in #7195 Adds Infinispan Content Retriever by @karesti in #7208 Documentation Docs: rewrite the README, docs homepage, Introduction and Get Started by @dliubarskyi in #7357 Docs: publish llms.txt, llms-full.txt and a Markdown copy of each page for coding agents by @dliubarskyi in #7356 Docs: write the testing tutorial and add an evaluation page by @dliubarskyi in #7210 Docs: redraw the diagrams in one style and replace outdated graphics by @dliubarskyi in #7361 Breaking Changes Streaming and async calls no longer throw on a failure. They report it through onError or the returned future ( #7106 ). StreamingChatModel.chat(request, handler) and TokenStream.start() used to throw for an invalid request, for example a parameter the model does not support or no messages. Now the failure goes to the onError of the handler or of the TokenStream . It can arrive on the calling thread before chat(...) returns. A try / catch around the call no longer sees it. If you use TokenStream.ignoreErrors() , such a failure is now only logged. A Flux&lt;String&gt; AI Service method now returns a Flux that fails, instead of throwing. Async methods such as chatAsync(...) now return a failed future instead of throwing. A null handler now fails with IllegalArgumentException . Migration: handle the failure in onError , and end any wait for onCompleteResponse there too: CompletableFuture &lt; String &gt; answer = new CompletableFuture &lt;&gt;(); assistant . chat ( \"Hello\" ) . onCompleteResponse ( response -&gt; answer . complete ( response . aiMessage (). text ())) . onError ( answer :: completeExceptionally ) . start (); search() on WeaviateEmbeddingStore , VespaEmbeddingStore and CouchbaseEmbeddingStore now throws UnsupportedFeatureException when the request has a filter ( #7482 ). These stores never supported metadata filters, and they ignored the filter without a warning, so you got unfiltered results. Migration: use an embedding store that supports filtering by metadata. Already released in 1.24.1: media given by URL is no longer downloaded ( #7267 ), text limits in the Apache Tika and PDFBox parsers ( #7271 , #7300 ), limits in SqlFilterParser ( #7275 ). See the 1.24.1 release notes. Other Changes docs: update Arize agent evaluation resource URL by @arizedatngo in #7031 Update retrofit.version to v2.12.0 by @renovate [bot] in #7155 Update elastic.version to v9.5.6 by @renovate [bot] in #7156 Update dependency org.jetbrains:annotations to v23.1.0 by @renovate [bot] in #7157 Update dependency org.opensearch.client:opensearch-java to v2.26.0 by @renovate [bot] in #7181 Report async failures through the future or onError instead of throwing by @dliubarskyi in #7106 Testing: add @deprecated tags to requests() and request() of the old model mocks by @dliubarskyi in #7206 Update dependency commons-logging:commons-logging to v1.4.0 by @renovate [bot] in #7193 Update dependency org.apache.httpcomponents.core5:httpcore5-h2 to v5.4.3 [SECURITY] by @renovate [bot] in #7192 CI: generate images in the Google ITs only in the JDK 21 nightly and when a Google module changes by @dliubarskyi in #7219 Update milvusdb/milvus Docker tag to v3.0.6 by @renovate [bot] in #7209 fix(agentic): support primitive arrays in the parallel mapper by @Ayomipo18 in #7162 Update hibernate-orm monorepo to v7.4.16.Final by @renovate [bot] in #7135 Update dependency org.apache.httpcomponents.core5:httpcore5 to v5.5 by @renovate [bot] in #7235 Wait for the onError handler in the StreamingTest rethrow test by @edeandrea in #7217 Avoid deep regex recursion on long inputs in the prompt injection guardrail and the Azure ACA sessions tool by @dliubarskyi in #7245 Update dependency org.apache.httpcomponents.core5:httpcore5-h2 to v5.5 by @renovate [bot] in #7243 Integration tests: run the class loading test apps on Spring Boot 3.5 and 4.1, and Quarkus 3.40 by @edeandrea in #7216 Make -DskipTests skip integration tests again by @dliubarskyi in #7274 Ollama ITs: stop test containers after each test class by @dliubarskyi in #7276 agentic: notify composed agent listeners in registration order, closing callbacks in reverse by @edeandrea in #7250 Pass media URLs to the provider instead of downloading them by @dliubarskyi in #7267 SQL and Hibernate content retrievers: no NPE when the model returns no text, fail loudly when it was cut off or filtered by @dliubarskyi in #7293 Limit the text extracted by the Apache Tika and PDFBox document parsers by @dliubarskyi in #7271 Apache PDFBox document parser: a page with more characters than maxCharacters fails early by @dliubarskyi in #7300 Limit the size, nesting and parse time of SQL metadata filters by @dliubarskyi in #7275 SQL content retriever ITs: check that no data changed, not that the result is empty by @dliubarskyi in #7304 OpenAI Official and Azure OpenAI streaming: create the StreamingHandle before subscribing by @dliubarskyi in #7310 Create class-based A2A and MCP client agents through the agent instance factory by @mariofusco in #7309 fix(agentic): pass a parallel mapper item after a framework argument by @Ayomipo18 in #7280 Stop logging the blocked message in PatternBasedPromptInjectionGuardrail by @liotur in #7017 fix(mcp): preserve invocation context when listing resource templates by @CryoThrust in #7322 MCP: avoid mutating registry client headers by @CryoThrust in #7327 MCP: encode registry query parameters by @CryoThrust in #7329 fix(tika): preserve published deprecation version by @CryoThrust in #7324 Show the full stack of BlockHound violations in non-blocking test failures by @dliubarskyi in #7314 Update dependency ch.qos.logback:logback-classic to v1.6.8 by @renovate [bot] in #7134 docs: set Docusaurus url to docs.langchain4j.dev (fixes 404 canonicals) by @markksantos in #6822 docs: repair stale section anchors in integration guides by @king-wwwhhh in #6630 docs: replace duplicate TTS section with audio transcription usage by @king-wwwhhh in #6628 Remove the compiler and Javadoc warnings shown as notes on every PR by @dliubarskyi in #7334 ci(nightly): run the latest-frameworks build on JDK 21 by @uhhgxg in #7345 Docs CI: check the docs build on pull requests and limit the docs workflow's permissions by @dliubarskyi in #7354 Anthropic: remove retired CLAUDE_SONNET_4_5_20250929, deprecate CLAUDE_OPUS_4_5_20251101 by @dliubarskyi in #7353 Anthropic: run thinking ITs only on models that support manual thinking by @dmytrodanilenkov in #7351 Docs: fix comparison tables, broken links, site metadata and text overwritten by version updates by @dliubarskyi in #7355 fix(deps): update hibernate-orm monorepo to v7.4.17.final by @renovate [bot] in #7337 Docs: fix the SNAPSHOT version, the HTTP client column and the chat memory store table; remove the Codacy badge by @dliubarskyi in #7371 Group navbar links into dropdowns to fix overflow by @kingofalldevs in #6687 Build(deps): bump cross-spawn from 7.0.5 to 7.1.2 in /docs by @dependabot [bot] in #7381 fix(deps): update dependency com.google.errorprone:error_prone_annotations to v2.53.0 by @renovate [bot] in #7362 Build(deps): bump webpack-dev-middleware from 7.4.5 to 7.4.6 in /docs by @dependabot [bot] in #7382 Wait for TokenStream sub-agent output in a non-streaming supervisor by @ningyixi in #7352 Build(deps): bump ws from 8.21.0 to 8.23.1 in /docs by @dependabot [bot] in #7395 Build(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12 in /docs by @dependabot [bot] in #7397 fix(deps): update dependency docusaurus-plugin-llms to v0.6.2 by @renovate [bot] in #7385 Build(deps): bump terser from 5.36.0 to 5.51.4 in /docs by @dependabot [bot] in #7396 Update jitLLM to 3.1.0 by @stratika in #7295 Use non-public static agent helpers and reject two for one annotation by @mariofusco in #7391 Add ClassMetadataProviderFactory#resolveMethodKey for frameworks with their own method keys by @edeandrea in #7214 Set the AgenticScopeStore of an agentic system on its builder by @mariofusco in #7414 Docling parser: run parseAsync on the LangChain4j executor and add Builder#executor(Executor) by @edeandrea in #7389 Build(deps): bump dompurify from 3.4.16 to 3.5.1 in /docs by @dependabot [bot] in #7427 CI: authenticate the Bedrock ITs to AWS with GitHub OIDC instead of a stored key by @dliubarskyi in #7432 Bedrock: no handler callbacks after StreamingHandle.cancel() by @dliubarskyi in #7446 Google AI Gemini: keep the declared property order in schemas and send propertyOrdering by @dliubarskyi in #7445 Fix BlockHound Unsafe#park flakes caused by short JDK-internal locks by @dliubarskyi in #7449 chore(google-genai): update Google GenAI SDK to 2.8.0 by @glaforge in #7425 Update dependency com.google.apis:google-api-services-customsearch to v1-rev20240821-2.9.2 by @renovate [bot] in #7469 Update dependency org.yaml:snakeyaml to v2.7 by @renovate [bot] in #7185 fix(deps): update dependency org.seleniumhq.selenium:selenium-java to v4.54.0 by @renovate [bot] in #7182 Update dependency org.jsoup:jsoup to v1.24.1 by @renovate [bot] in #7152 Update dependency com.microsoft.playwright:playwright to v1.64.0 by @renovate [bot] in #7003 Update dependency org.apache.opennlp:opennlp-tools to v2.5.13 by @renovate [bot] in #7141 Update netty monorepo to v4.2.21.Final by @renovate [bot] in #7140 Update actions/deploy-pages action to v5 by @renovate [bot] in #7406 Update actions/configure-pages action to v6 by @renovate [bot] in #7244 Docs: replace retired and soon-retired models in examples by @dliubarskyi in #7458 Docs: move examples off models that have a shutdown date by @dliubarskyi in #7459 Deprecate the constants of retired OpenAI and Mistral AI models by @dliubarskyi in #7461 Weaviate, Vespa, Couchbase: fail search() when a filter is given by @dliubarskyi in #7482 Build declarative workflow agents through the registered WorkflowAgentsBuilder again by @mariofusco in #7430 Update dependency com.openai:openai-java to v4.116.0 by @renovate [bot] in #7485 Update elastic.version to v9.5.7 by @renovate [bot] in #7481 Update dependency org.jetbrains.kotlin:kotlin-stdlib to v2.5.0 by @renovate [bot] in #7484 Update aws-actions/configure-aws-credentials action to v6.3.2 by @renovate [bot] in #7480 Update dependency software.amazon.awssdk:bom to v2.60.2 by @renovate [bot] in #7072 Azure AI Search: compare numbers in metadata filters as numbers by @dliubarskyi in #7483 fix(agentic): convert a JSON array to an array or Set agent argument by @Tundesjaiyesmi in #7475 Execute the calls of a tool round by position by @edeandrea in #7393 Do not start a queued tool call of a TokenStream once the invocation is canceled by @edeandrea in #7392 Convert an agent argument to its declared generic type instead of its raw class by @mariofusco in #7496 Test equal tool calls on the failure, executor rejection and TokenStream cancel paths by @dliubarskyi in #7502 AI Services: give a compensating action the arguments its tool was executed with by @dliubarskyi in #7509 Infinispan: close the Hot Rod client the stores create; add the Spring Boot starters to the BOM by @dliubarskyi in #7511 New Contributors @liotur made their first contribution in #7017 @carlesarnal made their first contribution in #7158 @ZYZ666-RGB made their first contribution in #7286 @markksantos made their first contribution in #6822 @king-wwwhhh made their first contribution in #6630 @dmytrodanilenkov made their first contribution in #7351 @kingofalldevs made their first contribution in #6687 @ningyixi made their first contribution in #7352 @stratika made their first contribution in #7295 Full Changelog : 1.24.0...1.25.0",
+      "pub_dt": "2026-12-10T13:43:17+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0906,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Managed Certificates with Spring Vault",
+      "link": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+      "source": "Spring 官方博客",
+      "source_kind": "spring",
+      "published_time": "2026-12-10T00:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "文章由 Spring 官方博客发布，深入探讨了 Spring Vault、Spring Boot 3.1 的 SslBundle 机制以及 Spring Cloud Vault 在 Java 应用中对托管证书与动态轮换的支持。",
+      "event_summary": "Spring 官方博客介绍了通过 Spring Vault 和 Spring Cloud Vault 实现托管证书（Managed Certificates）的方案。该方案结合了 Spring Boot 的 SslBundleRegistry，能够自动请求、管理和轮换证书，减少了传统 PEM 转换与 keytool 操作的复杂性，并支持双向 TLS（mTLS）身份验证。",
+      "core_facts": [
+        "Spring Vault 提供了基础原语，允许 Vault 签发用于 KeyStore 的证书，而 ManagedCertificate 和 CertificateContainer 则进一步将证书请求、角色和消费代码关联，并自动调度证书在过期前的轮换。",
+        "Spring Cloud Vault 通过提供配置属性变体的 SslBundle 注册器，填补了 Spring Boot 的 SslBundleRegistry 与 Vault 构件之间的空白，允许开发者直接通过配置声明由 Vault 派生的 SSL 捆绑包。",
+        "Spring Cloud Vault 的单一捆绑包支持双向 TLS（mTLS）身份验证，同时携带 CA 链作为客户端证书旁边的信任材料，结合 Spring Security 的 X.509 认证可将客户端证书通用名映射到用户。",
+        "Spring Vault 4.1 和 Spring Cloud Vault 5.1 的 spring-cloud-vault-config-samples 中包含了完整的可运行示例，展示了托管密钥和证书的具体用法。"
+      ],
+      "fact_quotes": [
+        "ManagedCertificate creates the link between a certificate request, its role, and the code consuming it. CertificateContainer requests certificates and schedules their rotation ahead of expiry.",
+        "Spring Cloud Vault closes this gap. It ships with a configuration properties variant of an SslBundle registrar that builds on ManagedCertificate to register SSL bundles derived from Vault artifacts, such as issued certificates or issuer certificates, with Spring Boot's SslBundleRegistry .",
+        "An issued bundle carries its CA chain as trust material next to the client certificate, so this single bundle serves both directions of the handshake. On the server, one more line asks each client for a certificate: … server.ssl.client-auth: need …",
+        "If you want to try managed secrets and certificates yourself, spring-cloud-vault-config-samples contains runnable examples for Spring Vault 4.1 and Spring Cloud Vault 5.1."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "利用 HashiCorp Vault 的 PKI 引擎作为信任锚点和 TLS 证书签发中心，结合 Spring Vault 的 ManagedCertificate 与 CertificateContainer，解决了传统依赖手工 PEM 转换和 keytool 的繁琐痛点。",
+        "将 Spring Cloud Vault 的配置属性注册器与 Spring Boot 3.1 引入的 SslBundleRegistry 深度集成，实现了服务端嵌入式 Web 容器在证书过期前自动无感轮换。",
+        "在 mTLS 场景中，通过单个捆绑包同时承载客户端证书及其 CA 链，消除了双向认证独立管理的复杂度，并可无缝对接 Spring Security 的 X.509 认证过滤器进行用户标识映射。",
+        "局限性在于底层连接池和驱动如何平滑切换凭据，且 Vault 对静态角色的原语支持仍有待完善。"
+      ],
+      "impact": [
+        "大幅降低了 Java 微服务架构中实施短期证书（Short-lived Certificates）和自动化轮换的工程复杂度，省去了运维层面的手工干预。",
+        "推动了 Spring Boot 3.x 体系下安全配置的进一步现代化，使动态 SSL 证书和 mTLS 在企业级应用中的落地更加标准化和配置驱动化。"
+      ],
+      "stack_relations": [
+        "Spring Cloud 微服务架构",
+        "Spring Boot 3.x/4.x 演进"
+      ],
+      "follow_ups": [
+        "关注 Spring Vault 4.1 及 Spring Cloud Vault 5.1 在生产环境中的实际表现与稳定性。",
+        "跟踪 Vault 后续版本对静态角色（Static Roles）原语的改进情况。"
+      ],
+      "score": 86.2,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 90,
+        "A": 85,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R：高度契合用户技术体系中的 Spring Boot 3.x 与 Spring Cloud 微服务架构；I：对微服务安全体系与自动化运维有实质性推动；T：发布时间为 2026 年 12 月 10 日，属于最新技术动态；A：技术方案创新，将 Vault 证书生命周期与 Spring Boot SslBundle 深度打通；C：来源于 Spring 官方博客，内容包含具体代码与版本信息，可信度极高。",
+      "dedupe_key": "managed certificates with spring vault and spring cloud vault",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Spring 官方博客介绍了通过 Spring Vault 和 Spring Cloud Vault 实现托管证书（Managed Certificates）的方案。该方案结合了 Spring Boot 的 SslBundleRegistry，能够自动请求、管理和轮换证书，减少了传统 PEM 转换与 keytool 操作的复杂性，并支持双向 TLS（mTLS）身份验证。",
+      "technical_interpretation": [
+        "利用 HashiCorp Vault 的 PKI 引擎作为信任锚点和 TLS 证书签发中心，结合 Spring Vault 的 ManagedCertificate 与 CertificateContainer，解决了传统依赖手工 PEM 转换和 keytool 的繁琐痛点。",
+        "将 Spring Cloud Vault 的配置属性注册器与 Spring Boot 3.1 引入的 SslBundleRegistry 深度集成，实现了服务端嵌入式 Web 容器在证书过期前自动无感轮换。",
+        "在 mTLS 场景中，通过单个捆绑包同时承载客户端证书及其 CA 链，消除了双向认证独立管理的复杂度，并可无缝对接 Spring Security 的 X.509 认证过滤器进行用户标识映射。",
+        "局限性在于底层连接池和驱动如何平滑切换凭据，且 Vault 对静态角色的原语支持仍有待完善。"
+      ],
+      "impact_analysis": [
+        "大幅降低了 Java 微服务架构中实施短期证书（Short-lived Certificates）和自动化轮换的工程复杂度，省去了运维层面的手工干预。",
+        "推动了 Spring Boot 3.x 体系下安全配置的进一步现代化，使动态 SSL 证书和 mTLS 在企业级应用中的落地更加标准化和配置驱动化。"
+      ],
+      "stack_correlation": [
+        "Spring Cloud 微服务架构",
+        "Spring Boot 3.x/4.x 演进"
+      ],
+      "follow_up_observations": [
+        "关注 Spring Vault 4.1 及 Spring Cloud Vault 5.1 在生产环境中的实际表现与稳定性。",
+        "跟踪 Vault 后续版本对静态角色（Static Roles）原语的改进情况。"
+      ],
+      "tech_tags": [
+        "Spring Boot",
+        "Spring Cloud",
+        "Spring Security",
+        "Spring"
+      ],
+      "description": "",
+      "pub_dt": "2026-12-10T00:00:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.3526,
+          "level": "NONE",
+          "reason": "below_threshold(0.3526)",
+          "new_facts": [],
+          "facts_sim": 0.0832,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule",
+      "link": "https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/",
+      "source": "CNCF Blog",
+      "source_kind": "cncf",
+      "published_time": "2026-12-09T23:16:59+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文正文围绕 CNCF 公布 KubeCon + CloudNativeCon Europe 2027 议程展开，核心聚焦于自主智能体运营、AI 推理经济学、大模型服务基础设施及开源 AI 与云生态。",
+      "event_summary": "云原生计算基金会 (CNCF) 公布了 KubeCon + CloudNativeCon Europe 2027 的完整日程。大会将于 2027 年 3 月 15 日至 18 日在西班牙巴塞罗那举行，设有涵盖自主 AI 系统、模型服务基础设施、平台工程和安全的 13 个技术轨道，并包含 16 场由 CNCF 主办的同场活动。",
+      "core_facts": [
+        "CNCF 公布了 KubeCon + CloudNativeCon Europe 2027 的完整日程，大会定于 2027 年 3 月 15 日至 18 日在西班牙巴塞罗那举行。",
+        "大会设有 13 个技术轨道，涵盖自主 AI 系统、模型服务基础设施、平台工程和安全，并包含 16 场于 3 月 15 日星期一举办的同场活动。",
+        "Agentic AI 轨道涵盖使用 Kubernetes 和 Agent Substrate、Dapr 等框架开发自主智能体部署策略的内容，主题包括多智能体编排和模型上下文协议 (MCP)。",
+        "AI Inference and Infrastructure 轨道聚焦于硬件效率优化及在云原生平台上扩展大语言模型，涉及 KubeRay、llm-d 和 Kueue 等项目。"
+      ],
+      "fact_quotes": [
+        "The Cloud Native Computing Foundation® (CNCF®), which builds sustainable ecosystems for cloud native software, today announced the full schedule for KubeCon + CloudNativeCon Europe 2027 , taking place 15–18 March, 2027, in Barcelona, Spain.",
+        "The 13 tracks cover autonomous AI systems, model serving infrastructure, platform engineering, and security.",
+        "The Agentic AI track will cover how to develop deployment strategies for autonomous agents using Kubernetes and frameworks like Agent Substrate and Dapr .",
+        "The AI Inference and Infrastructure track sessions will focus on optimizing for hardware efficiency and scaling large language models on cloud native platforms."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "AI 推理与基础设施轨道重点探讨了分布式计算调度（如 KubeRay、Kueue）以及大模型服务中的显存管理与硬件效率优化，这反映出生产环境中对高效 GPU 资源分配的强烈诉求。",
+        "Agentic AI 轨道引入了多智能体编排、模型上下文协议 (MCP) 以及使用 gVisor 和 OpenShell 进行运行时隔离等技术，倾向于解决自主智能体在生产落地时的安全控制和沙箱隔离问题。",
+        "安全轨道探讨了使用 SPIFFE 进行工作负载身份认证、SBOM 供应链完整性以及基于策略的代码合规（如 Kyverno），这表明云原生安全正在向自动化和策略即代码方向深度演进。"
+      ],
+      "impact": [
+        "KubeCon Europe 2027 的议程安排明确了云原生社区未来在自主智能体运营和大规模 AI 推理方面的演进方向，可能加速企业级 AI 基础设施标准化。",
+        "通过将 Model Context Protocol (MCP) 和各类开源代理框架纳入主流技术大会的核心议题，进一步验证了智能体协议在行业内的认可度与落地可行性。"
+      ],
+      "stack_relations": [
+        "大会议程中涉及的 Agentic AI、模型上下文协议 (MCP) 以及 Dapr 框架，与当前技术体系中的 MCP Server 与工具集建设及 Agent 微服务方向高度相关。",
+        "大会涉及的云原生应用开发和微服务韧性设计，与 Spring Cloud 微服务架构及分布式系统的演进保持技术同频。"
+      ],
+      "follow_ups": [
+        "关注 2027 年 3 月 15 日至 18 日大会期间释放的关于 Agent Substrate、llm-d、Kueue 及模型上下文协议 (MCP) 的最新生产实践案例。",
+        "跟踪大会公布的关于 Kyverno、SPIFFE 及 gVisor 在智能体运行时隔离和安全策略落地方面的具体技术演进。"
+      ],
+      "score": 85.5,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 90,
+        "A": 80,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R：与智能体微服务和云原生架构强相关；I：作为全球顶级云原生大会，日程发布对技术生态风向具有高影响力；T：发布时间为 2026 年 12 月 9 日，属于近期重要日程公告；A：涵盖了前沿的自主智能体、推理调度和安全隔离技术；C：源自 CNCF 官方博客发布的正式公告，事实真实可信。",
+      "dedupe_key": "CNCF announces KubeCon CloudNativeCon Europe 2027 schedule and tracks",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "云原生计算基金会 (CNCF) 公布了 KubeCon + CloudNativeCon Europe 2027 的完整日程。大会将于 2027 年 3 月 15 日至 18 日在西班牙巴塞罗那举行，设有涵盖自主 AI 系统、模型服务基础设施、平台工程和安全的 13 个技术轨道，并包含 16 场由 CNCF 主办的同场活动。",
+      "technical_interpretation": [
+        "AI 推理与基础设施轨道重点探讨了分布式计算调度（如 KubeRay、Kueue）以及大模型服务中的显存管理与硬件效率优化，这反映出生产环境中对高效 GPU 资源分配的强烈诉求。",
+        "Agentic AI 轨道引入了多智能体编排、模型上下文协议 (MCP) 以及使用 gVisor 和 OpenShell 进行运行时隔离等技术，倾向于解决自主智能体在生产落地时的安全控制和沙箱隔离问题。",
+        "安全轨道探讨了使用 SPIFFE 进行工作负载身份认证、SBOM 供应链完整性以及基于策略的代码合规（如 Kyverno），这表明云原生安全正在向自动化和策略即代码方向深度演进。"
+      ],
+      "impact_analysis": [
+        "KubeCon Europe 2027 的议程安排明确了云原生社区未来在自主智能体运营和大规模 AI 推理方面的演进方向，可能加速企业级 AI 基础设施标准化。",
+        "通过将 Model Context Protocol (MCP) 和各类开源代理框架纳入主流技术大会的核心议题，进一步验证了智能体协议在行业内的认可度与落地可行性。"
+      ],
+      "stack_correlation": [
+        "大会议程中涉及的 Agentic AI、模型上下文协议 (MCP) 以及 Dapr 框架，与当前技术体系中的 MCP Server 与工具集建设及 Agent 微服务方向高度相关。",
+        "大会涉及的云原生应用开发和微服务韧性设计，与 Spring Cloud 微服务架构及分布式系统的演进保持技术同频。"
+      ],
+      "follow_up_observations": [
+        "关注 2027 年 3 月 15 日至 18 日大会期间释放的关于 Agent Substrate、llm-d、Kueue 及模型上下文协议 (MCP) 的最新生产实践案例。",
+        "跟踪大会公布的关于 Kyverno、SPIFFE 及 gVisor 在智能体运行时隔离和安全策略落地方面的具体技术演进。"
+      ],
+      "tech_tags": [
+        "MCP",
+        "Agent",
+        "K8s"
+      ],
+      "description": "Flagship event returns 15–18 March in Barcelona with over a dozen tracks on autonomous agent operations, AI inference economics, sovereign cloud infrastructure, and security resilience Key Highlights KubeCon + CloudNativeCon Europe 2027 takes place 15–18 March...",
+      "pub_dt": "2026-12-09T23:16:59+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2993,
+          "level": "NONE",
+          "reason": "below_threshold(0.2993)",
+          "new_facts": [],
+          "facts_sim": 0.0336,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "source": "欧洲央行新闻",
+      "source_kind": "regulator",
+      "published_time": "2026-12-09T18:30:00+01:00",
+      "status": "FULL_TEXT",
+      "domain": "FinTech",
+      "domain_reason": "文章基于欧洲央行执行委员会委员 Frank Elderson 在 Grand Continent Summit 上的演讲，探讨了人工智能对银行竞争力、资产负债表及信贷风险的重塑与挑战。",
+      "event_summary": "欧洲央行执委 Frank Elderson 在 Grand Continent Summit 上发表讲话，指出人工智能对欧洲银行业构成了重塑竞争格局、影响资产负债表及放大运营冲击的三重挑战，并强调银行业需要警惕AI普及对被颠覆企业带来的间接信贷风险。欧洲央行计划在2027年针对数据中心信贷进行专项深度调研和现场检查。",
+      "core_facts": [
+        "Nearly all EU banks use AI, and 85% of banks under ECB supervision use generative AI, up from 45% in 2024.",
+        "More than 80% of ECB supervised banks identify process automation as an important means of reducing costs, while 64% use AI for fraud and cybercrime prevention.",
+        "Since early 2025, AI developers and adopters have increased their leverage by around 1 to 1.5 percentage points more than comparable firms not engaged in AI, and major technology firms accumulated over USD 4 trillion in off-balance-sheet commitments by the second quarter of 2026.",
+        "Direct financing of data centres accounts for just 1.2% of banks' corporate credit exposures, and the ECB will be conducting targeted deep dives and on-site inspections on data centre lending focusing on hyperscalers in 2027."
+      ],
+      "fact_quotes": [
+        "nearly all EU banks use AI , and 85% of banks under our supervision use generative AI, up from 45% in 2024.",
+        "More than 80% of our supervised banks identify process automation as an important means of reducing costs, while 64% use AI for fraud and cybercrime prevention.",
+        "Since early 2025, AI developers and adopters have increased their leverage by around 1 to 1.5 percentage points more than comparable firms not engaged in AI. The ECB’s latest Financial Stability Review estimates that major technology firms had accumulated more than USD 4 trillion in off-balance-sheet commitments by the second quarter of 2026.",
+        "While direct financing of data centres accounts for just 1.2% of banks’ corporate credit exposures, it may represent a significant of new lending for some individual banks. This makes sound credit underwriting, prudent lending standards and managing associated credit risk crucially important to prevent the emergence of future non-performing loans. Therefore, in line with our supervisory priority on sound underwriting standards, we are stepping up our supervisory scrutiny and will be conducting targeted deep dives and on-site inspections on data centre lending with a focus on exposures to hyperscalers in 2027."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "银行广泛采用 AI 技术进行流程自动化、欺诈与网络犯罪预防、信贷评分及客户支持，但挑战在于如何将 AI 应用于从根本上重新设计金融服务交付模式，而非仅停留在现有流程的效率提升。",
+        "AI 金融助手的演进可能重塑银行负债端，客户可能利用其自动识别更优存款利率并在不同提供商间迁移流动性，从而导致原本稳定的存款变得更加波动，增加银行的融资成本。",
+        "技术颠覆可能导致传统实体企业面临成本冲击，银行需要超越基于历史财务表现的传统风控模型，引入前瞻性的信贷风险评估、行业分析和情景分析。"
+      ],
+      "impact": [
+        "欧洲央行将强化对银行数据中心信贷及超大规模云服务商（hyperscalers）相关风险的监管审查和现场检查，促使银行收紧信贷标准。",
+        "AI 的快速渗透可能降低金融服务准入门槛并吸引新的竞争者，迫使传统银行加速业务模式转型以应对客户对更个性化、实时化服务的需求。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "欧洲央行在 2027 年针对数据中心信贷和超大规模云服务商（hyperscalers）展开的专项深度调研和现场检查结果。",
+        "欧盟银行在资产负债表两端因 AI 普及（如 AI 金融助手带来的存款波动性）而导致的流动性与融资成本变化趋势。"
+      ],
+      "score": 84.8,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 90,
+        "A": 75,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R（85分）：高度契合金融科技与银行业技术架构演进背景。I（80分）：反映了欧洲央行对 AI 时代银行韧性与系统性风险的官方监管导向。T（90分）：基于 2026 年 12 月最新发布的官方演讲。A（75分）：侧重于银行业风险管理和业务转型，而非纯技术研发。C（95分）：来源于欧洲央行官方网站公布的执委演讲全文，事实明确且可信度极高。",
+      "dedupe_key": "Frank Elderson speech on bank resilience in the age of AI at Grand Continent Summit",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "欧洲央行执委 Frank Elderson 在 Grand Continent Summit 上发表讲话，指出人工智能对欧洲银行业构成了重塑竞争格局、影响资产负债表及放大运营冲击的三重挑战，并强调银行业需要警惕AI普及对被颠覆企业带来的间接信贷风险。欧洲央行计划在2027年针对数据中心信贷进行专项深度调研和现场检查。",
+      "technical_interpretation": [
+        "银行广泛采用 AI 技术进行流程自动化、欺诈与网络犯罪预防、信贷评分及客户支持，但挑战在于如何将 AI 应用于从根本上重新设计金融服务交付模式，而非仅停留在现有流程的效率提升。",
+        "AI 金融助手的演进可能重塑银行负债端，客户可能利用其自动识别更优存款利率并在不同提供商间迁移流动性，从而导致原本稳定的存款变得更加波动，增加银行的融资成本。",
+        "技术颠覆可能导致传统实体企业面临成本冲击，银行需要超越基于历史财务表现的传统风控模型，引入前瞻性的信贷风险评估、行业分析和情景分析。"
+      ],
+      "impact_analysis": [
+        "欧洲央行将强化对银行数据中心信贷及超大规模云服务商（hyperscalers）相关风险的监管审查和现场检查，促使银行收紧信贷标准。",
+        "AI 的快速渗透可能降低金融服务准入门槛并吸引新的竞争者，迫使传统银行加速业务模式转型以应对客户对更个性化、实时化服务的需求。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "欧洲央行在 2027 年针对数据中心信贷和超大规模云服务商（hyperscalers）展开的专项深度调研和现场检查结果。",
+        "欧盟银行在资产负债表两端因 AI 普及（如 AI 金融助手带来的存款波动性）而导致的流动性与融资成本变化趋势。"
+      ],
+      "tech_tags": [],
+      "description": "",
+      "pub_dt": "2026-12-09T18:30:00+01:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0081,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+      "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "source": "OpenAI Agents SDK Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-07T19:05:24Z",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文介绍了 OpenAI Agents SDK v1.0.0-alpha.5 版本的发布，涉及模型输出类型验证、多智能体交接、防护栏机制及 Python 运行时的更新。",
+      "event_summary": "OpenAI 发布了 OpenAI Agents SDK v1.0.0-alpha.5 版本。新版本允许沙箱命令和命令钩子从执行器读取变量，并在 Highlights 中提供了 Pydantic 模型验证、多智能体交接、防护栏检查、活跃轮次控制及会话历史压缩等增强功能。",
+      "core_facts": [
+        "OpenAI 发布了 OpenAI Agents SDK v1.0.0-alpha.5 版本，支持沙箱命令和命令钩子读取执行器中的变量，创建或恢复会话时可通过 Sandbox 设置 inherit_env='all'。",
+        "可以通过传递 Pydantic 模型作为 output_type 来验证回答，并通过 result.final_output 读取类型化后的值，同时提供 result.output_text 获取原始文本。",
+        "新版本支持将对话交接给命名智能体或注册本地子智能体角色，并使用 usage.turn_with_subagents 将子智能体 token 计入总轮次中。",
+        "wheel 支撑标准的 64 位 CPython 3.10 至 3.14，并且内含 Codex 运行环境而无需安装 Rust。"
+      ],
+      "fact_quotes": [
+        "Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env=\"all\" on Sandbox when you create or restore a session.",
+        "Pass a Pydantic model as output_type to validate the answer and read the typed value from result.final_output. Use result.output_text for the original text.",
+        "Hand off a conversation to a named agent or register native subagent roles. Use usage.turn_with_subagents to include native subagent tokens in the turn total.",
+        "The wheels support standard 64-bit CPython 3.10 through 3.14 and include the Codex runtime. You don't need Rust."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "该版本引入了通过 Pydantic 模型验证输出类型（output_type）的机制，增强了智能体返回结果的结构化和强类型校验能力。",
+        "沙箱环境变量继承控制（inherit_env='all' 与默认的 'core'）的引入，平衡了工具凭据访问的灵活性与安全性。",
+        "支持通过 Guardrails 检查用户输入、工具调用和最终回答，利用 RunHooks 观察模型请求与响应，提升了工程可观测性。"
+      ],
+      "impact": [
+        "为 Python 开发者构建复杂的多智能体协作系统提供了更规范的 SDK 支持，特别是在子智能体交接和历史压缩方面优化了开发体验。",
+        "为探索将大模型 Agent 能力嵌入工程实践的团队提供了最新的版本参考，有助于评估结构化输出和防护栏的安全实现。"
+      ],
+      "stack_relations": [
+        "该 SDK 的 Agent 编排及工具调用设计理念，可为 Java 体系中的 Spring AI 等 Agent 应用开发模式及 A2A 架构演进提供参考对照。"
+      ],
+      "follow_ups": [
+        "关注 OpenAI Agents SDK 后续向稳定版（v1.0.0 Stable）演进的路线图与 API 稳定性。",
+        "观察后续版本中是否会补充更多跨语言（如 Java 平台）的官方客户端或标准化协议支持。"
+      ],
+      "score": 75.2,
+      "breakdown": {
+        "R": 50,
+        "I": 70,
+        "T": 95,
+        "A": 80,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R：属于 AI 领域，与 Java 核心栈间接相关；I：OpenAI 官方 SDK 的 alpha 更新，对 Agent 生态具有一定影响力；T：发布时间非常近（2026-12-07）；A：包含了 Pydantic 验证、多智能体交接及沙箱变量继承等实用技术特性；C：来源于 GitHub Releases 官方发布日志，原文完整可信。",
+      "dedupe_key": "OpenAI Agents SDK v1.0.0-alpha.5 release",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "OpenAI 发布了 OpenAI Agents SDK v1.0.0-alpha.5 版本。新版本允许沙箱命令和命令钩子从执行器读取变量，并在 Highlights 中提供了 Pydantic 模型验证、多智能体交接、防护栏检查、活跃轮次控制及会话历史压缩等增强功能。",
+      "technical_interpretation": [
+        "该版本引入了通过 Pydantic 模型验证输出类型（output_type）的机制，增强了智能体返回结果的结构化和强类型校验能力。",
+        "沙箱环境变量继承控制（inherit_env='all' 与默认的 'core'）的引入，平衡了工具凭据访问的灵活性与安全性。",
+        "支持通过 Guardrails 检查用户输入、工具调用和最终回答，利用 RunHooks 观察模型请求与响应，提升了工程可观测性。"
+      ],
+      "impact_analysis": [
+        "为 Python 开发者构建复杂的多智能体协作系统提供了更规范的 SDK 支持，特别是在子智能体交接和历史压缩方面优化了开发体验。",
+        "为探索将大模型 Agent 能力嵌入工程实践的团队提供了最新的版本参考，有助于评估结构化输出和防护栏的安全实现。"
+      ],
+      "stack_correlation": [
+        "该 SDK 的 Agent 编排及工具调用设计理念，可为 Java 体系中的 Spring AI 等 Agent 应用开发模式及 A2A 架构演进提供参考对照。"
+      ],
+      "follow_up_observations": [
+        "关注 OpenAI Agents SDK 后续向稳定版（v1.0.0 Stable）演进的路线图与 API 稳定性。",
+        "观察后续版本中是否会补充更多跨语言（如 Java 平台）的官方客户端或标准化协议支持。"
+      ],
+      "tech_tags": [
+        "Agent"
+      ],
+      "description": "OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env=\"all\" on Sandbox when you create or restore a session. The default, \"core\" , still limits which variables commands inherit. Use \"all\" only if commands the model runs may read the executor's tool credentials. The SDK excludes reserved SDK and runtime variables. Stdio MCP servers use separate environment settings. Highlights Pass a Pydantic model as output_type to validate the answer and read the typed value from result.final_output . Use result.output_text for the original text. Hand off a conversation to a named agent or register native subagent roles. Use usage.turn_with_subagents to include native subagent tokens in the turn total. Check user input, tool calls, and final answers with guardrails. Use RunHooks to observe model requests, responses, and tool calls. Steer an active turn by ID or stop after the current tools finish. You can also detach the stream reader and keep the event loop running until the turn ends. Compact session history on demand and resume a pending local tool approval after a worker restarts. Upgrade from alpha.4 Set DOCKER_HOST on the executor before starting codex exec-server . Setting it only on the Python client won't send it to a separate executor. In an async function, use your existing sandbox , agent , and prompt to opt in for one run. Supply the setting again when you restore the session. from dataclasses import replace executor = replace ( sandbox , inherit_env = \"all\" ) result = await agent . run ( prompt , environment = executor ) For v0 applications, see the v1 import mapping . Install Use a separate virtual environment for v1. Both v0 and v1 use the package name openai-agents . The wheels support standard 64-bit CPython 3.10 through 3.14 and include the Codex runtime. You don't need Rust. Choose the command for your platform. pip checks the SHA-256 digest. Linux x86-64 (glibc 2.28 or newer) python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.5/openai_agents-1.0.0a5-cp310-abi3-manylinux_2_28_x86_64.whl#sha256=71a21c645ad38d2604cdc7edf4b23cdd50d93b73e63c4393e541e1d19f925537 \" Linux ARM64 (glibc 2.28 or newer) python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.5/openai_agents-1.0.0a5-cp310-abi3-manylinux_2_28_aarch64.whl#sha256=2126cf2648a3850fc25f65f5fd649dec98f02212dbd8ebd8441d779bc069c604 \" macOS 11 or newer on Apple Silicon python -m pip install --only-binary=:all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.5/openai_agents-1.0.0a5-cp310-abi3-macosx_11_0_arm64.whl#sha256=a020465f056e8e5fcd31b0d5cf88b5b472c91b6d86344c88ef59b2e0a5f42355 \" Windows x64 python - m pip install -- only - binary = :all: \" https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.5/openai_agents-1.0.0a5-cp310-abi3-win_amd64.whl#sha256=60b1a0d786c72f73a483e0f4838b3321cd086a4592f4db24e5df86f0bb5a4dbc \" Check the installed runtime offline. This command needs no API key and should print 0.172.0 . python -I -m openai_agents.codex Run a history tutor Set OPENAI_API_KEY to your OpenAI API key and OPENAI_MODEL to a Codex-compatible model available to your project. Save this example as tutor.py . import asyncio import os from openai_agents import Agent async def main (): agent = Agent ( model = os . environ [ \"OPENAI_MODEL\" ], instructions = \"Answer history questions clearly and concisely.\" , ) prompt = \"When did the Western Roman Empire fall?\" result = await agent . run ( prompt ) print ( result . output_text ) asyncio . run ( main ()) Running the tutor makes a billable Responses API request. Expect an answer that mentions 476 CE. python tutor.py Release details Full changelog · Wheel build",
+      "pub_dt": "2026-12-07T19:05:24+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0879,
+          "title_sim": 0.9167
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Spring Tools 5.5.0 released",
+      "link": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "source": "Spring 官方博客",
+      "source_kind": "spring",
+      "published_time": "2026-12-09T00:00:00+00:00",
+      "status": "PARTIAL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文介绍了 Spring Tools 5.5.0 的发布，属于 Java 生态的重要开发工具更新。",
+      "event_summary": "Spring 团队发布了 Spring Tools 5.5.0，支持 Visual Studio Code、Claude Code、Cursor、Eclipse 和 Theia 等开发环境。该版本带来了逻辑结构视图改进、增强的 Agent 支持、性能优化以及 Eclipse 发行版的更新，同时修复了一个远程代码执行漏洞 CVE-2026-123885。",
+      "core_facts": [
+        "Spring Tools 5.5.0 正式发布，支持 Visual Studio Code、Claude Code、Cursor、Eclipse 和 Theia 等多个开发环境。",
+        "该版本修复了编号为 CVE-2026-123885 的漏洞，漏洞描述为 live information startup mode is vulnerable for remote code execution。",
+        "下个版本 5.6.0 目前计划在 2027 年 3 月中旬发布。"
+      ],
+      "fact_quotes": [
+        "I am pleased to announce the 5.5.0 release of the Spring Tools for Visual Studio Code, Claude Code, Cursor, Eclipse, and Theia.",
+        "CVE-2026-123885 \"live information startup mode is vulnerable for remote code execution\"",
+        "Next up is the 5.6.0 release, currently scheduled for mid March 2027."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "工具层面对 AI Agent 进行了深度增强，不仅针对 Claude Code 插件提供了大量新功能与改进，还推出了适配 Codex、Copilot CLI 和 OpenCode 的变体，反映出 Spring 开发工具对智能编程辅助生态的演进。",
+        "修复了 live information startup mode 相关的远程代码执行漏洞 CVE-2026-123885，提示开发团队在升级底层开发工具时需要关注启动模式的安全风险。"
+      ],
+      "impact": [
+        "使用 Spring Tools 的开发者能够获得更强的 AI Agent 辅助开发能力以及性能与内存占用的改进。",
+        "修复远程代码执行安全漏洞可降低开发环境或启动模式带来的潜在安全威胁。"
+      ],
+      "stack_relations": [
+        "与 Spring 技术栈和 Java 开发者日常使用的 IDE 工具集（Eclipse、VS Code 等）紧密相关。"
+      ],
+      "follow_ups": [
+        "关注 2027 年 3 月中旬 Spring Tools 5.6.0 的发布进展。",
+        "关注 CVE-2026-123885 漏洞修复的具体补丁细节与 Spring Tools 对应版本的升级验证。"
+      ],
+      "score": 70,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 90,
+        "A": 75,
+        "C": 85
+      },
+      "grade": "值得关注",
+      "score_reason": "R: 高度契合 Java 和 Spring 生态；I: 涉及安全漏洞修复与主流开发工具升级；T: 发布时间为 2026 年 12 月 9 日，时效性强；A: 带来了针对 AI Agent 的功能扩展与逻辑结构视图改进；C: 来源于 Spring 官方博客，内容可核验。",
+      "dedupe_key": "Spring Tools 5.5.0 released",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "PARTIAL_TEXT",
+      "event_overview": "Spring 团队发布了 Spring Tools 5.5.0，支持 Visual Studio Code、Claude Code、Cursor、Eclipse 和 Theia 等开发环境。该版本带来了逻辑结构视图改进、增强的 Agent 支持、性能优化以及 Eclipse 发行版的更新，同时修复了一个远程代码执行漏洞 CVE-2026-123885。",
+      "technical_interpretation": [
+        "工具层面对 AI Agent 进行了深度增强，不仅针对 Claude Code 插件提供了大量新功能与改进，还推出了适配 Codex、Copilot CLI 和 OpenCode 的变体，反映出 Spring 开发工具对智能编程辅助生态的演进。",
+        "修复了 live information startup mode 相关的远程代码执行漏洞 CVE-2026-123885，提示开发团队在升级底层开发工具时需要关注启动模式的安全风险。"
+      ],
+      "impact_analysis": [
+        "使用 Spring Tools 的开发者能够获得更强的 AI Agent 辅助开发能力以及性能与内存占用的改进。",
+        "修复远程代码执行安全漏洞可降低开发环境或启动模式带来的潜在安全威胁。"
+      ],
+      "stack_correlation": [
+        "与 Spring 技术栈和 Java 开发者日常使用的 IDE 工具集（Eclipse、VS Code 等）紧密相关。"
+      ],
+      "follow_up_observations": [
+        "关注 2027 年 3 月中旬 Spring Tools 5.6.0 的发布进展。",
+        "关注 CVE-2026-123885 漏洞修复的具体补丁细节与 Spring Tools 对应版本的升级验证。"
+      ],
+      "tech_tags": [
+        "Spring",
+        "Agent"
+      ],
+      "description": "",
+      "pub_dt": "2026-12-09T00:00:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.1319,
+          "level": "NONE",
+          "reason": "below_threshold(0.1319)",
+          "new_facts": [],
+          "facts_sim": 0.0764,
+          "title_sim": 0.25
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    }
+  ],
+  "meta": {
+    "run_date": "2026-12-11",
+    "total_collected": 118,
+    "total_researched": 10,
+    "total_selected": 6,
+    "distribution": {
+      "AI": 2,
+      "FinTech": 1,
+      "Java": 3,
+      "Industry": 0
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 21,
+      "PARTIAL_TEXT": 4,
+      "ABSTRACT_ONLY": 1,
+      "TITLE_ONLY": 4,
+      "INACCESSIBLE": 6
+    },
+    "source_type_counts": {
+      "github": 2,
+      "spring": 2,
+      "cncf": 1,
+      "regulator": 1
+    },
+    "cross_verified": 0,
+    "excluded_reasons": {
+      "stock_rating_noise": 4,
+      "status_INACCESSIBLE": 6,
+      "status_ABSTRACT_ONLY": 1,
+      "status_TITLE_ONLY": 4,
+      "analysis_failed": 2,
+      "score_below_70": 2,
+      "event_duplicate": 2
+    },
+    "merged_duplicates": [],
+    "event_decisions": [
+      {
+        "title": "OpenAI Agents SDK v1.0.0-alpha.6",
+        "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+        "status": "DUPLICATE",
+        "event_id": "EV-812f435061d0307f",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+        "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+        "status": "DUPLICATE",
+        "event_id": "EV-050d162fd468b093",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "1.25.0 and 1.25.0-beta35",
+        "link": "https://github.com/langchain4j/langchain4j/releases/tag/1.25.0",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Managed Certificates with Spring Vault",
+        "link": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule",
+        "link": "https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+        "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Spring Tools 5.5.0 released",
+        "link": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      }
+    ],
+    "event_sync": {
+      "archives": 22,
+      "items": 109,
+      "created": 0,
+      "updated": 109,
+      "skipped_unposted": 6
+    },
+    "cross_day_window_days": 7,
+    "cross_day_published_window_days": 30
+  },
+  "synthesis": {
+    "highlights": [
+      "LangChain4j 发布 1.25.0 版本并变更了流式与异步调用的异常处理契约，同时部分向量存储在带过滤器的查询中会抛出 UnsupportedFeatureException 异常。",
+      "Spring 官方博客介绍了利用 Spring Vault 和 Spring Cloud Vault 实现托管证书与动态无感轮换的方案。",
+      "Spring Tools 5.5.0 正式发布并修复了代号为 CVE-2026-123885 的远程代码执行漏洞。"
+    ],
+    "domain_summaries": {
+      "AI": "LangChain4j 1.25.0 增强了 AI Services、Agentic 模式及 MCP 协议集成；OpenAI Agents SDK v1.0.0-alpha.5 引入了 Pydantic 模型验证和沙箱环境变量继承控制；CNCF 公布了 KubeCon Europe 2027 日程，重点涵盖自主 AI 系统及模型服务基础设施轨道。",
+      "FinTech": "欧洲央行官员 Frank Elderson 指出 AI 普及重塑银行业竞争格局并放大运营冲击，欧洲央行计划在 2027 年针对数据中心信贷进行专项深度调研和现场检查。",
+      "Java": "LangChain4j 发布 1.25.0 版本；Spring 团队介绍了通过 Spring Vault 与 Spring Cloud Vault 实现托管证书自动轮换方案；Spring Tools 5.5.0 发布并修复了远程代码执行漏洞 CVE-2026-123885。",
+      "Industry": "今日暂无值得重点关注的新进展"
+    },
+    "insights": [
+      {
+        "title": "Java 生态异步框架流式错误契约演进",
+        "fact": "LangChain4j 1.25.0 将流式和异步调用的错误处理机制调整为通过 onError 回调或返回的 Future 报告错误。",
+        "trend": "Java 异步与流式编程框架的错误处理正加速向非阻塞式回调与响应式契约靠拢。",
+        "impact": "现有依赖外层 try/catch 捕获流式异常的代码将失效，升级时必须对异常处理逻辑进行改造。",
+        "implication": "研发团队在升级类似框架时需建立标准化的异步错误回调及熔断测试验证流程。",
+        "confidence": "高",
+        "evidence_titles": [
+          "1.25.0 and 1.25.0-beta35"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "云原生微服务短期证书自动化生命周期管理",
+        "fact": "Spring 官方介绍了通过 Spring Vault 和 Spring Cloud Vault 的 SslBundleRegistry 自动请求、管理和轮换托管证书的方案。",
+        "trend": "微服务架构中的 SSL/TLS 证书管理正从传统手工 PEM 转换和 keytool 操作向配置驱动的自动化轮换演进。",
+        "impact": "显著降低了企业在微服务体系中实施短期证书和双向 mTLS 身份验证的工程复杂度。",
+        "implication": "企业级 Java 平台可引入基于 Vault 的托管证书方案替代传统静态证书管理以提升安全性。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Managed Certificates with Spring Vault"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "LangChain4j 1.25.x 社区反馈",
+        "focus": "关注流式异常处理改造后的稳定性以及向量存储过滤异常的实际适配情况",
+        "reason": "评估重大变更对生产环境 AI 服务稳定性的实际影响",
+        "priority": "高"
+      },
+      {
+        "item": "Spring Vault / Spring Cloud Vault 长期支持版本",
+        "focus": "跟踪动态 SSL 捆绑包在嵌入式容器生产环境中的连接池与凭据热加载表现",
+        "reason": "验证托管证书方案在复杂企业内部网络及 mTLS 场景下的可靠性",
+        "priority": "中"
+      }
+    ],
+    "notes": "今日入选情报覆盖了 Java AI 生态更新、安全漏洞修复、微服务证书管理以及欧洲央行金融科技监管动态，证据充分，研判可靠。",
+    "ok": true
+  },
+  "gate_errors": []
+}
