@@ -1,0 +1,573 @@
+{
+  "tic_id": "TIC-D-20261212",
+  "run_date": "2026-12-12",
+  "tag": "#技术情报/2026/12/12",
+  "revision": null,
+  "selected": [
+    {
+      "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+      "link": "https://www.infoq.com/news/2026/12/quarkus-4-0/",
+      "source": "InfoQ Java",
+      "source_kind": "infoq",
+      "published_time": "2026-12-11T16:09:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文介绍了 Quarkus 4.0 版本的发布，涵盖 Java 21 基线、Vert.x 5、Hibernate ORM 8 和 Quarkus Data 等 Java 生态核心技术的重大升级。",
+      "event_summary": "Quarkus 团队发布了 Quarkus 4.0 版本，将最低 Java 版本提升至 Java 21，并将网络层迁移至 Eclipse Vert.x 5 和 Netty 4.2。该版本同时引入了 Quarkus Data 扩展、HTTP/3 支持、Dev UI 观察面板以及对 Jackson 3、CDI 5.0 和 Hibernate ORM 8 的升级。",
+      "core_facts": [
+        "Quarkus 4.0 将最低 Java 版本提升至 21，并将推荐版本设为 25。",
+        "网络层迁移到了 Eclipse Vert.x 5 和 Netty 4.2，且 gRPC 扩展现在基于 Vert.x gRPC 栈。",
+        "Quarkus 4.0 引入了 Quarkus Data 扩展，该扩展结合了 Panache 的简洁性与 Jakarta Data 仓库和类型安全查询。",
+        "阻塞式 REST 端点现在可以通过单个构建时属性运行在虚拟线程上，而无需在每个端点上标注 @RunOnVirtualThread。"
+      ],
+      "fact_quotes": [
+        "The Quarkus team has released Quarkus 4.0, which raises the minimum Java version to 21, moves the networking layer to Eclipse Vert.x 5 and Netty 4.2 , and upgrades to Jackson 3 , CDI 5.0 , and Hibernate ORM 8 .",
+        "It is important to note that the gRPC extension is now based on the Vert.x gRPC stack.",
+        "Beyond the upgrades, Quarkus 4.0 introduces Quarkus Data, an extension that aims to combine the simplicity of Panache with Jakarta Data repositories and type-safe queries.",
+        "Blocking REST endpoints can now run on virtual threads without annotating each of them with @RunOnVirtualThread , through a single build-time property :"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "Quarkus 4.0 将 Java 基线提升至 21，以对齐 Jakarta EE 12 平台基线，避免了生命周期中期的重大版本跳跃。",
+        "网络层采用 Vert.x 5 移除了回调并全面转向 Future，直接调用底层 API 的代码可能需要进行重构适配。",
+        "引入 Quarkus Data 和 Hibernate ORM 8.0.0.CR2，旨在提供编译期查询验证与类型安全的仓储接口，但文档目前将其标记为实验性且不能与经典 Panache 混用。"
+      ],
+      "impact": [
+        "对采用 Quarkus 的企业和开发者而言，升级至 4.0 需要应对 Java 21 基线、Jackson 3 包名变更以及 Vert.x API 调整带来的破坏性变更。",
+        "通过构建时配置启用虚拟线程来运行阻塞式 REST 端点，有助于简化高并发吞吐场景下的异步编程模型。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "关注 Quarkus 3.40 LTS 版本直至 2027 年 9 月底的维护支持情况。",
+        "观察 Quarkus Data 在后续版本中脱离实验性阶段的进展及 Jakarta Data 1.1 的最终敲定。"
+      ],
+      "score": 88.0,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 95,
+        "A": 90,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R(85)：属于主流 Java 框架重大版本升级；I(80)：对 Java 云原生生态和高性能底座有实质影响；T(95)：发布于 2026 年 12 月，为近期重要资讯；A(90)：包含 Java 21 基线、Vert.x 5、虚拟线程构建时属性及 Quarkus Data 等先进技术；C(95)：源自 InfoQ 官方发布的详细新闻稿及核心团队公告，信息高度可信。",
+      "dedupe_key": "Quarkus 4.0 release with Vert.x 5 and Quarkus Data",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Quarkus 团队发布了 Quarkus 4.0 版本，将最低 Java 版本提升至 Java 21，并将网络层迁移至 Eclipse Vert.x 5 和 Netty 4.2。该版本同时引入了 Quarkus Data 扩展、HTTP/3 支持、Dev UI 观察面板以及对 Jackson 3、CDI 5.0 和 Hibernate ORM 8 的升级。",
+      "technical_interpretation": [
+        "Quarkus 4.0 将 Java 基线提升至 21，以对齐 Jakarta EE 12 平台基线，避免了生命周期中期的重大版本跳跃。",
+        "网络层采用 Vert.x 5 移除了回调并全面转向 Future，直接调用底层 API 的代码可能需要进行重构适配。",
+        "引入 Quarkus Data 和 Hibernate ORM 8.0.0.CR2，旨在提供编译期查询验证与类型安全的仓储接口，但文档目前将其标记为实验性且不能与经典 Panache 混用。"
+      ],
+      "impact_analysis": [
+        "对采用 Quarkus 的企业和开发者而言，升级至 4.0 需要应对 Java 21 基线、Jackson 3 包名变更以及 Vert.x API 调整带来的破坏性变更。",
+        "通过构建时配置启用虚拟线程来运行阻塞式 REST 端点，有助于简化高并发吞吐场景下的异步编程模型。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "关注 Quarkus 3.40 LTS 版本直至 2027 年 9 月底的维护支持情况。",
+        "观察 Quarkus Data 在后续版本中脱离实验性阶段的进展及 Jakarta Data 1.1 的最终敲定。"
+      ],
+      "tech_tags": [
+        "Java",
+        "Quarkus"
+      ],
+      "description": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI. By Diogo Carleto",
+      "pub_dt": "2026-12-11T16:09:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0859,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
+      "link": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
+      "source": "CNCF Blog",
+      "source_kind": "cncf",
+      "published_time": "2026-12-10T00:30:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Industry",
+      "domain_reason": "文章探讨云原生可观测性管道中的零信任遥测技术与AI驱动的投毒攻击防护，属于企业级架构安全与基础设施领域。",
+      "event_summary": "Chad M. Crowell与Diana Todea在KubeCon + CloudNativeCon North America 2026上探讨了可观测性管道中隐式信任上游输入所带来的风险。文章指出了尾部采样注入、Prometheus联邦传播和查询驱动过滤等三种典型攻击路径，并提出了应用零信任原则保护遥测管道的框架与开源参考资源。",
+      "core_facts": [
+        "在KubeCon + CloudNativeCon North America 2026会议上，Chad M. Crowell与Diana Todea探讨了可观测性管道完整性这一常被忽视的云原生安全方面。",
+        "攻击者可以通过合法收集机制传输被操纵的遥测数据，跨越受信任的基础设施边界，影响操作员和自动化系统感知到的实际情况。",
+        "文章指出了三种攻击路径：尾部采样注入、Prometheus联邦传播以及查询驱动的外泄，并公布了包含Kubernetes安全清单和零信任遥测威胁模型模板在内的参考资源。"
+      ],
+      "fact_quotes": [
+        "At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, we explored an often-overlooked aspect of cloud native security: the integrity of our observability pipelines.",
+        "Manipulated telemetry can travel through legitimate collection mechanisms, cross trusted infrastructure boundaries, and ultimately influence what operators and automated systems perceive as reality.",
+        "During our talk, we explored three attack paths that a common pattern: implicit trust in upstream inputs."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "分析了可观测性管道面临的尾部采样注入风险：如果遥测在采样决策前被篡改，关键的错误和延迟轨迹可能被错误分类丢弃，导致事件证据丢失。",
+        "剖析了Prometheus联邦机制在多实例收集指标时的信任传播隐患，妥协的抓取目标可能通过互联系统污染仪表板和自动化警报决策。",
+        "指出了AI代理与自动化运维在消费可观测性数据时的安全盲区，未经验证的查询返回内容可能被注入攻击并直接影响自动化根因分析和修复流程。"
+      ],
+      "impact": [
+        "推动行业重新审视将遥测系统作为完全信任组件的传统假设，促使安全架构师将零信任原则延伸至指标、日志、追踪组成的遥测控制平面。",
+        "为云原生环境下的可观测性安全建设提供了实践参考指南与威胁模型模板，有助于降低AI代理因采用被污染遥测而做出错误决策的风险。"
+      ],
+      "stack_relations": [
+        "OpenTelemetry作为Java应用生态与微服务链路追踪的核心组件，其接收器、处理器及采样的安全性在本文中被纳入零信任加固框架。"
+      ],
+      "follow_ups": [
+        "关注Zero-Trust Telemetry GitHub仓库中后续发布的Kubernetes安全清单与Hubble网络验证脚本的具体演进。",
+        "观察OpenTelemetry和Prometheus在未来版本中针对端到端遥测验证和显式信任边界建立的原生支持进展。"
+      ],
+      "score": 86.2,
+      "breakdown": {
+        "R": 80,
+        "I": 85,
+        "T": 90,
+        "A": 85,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R（80）：紧密对应微服务架构与云原生可观测性体系；I（85）：聚焦AI时代下可观测性被作为攻击向量的新安全范式，对企业架构有高指导意义；T（90）：基于2026年12月最新KubeCon会议分享及博客；A（85）：系统性总结了遥测管道的三大攻击路径及零信任防护；C（95）：来源于CNCF官方博客，演讲者身份明确且内容有详细的架构和开源代码支撑。",
+      "dedupe_key": "zero-trust-telemetry-observability-pipeline-poisoning-attacks",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Chad M. Crowell与Diana Todea在KubeCon + CloudNativeCon North America 2026上探讨了可观测性管道中隐式信任上游输入所带来的风险。文章指出了尾部采样注入、Prometheus联邦传播和查询驱动过滤等三种典型攻击路径，并提出了应用零信任原则保护遥测管道的框架与开源参考资源。",
+      "technical_interpretation": [
+        "分析了可观测性管道面临的尾部采样注入风险：如果遥测在采样决策前被篡改，关键的错误和延迟轨迹可能被错误分类丢弃，导致事件证据丢失。",
+        "剖析了Prometheus联邦机制在多实例收集指标时的信任传播隐患，妥协的抓取目标可能通过互联系统污染仪表板和自动化警报决策。",
+        "指出了AI代理与自动化运维在消费可观测性数据时的安全盲区，未经验证的查询返回内容可能被注入攻击并直接影响自动化根因分析和修复流程。"
+      ],
+      "impact_analysis": [
+        "推动行业重新审视将遥测系统作为完全信任组件的传统假设，促使安全架构师将零信任原则延伸至指标、日志、追踪组成的遥测控制平面。",
+        "为云原生环境下的可观测性安全建设提供了实践参考指南与威胁模型模板，有助于降低AI代理因采用被污染遥测而做出错误决策的风险。"
+      ],
+      "stack_correlation": [
+        "OpenTelemetry作为Java应用生态与微服务链路追踪的核心组件，其接收器、处理器及采样的安全性在本文中被纳入零信任加固框架。"
+      ],
+      "follow_up_observations": [
+        "关注Zero-Trust Telemetry GitHub仓库中后续发布的Kubernetes安全清单与Hubble网络验证脚本的具体演进。",
+        "观察OpenTelemetry和Prometheus在未来版本中针对端到端遥测验证和显式信任边界建立的原生支持进展。"
+      ],
+      "tech_tags": [
+        "K8s"
+      ],
+      "description": "At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, we explored an often-overlooked aspect of cloud native security: the integrity of our observability pipelines. Photo 1: Chad M. Crowell and Diana Todea presenting at...",
+      "pub_dt": "2026-12-10T00:30:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.0846,
+          "level": "NONE",
+          "reason": "below_threshold(0.0846)",
+          "new_facts": [],
+          "facts_sim": 0.0948,
+          "title_sim": 0.0088
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Quarkus 4.0.2",
+      "link": "https://github.com/quarkusio/quarkus/releases/tag/4.0.2",
+      "source": "Quarkus Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-09T21:01:23Z",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文为 Quarkus 4.0.2 版本发布公告，详细列出了多个针对 Java 框架、Hibernate、Vert.x、Reactive Messaging 及 GraalVM 原生镜像等核心组件的修复与升级，属于 Java 技术生态。字符中不能出现井号标签，故不加标签直接阐述。",
+      "event_summary": "Quarkus 发布了 4.0.2 版本，包含完整的更新日志。此版本修复了多项与 GraalVM、Vert.x、Hibernate、OpenTelemetry、REST Client 以及 Agroal Dev UI 等相关的漏洞和无限循环问题，并对相关组件和依赖进行了升级。",
+      "core_facts": [
+        "Quarkus 4.0.2 版本发布，修复了 Native 模式下投影类型未注册用于反射的问题，以及多项关于无限循环和死锁的缺陷。",
+        "修复了在 HTTP/2 结合 @RunOnVirtualThread 场景下，当客户端在写入中期重置流时，VertxOutputStream 的 ReentrantLock 与连接监视器之间的死锁问题。",
+        "升级了多项依赖组件，包括将 Hibernate Search 升级至 9.0.0.CR1，将 postgresql-jdbc 升级至 42.7.15，将 Stork 升级至最新版本 3.0.4。"
+      ],
+      "fact_quotes": [
+        "quarkusio/quarkus released 4.0.2 (tag 4.0.2)",
+        "HTTP/2 + @RunOnVirtualThread: deadlock between VertxOutputStream's ReentrantLock and the connection monitor when a client resets a stream mid-write",
+        "Upgrade Hibernate Search to 9.0.0.CR1 and update search backends"
+      ],
+      "quote_support_ratio": 0.667,
+      "tech_analysis": [
+        "版本更新重点解决了高并发与虚拟线程（Virtual Thread）环境下的死锁问题，提升了 Quarkus 在现代 Java 运行时上的稳定性。",
+        "针对 Native 镜像构建和树摇（Tree-shaking）机制进行了多项缺陷修复，确保反射注册和多发行版类在打包为原生应用时不会丢失必要引用。",
+        "改进了对 OpenTelemetry 指标导出、Vert.x 事件循环默认启动数量、以及 PostgreSQL 驱动在原生镜像中的 XML 解析器保护等底层机制的实现。"
+      ],
+      "impact": [
+        "使用 Quarkus 4.x 开发的云原生微服务应用在升级到 4.0.2 后，可以有效规避虚拟线程并发写入时的死锁和原生镜像构建异常。",
+        "相关数据库驱动和 ORM 框架的升级有助于提升企业级应用在大数据量和复杂查询场景下的数据一致性与安全性。"
+      ],
+      "stack_relations": [
+        "虽然用户体系中侧重 Spring 体系，但 Quarkus 作为主流的云原生 Java 框架，其在虚拟线程调度、反应式消息传递和原生镜像优化方面的工程实践可作为架构演进的重要参考。"
+      ],
+      "follow_ups": [
+        "观察 Quarkus 后续版本在生产环境中对虚拟线程与 HTTP/2 组合场景的长期运行稳定性表现。",
+        "关注后续版本在 Hibernate 升级和原生镜像构建工具链（如 GraalVM 24 适配）方面的演进趋势。"
+      ],
+      "score": 74.8,
+      "breakdown": {
+        "R": 60,
+        "I": 65,
+        "T": 90,
+        "A": 75,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R(60): 属于 Java 生态但非用户核心的 Spring 体系；I(65): 对使用 Quarkus 的系统有实质修复作用；T(90): 发布时间为 2026 年 12 月，属于最新版本情报；A(75): 包含虚拟线程死锁修复和原生镜像优化，有较高的技术实践价值；C(95): 来源于官方 GitHub Releases，可信度高。",
+      "dedupe_key": "quarkus 4.0.2 release",
+      "cross_verified_publishers": 8,
+      "cross_publishers": [
+        "新浪财经_金融信息服务商",
+        "超能网",
+        "腾讯云",
+        "驱动之家",
+        "bernama"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Quarkus 发布了 4.0.2 版本，包含完整的更新日志。此版本修复了多项与 GraalVM、Vert.x、Hibernate、OpenTelemetry、REST Client 以及 Agroal Dev UI 等相关的漏洞和无限循环问题，并对相关组件和依赖进行了升级。",
+      "technical_interpretation": [
+        "版本更新重点解决了高并发与虚拟线程（Virtual Thread）环境下的死锁问题，提升了 Quarkus 在现代 Java 运行时上的稳定性。",
+        "针对 Native 镜像构建和树摇（Tree-shaking）机制进行了多项缺陷修复，确保反射注册和多发行版类在打包为原生应用时不会丢失必要引用。",
+        "改进了对 OpenTelemetry 指标导出、Vert.x 事件循环默认启动数量、以及 PostgreSQL 驱动在原生镜像中的 XML 解析器保护等底层机制的实现。"
+      ],
+      "impact_analysis": [
+        "使用 Quarkus 4.x 开发的云原生微服务应用在升级到 4.0.2 后，可以有效规避虚拟线程并发写入时的死锁和原生镜像构建异常。",
+        "相关数据库驱动和 ORM 框架的升级有助于提升企业级应用在大数据量和复杂查询场景下的数据一致性与安全性。"
+      ],
+      "stack_correlation": [
+        "虽然用户体系中侧重 Spring 体系，但 Quarkus 作为主流的云原生 Java 框架，其在虚拟线程调度、反应式消息传递和原生镜像优化方面的工程实践可作为架构演进的重要参考。"
+      ],
+      "follow_up_observations": [
+        "观察 Quarkus 后续版本在生产环境中对虚拟线程与 HTTP/2 组合场景的长期运行稳定性表现。",
+        "关注后续版本在 Hibernate 升级和原生镜像构建工具链（如 GraalVM 24 适配）方面的演进趋势。"
+      ],
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "Quarkus"
+      ],
+      "description": "Complete changelog #41937 - Update instructions for importing call tree reports generated by GraalVM for JDK 24 into Neo4J #45238 - Update with \"quarkus\" fails with gradle configured subprojects #53618 - Unify and rework the Vertx{Input,Output}Stream code #57244 - Native: projection types returned by @HQL / @Find / Jakarta Data @Query methods are not registered for reflection #57311 - AutoAddScopeBuildItem.Builder.implementsInterface() infinite loop when superclass not in index (regression of #12102 ) #57432 - Prevent infinite loop when an inherited superclass is missing #57658 - REST Client: skip the UTF-8 BOM in the SSE parser #57911 - HTTP/2 + @RunOnVirtualThread : deadlock between VertxOutputStream's ReentrantLock and the connection monitor when a client resets a stream mid-write #57952 - OpenTelemetry metrics stop being exported after the collector answers UNIMPLEMENTED #58033 - Fixes for Vertx{In,Out} stream bridges #58172 - Syslog handler fails at startup on Windows when app-name isn't set #58173 - Use a valid default syslog app name on Windows #58441 - Qute: value used as a message bundle argument loses its other members in native mode (\"Property not found\") #58460 - Bump smallrye-reactive-messaging.version from 5.0.0-RC2 to 5.0.0 #58478 - Record library-dir and output-directory in quarkus-artifact.properties relative to the output directory #58486 - Agroal Dev UI: the import.sql export fails on H2 and Save does not save the script #58487 - Agroal Dev UI: \"import.sql\" export button now that data.sql is the default #58504 - Config doc: Duration note is omitted when the only Duration properties are deprecated #58509 - Fix import.sql export and Save in the Agroal Dev UI #58518 - Jar tree-shaking removes classes referenced only from the base version of a multi-release class #58571 - REST Client: ClientJaxbMessageBodyReader returns null for non-empty chunked response (client-side counterpart of #43186 ) #58574 - Fix null entity for chunked body in ClientJaxbMessageBodyReader #58606 - Unreliable test: SpringSchedulerTest #58624 - MongoDB with Panache starts before Flyway MongoDB migrations #58626 - Find the root project of an included build the application depends on #58667 - Hibernate Search ORM guide contains invalid examples and an ineffective deactivation property #58668 - Correct Hibernate Search ORM examples and configuration guidance #58677 - The Netty substitution recomputes the jctools long array shift from Object[] #58678 - Recompute the jctools long array shift from long[] in native images #58731 - Reactive client fails with NoSuchMethodException in Quarkus 4 #58744 - Upgrade Hibernate Search to 9.0.0.CR1 and update search backends #58745 - Fix NPE in requestReset() when HTTP/2 or HTTP/3 stream is reset #58746 - TLS Registry rejects passwordless truststores configured via trust-store.other #58760 - Document native JAR resource lookup #58762 - Allow passwordless PKCS12 and Others trust stores in the TLS registry #58765 - Native builds with future defaults fail when zstd-jni is absent #58766 - Avoid linking Zstd's native loader when zstd-jni is absent #58767 - quarkus:dependency-sbom emits the application’s bom-ref twice in CycloneDX output #58770 - Check for ztd presence without initializing it if present #58782 - Replace the stale import.sql wording in the Agroal Dev UI export #58783 - Fix reading REST text/plain entities into primitives in native mode #58784 - Update devmode security considerations section with a note about 0.0.0.0 #58787 - Quarkus 4.0.1: RecordRepository.findById throws EntityNotFoundException for missing IDs #58789 - Oracle: in-flight transaction is committed instead of rolled back on shutdown (Quarkus 4.0.1) #58792 - Channels that use the smallrye-in-memory connector fail with \"unknown connector\" since SmallRye Reactive Messaging 5.0 #58793 - Find connector interfaces on superclasses when discovering connectors #58794 - Quarkus Data: stateless findById returns null when not found #58795 - Wait for the Spring scheduler to fire in testCount #58796 - Upgrade postgresql-jdbc to 42.7.15 #58799 - Tree-shake: an option to keep specific classes as roots #58801 - Update JReleaser descriptors for quarkus-cli to Java 21 #58803 - Publish the CLI with JReleaser 1.27.0 and immutable GitHub releases #58804 - StepUp authentication challenge is not returned when bearer access tokens are expected to be decrypted #58806 - Restore filtering of Hibernate ORM bootstrap logs #58808 - Various improvements to the CLI launcher #58810 - Micrometer: http.server.active.connections , http.server.connections and http.server.bytes.* stay at 0 since Vert.x 5 (values moved to tcp.* meters) #58815 - Keep the routing context when a bearer access token is decrypted #58817 - Document Hibernate Accessor in a standalone guide #58818 - Enable Hibernate Search for programmatic mappings #58820 - registerClients waits forever when a client registration is rejected #58821 - Fail registerClients when a client registration is rejected #58829 - Remove the Vert.x 4.1 \"You have disabled TCCL checks\" log suppression #58831 - Correct the Vert.x blocked thread checker logger names in VertxCoreProcessor #58852 - Ban com.sun.activation:javax.activation and exclude it from shrinkwrap-depchain #58853 - Qute: line numbers are wrong after a tag that spans several lines #58855 - Do not add metadata.component to the components array #58857 - Redis Client: wait for subscription to be registered before publishing in PubSubTest #58859 - Qute: fix line numbers after tags that span several lines #58860 - Upgrade Stork to latest 3.0.4 #58862 - Native images disable the XML parser protections of the PostgreSQL JDBC driver #58863 - Restore the pgjdbc XML factory features in native images #58866 - Native Liquibase changelog parsing can race on an inherited Scope's MDC cleanup list #58875 - OTLP gRPC metric export stops permanently when the response ends before its handlers are registered #58877 - Register the OTLP gRPC response handlers before ending the request #58878 - Start one Vert.x event loop by default when only one CPU is available #58879 - Two Vert.x event loops are started by default when only one CPU is available #58880 - Hibernate Reactive log filters no longer hide the version line #58895 - Make MongoDB with Panache wait for schema readiness #58896 - Correct Hibernate ORM with Panache guide examples #58897 - Correct Hibernate ORM with Panache examples and projection guidance #58911 - Deprecate the Redpanda Kafka Dev Services provider #58913 - Parse Liquibase changelogs at build time in an isolated child Scope #58915 - Avoid reflection in MultipartMessageBodyWriter #58917 - Document whether Panache and Quarkus Data streams must be closed #58919 - Shut the main thread pool down after CDI bean destruction #58920 - Register return types of Hibernate query methods for reflection #58921 - Build chain cycle when Hibernate Search, Hibernate ORM, and Hibernate Validator are used together (regression from #58818 ) #58922 - Quarkus data reactive only does not register entities #58925 - REST Client ignores quarkus.proxy.non-proxy-hosts if it has more than one entry #58927 - Bump apicurio-registry.version from 3.3.5 to 3.3.6 #58928 - Bump io.quarkus:quarkus-platform-bom-maven-plugin from 0.0.135 to 0.0.138 #58931 - Bump com.fasterxml.jackson:jackson-bom from 2.21.8 to 2.21.9 #58932 - Bump tools.jackson:jackson-bom from 3.1.7 to 3.1.9 #58933 - Bump io.smallrye:smallrye-openssl from 0.2.3+tcnative-2.0.85.Final to 0.2.3+tcnative-2.0.86.Final #58934 - Qute: merge implicit value resolvers registered for the same class #58936 - Get rid of LatencyUtils #58938 - Nested WebSocket endpoint drops its enclosing path when that path ends with a slash #58939 - Keep the enclosing path when a nested WebSocket path ends with a slash #58941 - Decouple the ORM validation resolver from persistence unit bootstrap #58953 - Fix the Hibernate Reactive log filters #58958 - Fix the Vert.x blocked thread checker logger name #58961 - Remove the Vert.x 4.1 TCCL warning suppression #58964 - Quarkus REST ignores @Encoded placed on a resource method or class #58978 - Micrometer: HTTP/2 requests are tagged with the raw path instead of the path template #58979 - Fix the uri tag of HTTP server metrics for HTTP/2 requests #58985 - Update documentation to use 'Deployment' instead of 'DeploymentConfig' #58987 - Quarkus build ignores umask setting #58988 - REST Client: generated @BeanParam handling resolves types via TCCL on every call, breaking clients invoked from non-Quarkus threads in dev mode #58991 - Use 443 as default HTTPS port in StorkClientRequestFilter #58992 - Honor @Encoded on resource methods and classes in Quarkus REST #58993 - Fix TCCL related issues in REST Client #58995 - Quarkus Update - Update test and provided extensions #59005 - Downstream doc assembly fails on a tooltip that holds an escaped ] #59006 - Read tooltips to their closing bracket in the downstream doc assembly #59010 - Register Quarkus Data entities when only a reactive persistence unit exists #59011 - Respect the umask when making fast-jar files readable #59012 - Fix quarkus.proxy.non-proxy-hosts handling in REST Client #59013 - Only parse Liquibase changelogs once #59014 - REST client hangs when downloading multipart response with large file inside #59015 - Don't buffer multipart responses in memory in the REST Client #59017 - Update aesh extension to aesh 3.19.3 and aesh-readline 3.19.2 #59019 - Restore the Micrometer HTTP server connection meters with Vert.x 5 #59034 - Add null guard in DevResourcesConfigSource #59043 - Bump to Mutiny 3.3.2 and the Vert.x Mutiny bindings 4.1.2 #59048 - Update OpenTelemetry extension description and keywords #59059 - Include the Duration and MemorySize notes when only deprecated properties use them #59060 - Reduce native image size from Jackson number parsing #59061 - Do not pull gRPC Common reflection into OpenTelemetry-only apps #59067 - Forbid more undesirable service types #59072 - Quarkus 4 tooling can't create Java 17 projects for 3.x streams anymore #59073 - Determine the project Java version from the target platform minimum #59079 - Quarkus REST Client loses typed Vert.x ContextLocal values after a reactive HTTP call #59082 - Complete OTLP gRPC exports answered with UNIMPLEMENTED #59094 - Fix quarkus update for Gradle builds with subprojects #59095 - Quarkus REST truncates the request body when an HTTP/2 client sends an empty DATA frame #59112 - Gradle quarkusRun fails with NPE when quarkus.run.target is set #59113 - Fix NPE in quarkusRun when quarkus.run.target is set #59119 - @RegisterProvider ’s priority is ignored on REST clients. #59120 - Honour explicit priorities when ordering REST Client ResponseExceptionMappers #59129 - Propagate typed ContextLocal values into the REST Client duplicated context #59132 - Fix German translation for message headers #59146 - [4.0] Fix shutdown problems related to (among other things) ArC and Vert.x interplay #59150 - OpenShift build fails when the compiled Java version is unknown #59151 - X500PrincipalUtil.asX500Principal returns null for an X500Principal in native mode #59153 - Dockerfile base image check still accepts Java 17 images #59154 - Remove the JDK 8 property sun.nio.ch.maxUpdateArraySize from native builds #59159 - Use the Java 21 OpenShift image when the compiled Java version is unknown #59160 - Remove the X500PrincipalUtil native substitution #59163 - Require a Java 21 base image in Dockerfile builds #59164 - Remove the JDK 8 property sun.nio.ch.maxUpdateArraySize from native builds #59169 - Do not end the request body on an empty HTTP/2 or HTTP/3 DATA frame #59173 - Properly enforce root in FileSystemStaticHandler",
+      "pub_dt": "2026-12-09T21:01:23+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0865,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "1.19.8 and 1.19.8-beta29",
+      "link": "https://github.com/langchain4j/langchain4j/releases/tag/1.19.8",
+      "source": "LangChain4j Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-11T10:23:36Z",
+      "status": "PARTIAL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文涉及 LangChain4j 1.19.8 版本的发布及 Java 生态下向量存储与检索组件的更新。",
+      "event_summary": "LangChain4j 官方发布了 1.19.8 和 1.19.8-beta29 版本，主要针对 Azure AI Search、Azure Cosmos DB NoSQL、Oracle、Weaviate、Vespa 和 Couchbase 等存储的元数据过滤、MCP 模式大小限制以及 Weaviate 命名向量读取进行了修复与回移植，并引入了一项重大变更。",
+      "core_facts": [
+        "LangChain4j 项目发布了 1.19.8 和 1.19.8-beta29 版本，标签为 1.19.8。",
+        "针对 Azure AI Search、Azure Cosmos DB NoSQL 和 Oracle 存储，转义了元数据过滤器的键和值（已回移植到 1.19.x）。",
+        "对 WeaviateEmbeddingStore、VespaEmbeddingStore 和 CouchbaseEmbeddingStore 的 search 方法引入了重大变更，当请求包含过滤器时现在会抛出 UnsupportedFeatureException。",
+        "MCP 方面，限制了通过解析工具输入架构 ref 创建的架构大小。"
+      ],
+      "fact_quotes": [
+        "langchain4j/langchain4j released 1.19.8 and 1.19.8-beta29 (tag 1.19.8)",
+        "Escape metadata filter keys and values in the Azure AI Search, Azure Cosmos DB NoSQL and Oracle stores (backports to 1.19.x)",
+        "- search() on WeaviateEmbeddingStore, VespaEmbeddingStore and CouchbaseEmbeddingStore now throws UnsupportedFeatureException when the request has a filter (#7482).",
+        "MCP: limit the schema size created by resolving tool input schema $refs (backport to 1.19.x)"
+      ],
+      "quote_support_ratio": 0.75,
+      "tech_analysis": [
+        "在技术实现上，针对 Weaviate、Vespa 和 Couchbase 存储的 search 方法修正了静默忽略过滤器的行为，改为显式抛出 UnsupportedFeatureException，避免了过去返回未过滤结果的隐蔽问题。",
+        "修复了 Azure AI Search 在元数据过滤器中将数字作为数字进行比较的逻辑，并修复了包含空格或逗号的值的 isIn 方法。",
+        "MCP 模块通过限制工具输入架构 ref 解析产生的架构大小，有助于防止潜在的资源消耗过大问题。"
+      ],
+      "impact": [
+        "使用 Weaviate、Vespa 或 Couchbase 嵌入存储并且请求中包含过滤器的系统在升级到 1.19.8 后需要修改代码或更换支持元数据过滤的存储，否则会直接抛出异常。",
+        "增强了 Azure AI Search、Cosmos DB 以及 Oracle 在处理向量元数据过滤时的准确性和安全性。"
+      ],
+      "stack_relations": [
+        "与 Spring AI、Java Agent 以及 Agent 微服务技术体系中的向量数据库存储及检索组件直接相关。"
+      ],
+      "follow_ups": [
+        "关注 LangChain4j 后续版本在各个向量存储中对元数据过滤支持的演进情况。",
+        "观察生产环境中升级 1.19.8 后涉及 Weaviate、Vespa、Couchbase 的应用是否触发 UnsupportedFeatureException 异常。"
+      ],
+      "score": 70,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 90,
+        "A": 80,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R：直接关联 Java AI 生态的 LangChain4j 升级。I：包含影响多个向量存储的 Breaking Changes。T：发布时间为 2026 年 12 月 11 日的最新版本。A：修复了多项存储过滤和 MCP 架构限制问题。C：来源于 GitHub 官方 Release 页面，事实可信度极高。",
+      "dedupe_key": "langchain4j 1.19.8 release breaking changes storage filter",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "PARTIAL_TEXT",
+      "event_overview": "LangChain4j 官方发布了 1.19.8 和 1.19.8-beta29 版本，主要针对 Azure AI Search、Azure Cosmos DB NoSQL、Oracle、Weaviate、Vespa 和 Couchbase 等存储的元数据过滤、MCP 模式大小限制以及 Weaviate 命名向量读取进行了修复与回移植，并引入了一项重大变更。",
+      "technical_interpretation": [
+        "在技术实现上，针对 Weaviate、Vespa 和 Couchbase 存储的 search 方法修正了静默忽略过滤器的行为，改为显式抛出 UnsupportedFeatureException，避免了过去返回未过滤结果的隐蔽问题。",
+        "修复了 Azure AI Search 在元数据过滤器中将数字作为数字进行比较的逻辑，并修复了包含空格或逗号的值的 isIn 方法。",
+        "MCP 模块通过限制工具输入架构 ref 解析产生的架构大小，有助于防止潜在的资源消耗过大问题。"
+      ],
+      "impact_analysis": [
+        "使用 Weaviate、Vespa 或 Couchbase 嵌入存储并且请求中包含过滤器的系统在升级到 1.19.8 后需要修改代码或更换支持元数据过滤的存储，否则会直接抛出异常。",
+        "增强了 Azure AI Search、Cosmos DB 以及 Oracle 在处理向量元数据过滤时的准确性和安全性。"
+      ],
+      "stack_correlation": [
+        "与 Spring AI、Java Agent 以及 Agent 微服务技术体系中的向量数据库存储及检索组件直接相关。"
+      ],
+      "follow_up_observations": [
+        "关注 LangChain4j 后续版本在各个向量存储中对元数据过滤支持的演进情况。",
+        "观察生产环境中升级 1.19.8 后涉及 Weaviate、Vespa、Couchbase 的应用是否触发 UnsupportedFeatureException 异常。"
+      ],
+      "tech_tags": [
+        "MCP",
+        "LangChain4j"
+      ],
+      "description": "What's Changed Escape metadata filter keys and values in the Azure AI Search, Azure Cosmos DB NoSQL and Oracle stores (backports to 1.19.x) by @dliubarskyi in #7450 MCP: limit the schema size created by resolving tool input schema $ref s (backport to 1.19.x) by @dliubarskyi Weaviate, Vespa and Couchbase: fail search() with a filter instead of ignoring the filter (backport of #7482 to 1.19.x) by @dliubarskyi in #7495 Azure AI Search: compare numbers as numbers in metadata filters, and fix isIn for values with spaces or commas (backport of #7483 to 1.19.x) by @dliubarskyi in #7495 Weaviate: read the named vector that Weaviate 1.39+ creates (backport to 1.19.x) by @dliubarskyi in #7534 Breaking Changes search() on WeaviateEmbeddingStore , VespaEmbeddingStore and CouchbaseEmbeddingStore now throws UnsupportedFeatureException when the request has a filter ( #7482 ). These stores never supported metadata filters, and they ignored the filter without a warning, so you got unfiltered results. Migration: use an embedding store that supports filtering by metadata. Full Changelog : 1.19.7...1.19.8",
+      "pub_dt": "2026-12-11T10:23:36+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.1314,
+          "title_sim": 0.6667
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    }
+  ],
+  "meta": {
+    "run_date": "2026-12-12",
+    "total_collected": 124,
+    "total_researched": 12,
+    "total_selected": 4,
+    "distribution": {
+      "AI": 0,
+      "FinTech": 0,
+      "Java": 3,
+      "Industry": 1
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 23,
+      "PARTIAL_TEXT": 6,
+      "ABSTRACT_ONLY": 0,
+      "TITLE_ONLY": 2,
+      "INACCESSIBLE": 5
+    },
+    "source_type_counts": {
+      "infoq": 1,
+      "cncf": 1,
+      "github": 2
+    },
+    "cross_verified": 1,
+    "excluded_reasons": {
+      "stock_rating_noise": 5,
+      "status_INACCESSIBLE": 5,
+      "status_TITLE_ONLY": 2,
+      "score_below_70": 2,
+      "event_duplicate": 6
+    },
+    "merged_duplicates": [],
+    "event_decisions": [
+      {
+        "title": "1.25.0 and 1.25.0-beta35",
+        "link": "https://github.com/langchain4j/langchain4j/releases/tag/1.25.0",
+        "status": "DUPLICATE",
+        "event_id": "EV-e368deac12af7443",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Managed Certificates with Spring Vault",
+        "link": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+        "status": "DUPLICATE",
+        "event_id": "EV-ba4d522bb9a01d8a",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule",
+        "link": "https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/",
+        "status": "DUPLICATE",
+        "event_id": "EV-c1100e4068bd85d6",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+        "status": "DUPLICATE",
+        "event_id": "EV-66c00862bd594470",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "OpenAI Agents SDK v1.0.0-alpha.6",
+        "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+        "status": "DUPLICATE",
+        "event_id": "EV-812f435061d0307f",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+        "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+        "status": "DUPLICATE",
+        "event_id": "EV-050d162fd468b093",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+        "link": "https://www.infoq.com/news/2026/12/quarkus-4-0/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
+        "link": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Quarkus 4.0.2",
+        "link": "https://github.com/quarkusio/quarkus/releases/tag/4.0.2",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "1.19.8 and 1.19.8-beta29",
+        "link": "https://github.com/langchain4j/langchain4j/releases/tag/1.19.8",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      }
+    ],
+    "event_sync": {
+      "archives": 23,
+      "items": 115,
+      "created": 0,
+      "updated": 115,
+      "skipped_unposted": 6
+    },
+    "cross_day_window_days": 7,
+    "cross_day_published_window_days": 30
+  },
+  "synthesis": {
+    "highlights": [
+      "Quarkus 团队发布了 Quarkus 4.0 版本，将最低 Java 版本提升至 Java 21，并将网络层迁移至 Eclipse Vert.x 5 和 Netty 4.2。",
+      "LangChain4j 发布 1.19.8 版本，对 Weaviate、Vespa 和 Couchbase 嵌入存储的 search 方法引入了重大变更，当请求包含过滤器时会显式抛出 UnsupportedFeatureException。"
+    ],
+    "domain_summaries": {
+      "AI": "LangChain4j 1.19.8 版本修复了 Azure AI Search、Azure Cosmos DB NoSQL 和 Oracle 的元数据过滤器，并对 Weaviate、Vespa 和 Couchbase 存储的过滤搜索进行了行为修正，未支持过滤器的场景将显式抛出异常以防范静默错误。",
+      "FinTech": "今日暂无值得重点关注的新进展",
+      "Java": "Quarkus 发布 4.0 与 4.0.2 版本，完成了向 Java 21 基线、Eclipse Vert.x 5 和 Hibernate ORM 8 的迁移，并修复了虚拟线程并发写入时的死锁问题；LangChain4j 发布 1.19.8 修复了多项嵌入存储的元数据过滤缺陷。",
+      "Industry": "KubeCon + CloudNativeCon North America 2026 关注可观测性管道的零信任安全，指出了尾部采样注入、Prometheus 联邦传播等攻击路径对遥测完整性的风险。"
+    },
+    "insights": [
+      {
+        "title": "Java 21 与 Vert.x 5 推动云原生框架基线升级",
+        "fact": "根据 Quarkus 4.0 的发布记录，其将最低 Java 版本提升至 21，推荐使用 Java 25，并将网络层全面迁移至 Eclipse Vert.x 5 和 Netty 4.2。",
+        "trend": "云原生 Java 框架正在加速与最新的 Java LTS 及现代化异步网络栈对齐。",
+        "impact": "采用该框架的企业在升级时需要应对 Java 21 基线和底层 API 变更带来的重构与破坏性调整。",
+        "implication": "现有技术体系在规划长期支持版本升级时，应尽早评估并验证基础运行时与底层网络框架的兼容性。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "虚拟线程并发场景下的底层死锁防范",
+        "fact": "Quarkus 4.0.2 修复了在 HTTP/2 结合 @RunOnVirtualThread 场景下，客户端在写入中期重置流时 VertxOutputStream 的 ReentrantLock 与连接监视器之间的死锁问题。",
+        "trend": "随着虚拟线程在生产环境中的深度应用，同步原语与异步网络框架交互产生的并发缺陷成为维护重点。",
+        "impact": "高并发吞吐场景下因死锁导致的微服务不稳定性得以降低，保障了业务系统的运行连续性。",
+        "implication": "在将阻塞代码迁移至虚拟线程运行时，必须重点排查和测试并发网络读写路径中的锁竞争状况。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Quarkus 4.0.2"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "向量检索过滤机制由隐式忽略转为显式报错",
+        "fact": "LangChain4j 1.19.8 对 Weaviate、Vespa 和 Couchbase 嵌入存储的 search 方法引入重大变更，当请求包含过滤器时会直接抛出 UnsupportedFeatureException。",
+        "trend": "AI 代理及向量数据库集成工具正在收紧对底层存储能力的安全边界，杜绝静默失败的隐蔽风险。",
+        "impact": "使用上述存储且包含过滤器的系统在升级后必须调整代码或更换支持的后端，否则会引发异常。",
+        "implication": "在集成大模型检索增强应用时，应对底层向量数据库的元数据过滤能力进行显式断言，避免降级为全量搜索。",
+        "confidence": "高",
+        "evidence_titles": [
+          "1.19.8 and 1.19.8-beta29"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "Quarkus 4.x 系列版本",
+        "focus": "关注 Quarkus Data 的演进以及虚拟线程在生产环境中的长期稳定性表现",
+        "reason": "评估其技术栈从传统 Panache 向 Jakarta Data 与虚拟线程默认运行模式过渡的实际效果",
+        "priority": "中"
+      },
+      {
+        "item": "LangChain4j 1.19.x 及后续版本",
+        "focus": "跟踪各嵌入存储对元数据过滤支持的完善情况以及 MCP 模式的安全性修补",
+        "reason": "防范 AI 智能体在多后端对接时因功能不支持或架构大小超限导致的运行中断",
+        "priority": "中"
+      }
+    ],
+    "notes": "",
+    "ok": true
+  },
+  "gate_errors": []
+}
