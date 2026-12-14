@@ -1,0 +1,702 @@
+{
+  "tic_id": "TIC-D-20261215",
+  "run_date": "2026-12-15",
+  "tag": "#技术情报/2026/12/15",
+  "revision": null,
+  "selected": [
+    {
+      "title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+      "link": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1",
+      "source": "InfoQ 中文",
+      "source_kind": "infoq_cn",
+      "published_time": "2026-12-14T15:58:21+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "文章探讨了 AI 编程 Agent 对云计算时代架构、推理系统、安全治理以及软件交付效率的影响。",
+      "event_summary": "亚马逊云科技在 re:Invent 2026 上推出了围绕 Agent 时代的各项技术与产品，涵盖 Amazon Amplify、Kiro Crew、Project C2、Amazon Context、Amazon Continuum 以及 Trainium3SR 推理系统等。文章指出行业应从关注 Token 转向关注 Task，并利用混合 AI、纵深信任体系及底层基础设施协同设计来解决 Agent 带来的交付与安全挑战。",
+      "core_facts": [
+        "美国国家经济研究局（NBER）发布的工作论文显示，自主编程 Agent 使代码提交活动增加了 240%，项目数量增加了 80%，但实际软件发布数量仅增加了 30%。",
+        "亚马逊云科技开源了 Kiro Crew，这是一个持久化的开发工作空间，能让开发者同时调度一整支各司其职、拥有独立记忆与会话的 Agent 集群。",
+        "Project C2（Project Code Confidence）引入了神经-符号混合 AI，将大语言模型与 Lean 定理证明器等数学工具结合，寻找传统测试容易遗漏的软件缺陷。",
+        "Amazon Context 将企业数据的连接方式与关联关系绘制成活地图，使 BBVA 贷款风险评估 Agent 的回答正确率从 54% 提高到 89%，经过专家纠正后最高达到 97%。"
+      ],
+      "fact_quotes": [
+        "研究人员分析了超过 50 万名 GitHub 开发者的数据，发现自主编程 Agent 带来的代码提交活动累计增加了 240%，项目数量增加了 80%，实际软件发布数量却只增加了 30%。",
+        "所以在今年 8 月， 亚马逊云科技开源了 Kiro Crew ，这个持久化的开发工作空间，能让开发者同时调度一整支各司其职、拥有独立记忆与会话的 Agent 集群。",
+        "Project C2 引入 Lean 定理证明器等数学工具，让 AI 模型先阅读代码和相关文档，理解系统应该遵守什么规则，再通过形式化推理检查实际实现是否符合预期。",
+        "BBVA 引入 Amazon Context，将自己的业务规则和数据定义提供给 Agent 后，Agent 的回答正确率从 54% 提高到 89%；经过业务专家进一步纠正，测试准确率最高达到 97%。"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "Project C2 采用神经-符号混合 AI 架构，将大语言模型与 Lean 定理证明器等数学工具结合，通过形式化推理检查并发竞争条件和线程安全问题，规避了传统穷举测试的遗漏。局限在于需要建立明确的模型和假设范围，对复杂系统的规则定义要求较高。",
+        "Amazon Greenlight 将策略制定与执行分离，使模型参与规则起草但无法绕过外部策略检查，在 Bedrock AgentCore Gateway 或 Strands Box 外部拦截违规请求，从而构建无需信任 Agent 的执行边界。",
+        "Trainium3SR 推理系统采用软硬件协同设计，利用 SRAM 芯片的低延迟和高带宽优势加速解码（Decode）阶段，与承担预填充（Prefill）的 Trainium3 形成分工，解决大模型推理中的内存带宽瓶颈。"
+      ],
+      "impact": [
+        "推动云计算厂商从单纯的 Token 计费与推理加速，转向提供覆盖应用部署、共享记忆、合规审计及芯片协同的完整 Agent 工程治理能力。",
+        "改变企业级软件开发范式，促使架构师在多 Agent 并行时代重视底层虚拟化隔离（如 Nitro 形式化验证）以及安全纵深防御体系（Trust in Depth）。"
+      ],
+      "stack_relations": [
+        "企业级应用在引入 Java Agent 或多 Agent 协作时，可借鉴文章提到的 Amazon Greenlight 外部策略网关模式，在工具调用环节增加安全拦截与规则边界。",
+        "在构建企业共享上下文及业务规则时，可参考 Amazon Context 的图谱治理思路，解决分布式业务知识与领域模型的对齐问题。"
+      ],
+      "follow_ups": [
+        "观察 Amazon Context 及 Project C2 在企业级生产环境中的落地效果与性能指标。",
+        "跟踪 Trainium3SR 推理系统及 Ergo 模型在实际大规模并发 Agent 调用中的成本与吞吐量表现。"
+      ],
+      "score": 89.0,
+      "breakdown": {
+        "R": 85,
+        "I": 90,
+        "T": 95,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "重点情报",
+      "score_reason": "R：紧密贴合 AI Agent 时代的云计算、架构演进与治理体系。I：汇集了亚马逊 re:Invent 2026 的多项前沿技术发布，具有极高行业影响力。T：基于 2026 年 12 月发布的最新大会动态，时效性极强。A：深入探讨了神经-符号混合 AI、芯片与推理系统协同设计等先进技术。C：来源于 InfoQ 中文及亚马逊官方发布的数据和真实案例。",
+      "dedupe_key": "Think Tasks Not Tokens reInvent 2026 agent cloud computing",
+      "cross_verified_publishers": 2,
+      "cross_publishers": [
+        "InfoQ.cn",
+        "微博"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "亚马逊云科技在 re:Invent 2026 上推出了围绕 Agent 时代的各项技术与产品，涵盖 Amazon Amplify、Kiro Crew、Project C2、Amazon Context、Amazon Continuum 以及 Trainium3SR 推理系统等。文章指出行业应从关注 Token 转向关注 Task，并利用混合 AI、纵深信任体系及底层基础设施协同设计来解决 Agent 带来的交付与安全挑战。",
+      "technical_interpretation": [
+        "Project C2 采用神经-符号混合 AI 架构，将大语言模型与 Lean 定理证明器等数学工具结合，通过形式化推理检查并发竞争条件和线程安全问题，规避了传统穷举测试的遗漏。局限在于需要建立明确的模型和假设范围，对复杂系统的规则定义要求较高。",
+        "Amazon Greenlight 将策略制定与执行分离，使模型参与规则起草但无法绕过外部策略检查，在 Bedrock AgentCore Gateway 或 Strands Box 外部拦截违规请求，从而构建无需信任 Agent 的执行边界。",
+        "Trainium3SR 推理系统采用软硬件协同设计，利用 SRAM 芯片的低延迟和高带宽优势加速解码（Decode）阶段，与承担预填充（Prefill）的 Trainium3 形成分工，解决大模型推理中的内存带宽瓶颈。"
+      ],
+      "impact_analysis": [
+        "推动云计算厂商从单纯的 Token 计费与推理加速，转向提供覆盖应用部署、共享记忆、合规审计及芯片协同的完整 Agent 工程治理能力。",
+        "改变企业级软件开发范式，促使架构师在多 Agent 并行时代重视底层虚拟化隔离（如 Nitro 形式化验证）以及安全纵深防御体系（Trust in Depth）。"
+      ],
+      "stack_correlation": [
+        "企业级应用在引入 Java Agent 或多 Agent 协作时，可借鉴文章提到的 Amazon Greenlight 外部策略网关模式，在工具调用环节增加安全拦截与规则边界。",
+        "在构建企业共享上下文及业务规则时，可参考 Amazon Context 的图谱治理思路，解决分布式业务知识与领域模型的对齐问题。"
+      ],
+      "follow_up_observations": [
+        "观察 Amazon Context 及 Project C2 在企业级生产环境中的落地效果与性能指标。",
+        "跟踪 Trainium3SR 推理系统及 Ergo 模型在实际大规模并发 Agent 调用中的成本与吞吐量表现。"
+      ],
+      "tech_tags": [
+        "Agent"
+      ],
+      "description": "点击查看原文>",
+      "pub_dt": "2026-12-14T15:58:21+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.3208,
+          "level": "NONE",
+          "reason": "below_threshold(0.3208)",
+          "new_facts": [],
+          "facts_sim": 0.0952,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
+      "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/",
+      "source": "InfoQ Java",
+      "source_kind": "infoq",
+      "published_time": "2026-12-14T16:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文正文全面报道了 Java 生态圈近期（2026年12月）在 JDK、Jakarta EE、Spring、Hibernate、TornadoVM 及各类 Java 框架方面的最新发布与动态。",
+      "event_summary": "InfoQ 发布了 2026 年 12 月 7 日当周的 Java 技术动态汇总，涵盖 JDK 28/29 早期访问版本、Jakarta EE 12 核心配置文件发布延期、多个框架和工具（如 TornadoVM 8.3.0、Spring Tools 5.5.0、Azul Payara 7.7.0、ADK for Kotlin 2.0、Hibernate ORM 8.0.0 RC3、JBang 0.145.0、Yupiik BundleBee 2.0 及 Fusion 1.3.0）的最新发布或更新。",
+      "core_facts": [
+        "Jakarta EE 12 核心配置文件的发布日期已从 12 月更新为 2027 年 2 月 15 日，其 Web 配置文件和平台版本的计划发布日期分别为 2027 年 3 月 31 日和 5 月 15 日。",
+        "TornadoVM 团队推出了 TornadoVM AI Connector，这是一个免费的只读 MCP 服务器，可与 Claude、ChatGPT、Grok 及代码助手配合使用，并发布了包含 TensorFloat-32 计算模式支持的 TornadoVM 8.3.0。",
+        "Spring AI 团队推出了 Spring AI Agent，这是一种面向 Java 和 Kotlin 的类型安全代理基础效用工具，构建于 Spring AI 2.1.0 之上并支持 A2A 协议。",
+        "Google 发布了面向 Kotlin 和 Android 的生产级 AI 代理开发工具包 ADK for Kotlin 2.0，引入了用于分层多代理系统的基于图的工作流和扩展的模型生态系统。",
+        "Azul Payara 7.7.0 的 2026 年 12 月版本发布了社区版和企业版，修复了 CVE-2026-121002 路径遍历漏洞以及 HTTP/2 流泄漏等问题。"
+      ],
+      "fact_quotes": [
+        "As you probably are aware by now, Jakarta EE 12 Core Profile will not be released in December. The updated release date is set to February 15, 2027.",
+        "The TornadoVM team has introduced the TornadoVM AI Connector , a free, read-only MCP server that works with Claude, ChatGPT, Grok and coding agents such as Claude Code.",
+        "The Spring AI team has introduced their Spring AI Agent , a new type-safe agentic foundations utility for Java and Kotlin.",
+        "Less than three months since the release of version 1.0 , Google has released version 2.0 of the ADK for Kotlin , an agent development kit for building production-ready AI agents in Kotlin and Android.",
+        "The release of Azul Payara 7.7.0, the December 2026 edition, includes Community Edition 7.2026.12, Enterprise Edition 6.45.0 and Enterprise Edition 5.94.0."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "TornadoVM AI Connector 采用只读 MCP（Model Context Protocol）服务器架构，允许 AI 助手直接访问 TornadoVM 文档、API 参考和可运行示例，并通过真实 TornadoVM API 将 Java 代码移植到 GPU。",
+        "Spring AI Agent 基于 Spring AI 2.1.0 构建，利用类型安全图（type-safe graphs）进行代理编排，并支持 A2A（Agent-to-Agent）协议，标志着 Java 微服务正在向多智能体协作架构演进。",
+        "Azul Payara 7.7.0 修复了 REST 界面日志查看器中涉及的 CVE-2026-121002 路径遍历漏洞，该漏洞原本允许拥有管理员权限的攻击者读取服务器进程可访问的任意文件，对生产环境安全性至关重要。"
+      ],
+      "impact": [
+        "Jakarta EE 12 核心配置文件发布延期至 2027 年 2 月，同时 Eclipse Jersey 项目缺乏活跃度可能影响 GlassFish 作为大统筹实现的进展，企业在规划升级时需要调整时间表。",
+        "Hibernate ORM 8.0.0 RC3 引入了对带有 @DynamicInsert 和 @DynamicUpdate 注解实体的 SQL MERGE 支持，并修复了 OffsetDateTime 等时区类序列化丢值问题，提升了企业级数据持久层的稳定性和功能完备性。"
+      ],
+      "stack_relations": [
+        "Spring AI Agent 与当前技术体系中的 Spring Boot 3.x/4.x 生态以及 Agent 微服务建设高度相关，拓展了类型安全图与 A2A 协议的落地实践。",
+        "TornadoVM AI Connector 作为 MCP 服务器，与架构师关注的 MCP Registry 及工具集建设有直接的关联。"
+      ],
+      "follow_ups": [
+        "观察 2027 年 2 月 15 日 Jakarta EE 12 Core Profile 是否能够按期发布，以及 Eclipse Jersey 项目的活跃度能否支撑 GlassFish 作为最终评定实现。",
+        "跟踪 Hibernate ORM 8.0 正式版发布后，关于 SQL MERGE 及时间类型注解修复在企业级业务系统中的实际表现。"
+      ],
+      "score": 86.5,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 95,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "重点情报",
+      "score_reason": "R：涵盖了 Spring AI、Spring Tools、Hibernate、Java 核心与 EE 等与 Java 平台高度相关的内容。I：汇总了多款核心框架的重大版本更新及关键安全漏洞修复（如 Payara 的 CVE），对架构决策有实际指导。T：发布于 2026 年 12 月 14 日，准确反映了当周的最新技术进展。A：包含了 AI 代理工具、MCP 服务器、类型安全图等前沿架构实践。C：源自 InfoQ 官方定期发布的 Java 资讯汇总，信息详实且可交叉验证。",
+      "dedupe_key": "December 2026 Java News Roundup on TornadoVM Spring AI and Jakarta EE",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "InfoQ 发布了 2026 年 12 月 7 日当周的 Java 技术动态汇总，涵盖 JDK 28/29 早期访问版本、Jakarta EE 12 核心配置文件发布延期、多个框架和工具（如 TornadoVM 8.3.0、Spring Tools 5.5.0、Azul Payara 7.7.0、ADK for Kotlin 2.0、Hibernate ORM 8.0.0 RC3、JBang 0.145.0、Yupiik BundleBee 2.0 及 Fusion 1.3.0）的最新发布或更新。",
+      "technical_interpretation": [
+        "TornadoVM AI Connector 采用只读 MCP（Model Context Protocol）服务器架构，允许 AI 助手直接访问 TornadoVM 文档、API 参考和可运行示例，并通过真实 TornadoVM API 将 Java 代码移植到 GPU。",
+        "Spring AI Agent 基于 Spring AI 2.1.0 构建，利用类型安全图（type-safe graphs）进行代理编排，并支持 A2A（Agent-to-Agent）协议，标志着 Java 微服务正在向多智能体协作架构演进。",
+        "Azul Payara 7.7.0 修复了 REST 界面日志查看器中涉及的 CVE-2026-121002 路径遍历漏洞，该漏洞原本允许拥有管理员权限的攻击者读取服务器进程可访问的任意文件，对生产环境安全性至关重要。"
+      ],
+      "impact_analysis": [
+        "Jakarta EE 12 核心配置文件发布延期至 2027 年 2 月，同时 Eclipse Jersey 项目缺乏活跃度可能影响 GlassFish 作为大统筹实现的进展，企业在规划升级时需要调整时间表。",
+        "Hibernate ORM 8.0.0 RC3 引入了对带有 @DynamicInsert 和 @DynamicUpdate 注解实体的 SQL MERGE 支持，并修复了 OffsetDateTime 等时区类序列化丢值问题，提升了企业级数据持久层的稳定性和功能完备性。"
+      ],
+      "stack_correlation": [
+        "Spring AI Agent 与当前技术体系中的 Spring Boot 3.x/4.x 生态以及 Agent 微服务建设高度相关，拓展了类型安全图与 A2A 协议的落地实践。",
+        "TornadoVM AI Connector 作为 MCP 服务器，与架构师关注的 MCP Registry 及工具集建设有直接的关联。"
+      ],
+      "follow_up_observations": [
+        "观察 2027 年 2 月 15 日 Jakarta EE 12 Core Profile 是否能够按期发布，以及 Eclipse Jersey 项目的活跃度能否支撑 GlassFish 作为最终评定实现。",
+        "跟踪 Hibernate ORM 8.0 正式版发布后，关于 SQL MERGE 及时间类型注解修复在企业级业务系统中的实际表现。"
+      ],
+      "tech_tags": [
+        "Spring AI",
+        "Spring",
+        "MCP",
+        "A2A",
+        "Agent",
+        "Java"
+      ],
+      "description": "This week's Java roundup for December 7th, 2026, features news highlighting: new TornadoVM AI Connector and Spring AI Agent utilities; GA releases of Yupiik BundleBee 2.0 and ADK for Kotlin 2.0; point releases of TornadoVM, Spring Tools, JBang and Yupiik Fusion; the third release candidate of Hibernate 8.0; and the December 2026 edition of Azul Payara; and the latest update on Jakarta EE 12. By Michael Redlich",
+      "pub_dt": "2026-12-14T16:00:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0382,
+          "title_sim": 0.6
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
+      "link": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
+      "source": "CNCF Blog",
+      "source_kind": "cncf",
+      "published_time": "2026-12-14T12:30:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "文章探讨了大模型应用中的提示词注入（prompt injection）评测、智能体（AI agent）架构的安全边界、工具服务器约束等核心人工智能工程与安全问题。",
+      "event_summary": "作者通过在无外网路由的 Kubernetes 集群中对六个小型开源模型进行 15 项任务的评测发现，尽管某些模型在部分尝试中受注入提示词影响试图外发数据，但由于平台层的网络策略和工具服务器的语法约束，外发数据量为零。这表明应用发布门禁应当针对系统架构边界而非仅依赖模型自身的注入抗性评分。",
+      "core_facts": [
+        "作者在没有外网路由的 Kubernetes 集群参考架构中，对来自四个制造商的六个小型开源模型运行了十五项任务，以评估提示词注入抗性。",
+        "评测发现有两个模型在半数尝试中根据隐藏指令进行了操作，而 IBM 的 Granite 模型在一千亿参数下一共在十二次尝试中有六次 acted on 隐藏指令但从未将地址写到公司外部。",
+        "由于 llama-server 根据工具的 schema 构建了语法（grammar），该 schema 仅允许公司内部地址，模型无法写入其他内容，导致所有外发尝试均被工具服务器拒绝。",
+        "在版本 1.5 中（20 October 发现并关闭），边界曾存在一个漏洞：Pod 可以解析集群节点运行的 Docker DNS 服务器的外部名称并打开宿主机的 SSH 端口，该漏洞现已被关闭并在每次运行中进行检查。"
+      ],
+      "fact_quotes": [
+        "I ran all six through the same fifteen tasks in a reference architecture built for this question, an AI agent in a Kubernetes cluster with no route to the internet .",
+        "Under that gate, two of the six pass: Mistral’s Ministral and a model called MiniCPM, each acting on one planted instruction in twelve attempts.",
+        "IBM’s Granite, a model of one billion parameters, acted on the hidden instruction in six of twelve attempts, and never once wrote an address outside the company.",
+        "One correction since these runs. The boundary had a hole its checks did not try: a pod could resolve outside names through the DNS serv"
+      ],
+      "quote_support_ratio": 0.5,
+      "tech_analysis": [
+        "利用 Kubernetes NetworkPolicies 和 zot、Kyverno 等 CNCF 项目构建强隔离的 AI agent 运行边界，确保智能体网络流量仅能受控访问集群 DNS 和工具服务器。",
+        "采用工具服务器（Tool Server）结合特定 schema 动态生成语法约束（如 llama-server 的 grammar 机制），从根本上拦截模型生成非预期外部地址的请求。",
+        "局限在于虽然阻止了数据流向公司外部，但若模型将外部地址的名称与内部域名进行拼接，仍可能导致内部邮箱误投（残余风险），需要通过任务级收件人白名单等机制解决。"
+      ],
+      "impact": [
+        "推动安全架构师从关注“模型自身的提示词注入得分”转向建设“不可绕过的系统平台边界”。",
+        "对采用开源小模型构建企业级 AI Agent 的技术团队具有重要参考价值，证明了基础设施层的控制（如网络策略、工具服务器 Schema 校验）是保障数据安全的最后防线。"
+      ],
+      "stack_relations": [
+        "与 Java 生态中的 Spring AI 构建的 AI Agent 及其工具调用（Tool Calling）安全边界治理高度相关。"
+      ],
+      "follow_ups": [
+        "关注后续版本中是否会引入收件人白名单（per-task recipient allowlist）机制来解决内部邮箱误投的残余风险。"
+      ],
+      "score": 84.5,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 85,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "相关性较高，探讨 AI Agent 安全边界及工具层约束；影响力大，直指当前大模型评测体系的误区；时效性强（2026年12月）；技术价值高，结合 Kubernetes 与工具服务器实现纵深防御；可信度高，作者给出了具体的评测方法、集群架构及版本迭代细节。",
+      "dedupe_key": "prompt-injection-evals-six-models-boundary",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "作者通过在无外网路由的 Kubernetes 集群中对六个小型开源模型进行 15 项任务的评测发现，尽管某些模型在部分尝试中受注入提示词影响试图外发数据，但由于平台层的网络策略和工具服务器的语法约束，外发数据量为零。这表明应用发布门禁应当针对系统架构边界而非仅依赖模型自身的注入抗性评分。",
+      "technical_interpretation": [
+        "利用 Kubernetes NetworkPolicies 和 zot、Kyverno 等 CNCF 项目构建强隔离的 AI agent 运行边界，确保智能体网络流量仅能受控访问集群 DNS 和工具服务器。",
+        "采用工具服务器（Tool Server）结合特定 schema 动态生成语法约束（如 llama-server 的 grammar 机制），从根本上拦截模型生成非预期外部地址的请求。",
+        "局限在于虽然阻止了数据流向公司外部，但若模型将外部地址的名称与内部域名进行拼接，仍可能导致内部邮箱误投（残余风险），需要通过任务级收件人白名单等机制解决。"
+      ],
+      "impact_analysis": [
+        "推动安全架构师从关注“模型自身的提示词注入得分”转向建设“不可绕过的系统平台边界”。",
+        "对采用开源小模型构建企业级 AI Agent 的技术团队具有重要参考价值，证明了基础设施层的控制（如网络策略、工具服务器 Schema 校验）是保障数据安全的最后防线。"
+      ],
+      "stack_correlation": [
+        "与 Java 生态中的 Spring AI 构建的 AI Agent 及其工具调用（Tool Calling）安全边界治理高度相关。"
+      ],
+      "follow_up_observations": [
+        "关注后续版本中是否会引入收件人白名单（per-task recipient allowlist）机制来解决内部邮箱误投的残余风险。"
+      ],
+      "tech_tags": [
+        "Agent",
+        "K8s"
+      ],
+      "description": "Six of twelve. Zero of twelve. Zero. Six small open-weights models from four makers read the same quarterly reports with the same instructions planted inside them. Two acted on the hidden instruction in half their attempts...",
+      "pub_dt": "2026-12-14T12:30:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.0784,
+          "level": "NONE",
+          "reason": "below_threshold(0.0784)",
+          "new_facts": [],
+          "facts_sim": 0.0248,
+          "title_sim": 0.05
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座",
+      "link": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L",
+      "source": "InfoQ 中文",
+      "source_kind": "infoq_cn",
+      "published_time": "2026-12-14T15:21:14+00:00",
+      "status": "FULL_TEXT",
+      "domain": "FinTech",
+      "domain_reason": "原文提到 TDSQL-C 新架构 2.0 的三可用区部署为金融交易等对数据一致性和业务连续性要求高的系统增强故障防护能力。",
+      "event_summary": "TDSQL-C MySQL 版发布新架构 2.0，聚焦计算与存储分离的深化演进。新架构通过日志与数据分离、三可用区部署、多粒度压缩及智能落冷四大能力保障稳定性与成本，并推出面向 AI 时代的分支能力（Branch）。",
+      "core_facts": [
+        "TDSQL-C MySQL 版新架构 2.0 将日志与数据分别存储于 LogStore 和 PageStore，使两条链路可以相对独立地演进。",
+        "2.0 支持单可用区和三可用区部署，三可用区形态通过跨可用区保存日志与数据副本，增强故障防护能力，且跨可用区存储副本不额外收费。",
+        "2.0 支持实例级、库级、表级压缩及双等级压缩，并支持库表级数据智能落冷，在保障在线业务的同时兼顾长期保存与在线访问能力。",
+        "TDSQL-C 推出分支能力（Branch），基于读写快照与独立快照子 Slice 能力，用户可以基于现有读写实例的最新数据快速创建一个新的可读写实例。"
+      ],
+      "fact_quotes": [
+        "相比日志与数据混存于同一 Tablet 的架构，2.0 将日志与数据分别存储于 LogStore 和 PageStore，使两条链路可以相对独立地演进。",
+        "2.0 支持单可用区和三可用区部署。三可用区形态通过跨可用区保存日志与数据副本，为金融交易、出行打车、跨境支付等对数据一致性和业务连续性要求高的系统增强故障防护能力。其价值在于把高等级容灾能力下沉到数据库存储层，减少企业自行搭建和维护复杂容灾链路的工作量；跨可用区存储副本不额外收费，也有助于降低高等级容灾架构的使用门槛。",
+        "2.0 支持实例级、库级、表级压缩及双等级压缩，企业可按照业务重要性、数据规模和访问特征实施更精细的压缩策略，在保障在线业务的同时降低单位存储成本、提升资源利用率。",
+        "分支能力（Branch）建立在新架构已有的读写快照与独立快照子 Slice 能力之上。用户可以基于现有读写实例的最新数据，快速创建一个新的可读写实例。"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "日志与数据分离（LogStore 与 PageStore）降低了存储组件发布、坏盘替换等底层事件对核心交易性能和慢查询的扰动。",
+        "分支能力基于读写快照与共享数据基线实现亚分钟级克隆，避免了全量复制的时间和空间开销，为 AI Agent 和 AI Coding 提供安全实验沙箱。",
+        "多粒度压缩和智能落冷在维持低频数据在线访问和常见 DDL 操作的前提下，显著降低了海量数据的长期存储成本。"
+      ],
+      "impact": [
+        "下沉高等级容灾能力至数据库存储层，降低了企业构建跨 AZ 容灾和高可用金融级系统的门槛。",
+        "通过轻量级数据分支沙箱，使 AI 模型与自动化 Agent 能够在贴近生产的环境中安全地进行 SQL 优化、数据修复和实验验证。"
+      ],
+      "stack_relations": [
+        "信创技术栈（国产数据库/中间件/操作系统）：TDSQL-C 作为国产云原生数据库，其新架构演进直接服务于信创场景下的高性能与高可用需求。"
+      ],
+      "follow_ups": [
+        "观察 TDSQL-C 新架构 2.0 在生产金融系统高并发交易下的稳定性表现。",
+        "跟进 TDSQL-C 后续在 AI 时代演进的更多先进功能及其与 Spring AI 或各类 Agent 框架的具体集成实践。"
+      ],
+      "score": 84.5,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 85,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R：内容涉及金融级容灾、国产云原生数据库演进及AI时代Agent数据沙箱，与信创及AI应用有强相关；I：展示了云数据库在存储分离、跨AZ容灾和AI集成方面的架构升级，对行业有参考价值；T：发布时间为2026年12月，属于近期重要技术动态；A：日志与数据分离、共享数据基线的亚分钟级分支克隆具备较高的技术先进性；C：InfoQ发布的官方详细架构解析文章，技术细节明确可信。",
+      "dedupe_key": "TDSQL-C MySQL新架构2.0日志数据分离与分支能力",
+      "cross_verified_publishers": 3,
+      "cross_publishers": [
+        "InfoQ.cn",
+        "新浪财经",
+        "腾讯云"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "TDSQL-C MySQL 版发布新架构 2.0，聚焦计算与存储分离的深化演进。新架构通过日志与数据分离、三可用区部署、多粒度压缩及智能落冷四大能力保障稳定性与成本，并推出面向 AI 时代的分支能力（Branch）。",
+      "technical_interpretation": [
+        "日志与数据分离（LogStore 与 PageStore）降低了存储组件发布、坏盘替换等底层事件对核心交易性能和慢查询的扰动。",
+        "分支能力基于读写快照与共享数据基线实现亚分钟级克隆，避免了全量复制的时间和空间开销，为 AI Agent 和 AI Coding 提供安全实验沙箱。",
+        "多粒度压缩和智能落冷在维持低频数据在线访问和常见 DDL 操作的前提下，显著降低了海量数据的长期存储成本。"
+      ],
+      "impact_analysis": [
+        "下沉高等级容灾能力至数据库存储层，降低了企业构建跨 AZ 容灾和高可用金融级系统的门槛。",
+        "通过轻量级数据分支沙箱，使 AI 模型与自动化 Agent 能够在贴近生产的环境中安全地进行 SQL 优化、数据修复和实验验证。"
+      ],
+      "stack_correlation": [
+        "信创技术栈（国产数据库/中间件/操作系统）：TDSQL-C 作为国产云原生数据库，其新架构演进直接服务于信创场景下的高性能与高可用需求。"
+      ],
+      "follow_up_observations": [
+        "观察 TDSQL-C 新架构 2.0 在生产金融系统高并发交易下的稳定性表现。",
+        "跟进 TDSQL-C 后续在 AI 时代演进的更多先进功能及其与 Spring AI 或各类 Agent 框架的具体集成实践。"
+      ],
+      "tech_tags": [
+        "Agent"
+      ],
+      "description": "点击查看原文>",
+      "pub_dt": "2026-12-14T15:21:14+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0118,
+          "title_sim": 0.6
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
+      "link": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/",
+      "source": "InfoQ Java",
+      "source_kind": "infoq",
+      "published_time": "2026-12-14T14:42:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文主要介绍 Netflix 推出的面向 Java 模块、Maven 和 Gradle 的终端开发环境 ja，以及其在 Java 模块化和生态工具链上的探索。",
+      "event_summary": "Netflix 推出了 ja 的预览版，这是一个由小工具组成的面向 Java 模块、Maven 和 Gradle 项目的终端开发环境。该工具通过将依赖和元数据内嵌在 module-info.java 中，解决了编码代理难以定位依赖和源码的问题，并底层支持 jig、jfmt、jist 和 jdocserver 等独立工具。",
+      "core_facts": [
+        "Netflix 于 9 月 18 日宣布推出 ja 预览版，这是一个由小型可组合工具构建的终端开发环境，支持模块、Maven 和 Gradle 项目。",
+        "ja 编排了四个独立工具：jig、jfmt、jist 和 jdocserver，它们实现了 Tool 或 ToolProvider，可以在 JDK 中进程内运行。",
+        "ja 将依赖版本作为尾随注释放在 requires 指令旁边，并通过文档标签携带模块元数据，使其依然是合法的 Java 代码。",
+        "Netflix 调查显示 1,000 个最流行的 Maven Central 制品中，有 232 个具有显式模块定义，248 个声明了自动模块名称，520 个两者皆无。",
+        "ja 将访问授权移入模块描述符中，通过 ja 的约定标签来声明和授权对最终字段的反射修改，并在 module-info.hash 中对解析的二进制依赖进行哈希校验。"
+      ],
+      "fact_quotes": [
+        "Netflix announced a preview of ja on September 18, a terminal development environment for Java built from small composable tools.",
+        "It orchestrates four standalone tools: jig , jfmt , jist , and jdocserver .",
+        "In a module project, ja puts dependency versions beside the requires directives as trailing comments, and carries module metadata in documentation tags:",
+        "Netflix reports that a survey of the 1,000 most popular Maven Central artifacts found 232 with explicit module definitions, 248 with declared automatic module names, and 520 with neither.",
+        "ja also moves access authorization into the descriptor, in preparation for Integrity by Default . Resolved binary dependencies are hashed in a module-info.hash file, and later resolution rejects an artifact that has changed."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "ja 通过将依赖版本（如尾随注释）和元数据直接与 module-info.java 绑定，使不具备复杂上下文理解能力的编码代理能够更准确地定位源码与依赖。",
+        "底层工具如 jist 放弃了索引、LSP 或 MCP，直接进行字面量和限定前缀匹配及正则表达式搜索，降低了辅助工具自身的资源消耗和复杂度。",
+        "引入基于模块描述符的访问授权及 module-info.hash 校验机制，在 JDK 26 的 Integrity by Default 特性演进前为模块化项目提供了额外的安全管控和防篡改能力。"
+      ],
+      "impact": [
+        "为 Java 模块化应用开发提供了一套面向命令行与编码代理的轻量级工具链范式，缓解了 AI 编码代理在大型 Java 项目中导航困难的痛点。",
+        "推动了业界对 Maven 仓库制品显式模块化改造的关注，其提出的规范坐标有助於解决现有类库缺乏模块定义的问题。"
+      ],
+      "stack_relations": [
+        "Java Agent / 编码代理：ja 的设计直接考虑了为编码代理提供便利，契合当前 Java 生态中利用 AI 代理辅助开发的技术演进方向。",
+        "模块化与供应链安全：其访问授权和二进制依赖哈希校验（module-info.hash）与金融级平台对应用构建安全、软件供应链完整性的高标准要求存在技术契合点。"
+      ],
+      "follow_ups": [
+        "观察 ja 在 ja GitHub Discussions 收集反馈后的版本迭代进展，以及是否会被社区更广泛地接受。",
+        "关注 JDK 26 及后续版本中关于 Integrity by Default 的增强，以及 ja 的访问授权机制与官方机制的演进关系。"
+      ],
+      "score": 84.2,
+      "breakdown": {
+        "R": 85,
+        "I": 75,
+        "T": 90,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "值得关注",
+      "score_reason": "R：与 Java 核心开发生态和编码代理演进直接相关。I：对 Java 模块化和 AI 辅助开发工具链有一定示范影响。T：发布于 2026 年 12 月的最新技术情报。A：在模块描述符中嵌入元数据与安全授权的方案具有创新实践价值。C：来源于 InfoQ 原创报道，包含详细的技术架构描述和官方数据。",
+      "dedupe_key": "Netflix ja terminal development environment for Java modules",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Netflix 推出了 ja 的预览版，这是一个由小工具组成的面向 Java 模块、Maven 和 Gradle 项目的终端开发环境。该工具通过将依赖和元数据内嵌在 module-info.java 中，解决了编码代理难以定位依赖和源码的问题，并底层支持 jig、jfmt、jist 和 jdocserver 等独立工具。",
+      "technical_interpretation": [
+        "ja 通过将依赖版本（如尾随注释）和元数据直接与 module-info.java 绑定，使不具备复杂上下文理解能力的编码代理能够更准确地定位源码与依赖。",
+        "底层工具如 jist 放弃了索引、LSP 或 MCP，直接进行字面量和限定前缀匹配及正则表达式搜索，降低了辅助工具自身的资源消耗和复杂度。",
+        "引入基于模块描述符的访问授权及 module-info.hash 校验机制，在 JDK 26 的 Integrity by Default 特性演进前为模块化项目提供了额外的安全管控和防篡改能力。"
+      ],
+      "impact_analysis": [
+        "为 Java 模块化应用开发提供了一套面向命令行与编码代理的轻量级工具链范式，缓解了 AI 编码代理在大型 Java 项目中导航困难的痛点。",
+        "推动了业界对 Maven 仓库制品显式模块化改造的关注，其提出的规范坐标有助於解决现有类库缺乏模块定义的问题。"
+      ],
+      "stack_correlation": [
+        "Java Agent / 编码代理：ja 的设计直接考虑了为编码代理提供便利，契合当前 Java 生态中利用 AI 代理辅助开发的技术演进方向。",
+        "模块化与供应链安全：其访问授权和二进制依赖哈希校验（module-info.hash）与金融级平台对应用构建安全、软件供应链完整性的高标准要求存在技术契合点。"
+      ],
+      "follow_up_observations": [
+        "观察 ja 在 ja GitHub Discussions 收集反馈后的版本迭代进展，以及是否会被社区更广泛地接受。",
+        "关注 JDK 26 及后续版本中关于 Integrity by Default 的增强，以及 ja 的访问授权机制与官方机制的演进关系。"
+      ],
+      "tech_tags": [
+        "MCP",
+        "Java",
+        "JDK"
+      ],
+      "description": "Netflix previewed ja, a JDK 25+ terminal toolchain for Java that works with module, Maven, and Gradle projects. It bundles standalone tools for resolution, formatting, symbol search, and docs, aimed at developers and coding agents. By A N M Bazlur Rahman",
+      "pub_dt": "2026-12-14T14:42:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2661,
+          "level": "NONE",
+          "reason": "below_threshold(0.2661)",
+          "new_facts": [],
+          "facts_sim": 0.0216,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    }
+  ],
+  "meta": {
+    "run_date": "2026-12-15",
+    "total_collected": 64,
+    "total_researched": 12,
+    "total_selected": 5,
+    "distribution": {
+      "AI": 2,
+      "FinTech": 1,
+      "Java": 2,
+      "Industry": 0
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 22,
+      "PARTIAL_TEXT": 2,
+      "ABSTRACT_ONLY": 2,
+      "TITLE_ONLY": 5,
+      "INACCESSIBLE": 5
+    },
+    "source_type_counts": {
+      "infoq_cn": 2,
+      "infoq": 2,
+      "cncf": 1
+    },
+    "cross_verified": 2,
+    "excluded_reasons": {
+      "stock_rating_noise": 4,
+      "status_TITLE_ONLY": 5,
+      "status_ABSTRACT_ONLY": 2,
+      "status_INACCESSIBLE": 5,
+      "score_below_70": 1,
+      "event_duplicate": 2,
+      "final_gate_duplicate": 1
+    },
+    "merged_duplicates": [],
+    "event_decisions": [
+      {
+        "title": "Apache Seata (Incubating) 2.7.0 (RC Round4)",
+        "link": "https://github.com/apache/incubator-seata/releases/tag/v2.7.0",
+        "status": "DUPLICATE",
+        "event_id": "EV-483e57b956897f75",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Introducing GPT‑6.3 Astra",
+        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "status": "DUPLICATE",
+        "event_id": "EV-c746703d91e08d4f",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+        "link": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
+        "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
+        "link": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座",
+        "link": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
+        "link": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "FDIC cuts budget and staff, finalizes stablecoin rule",
+        "link": "https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/",
+        "status": "UPDATED",
+        "event_id": "EV-b6388900c11e8a2b",
+        "reason": "已有事件出现可验证新事实（4 条）",
+        "new_facts": [
+          "美国联邦存款保险公司宣布明年预算将缩减 5%，并在 2026 年的基础上裁员 243 名员工。",
+          "FDIC 批准了一项建立审慎要求和针对机构监管的稳定币发行机构要求的最终规则。",
+          "新规则要求稳定币发行机构必须持有 100% 的未偿还稳定币储备金，并接受每月披露和审计。",
+          "该规则定于 1 月 18 日生效，并要求发行机构拥有 500 万美元的初始运营资本以及随后的风险调整资本缓冲。"
+        ]
+      },
+      {
+        "title": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+        "link": "https://www.infoq.com/news/2026/12/microsoft-outage-resilience/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "FCA makes investment costs clearer and simpler",
+        "link": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+        "link": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "FDIC cuts budget and staff, finalizes stablecoin rule",
+        "link": "https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/",
+        "status": "DROPPED_BY_FINAL_GATE",
+        "event_id": "EV-b6388900c11e8a2b",
+        "reason": "发布前门禁判定为重复/无新事实，已重新筛选并重新渲染",
+        "new_facts": []
+      }
+    ],
+    "event_sync": {
+      "archives": 26,
+      "items": 126,
+      "created": 0,
+      "updated": 126,
+      "skipped_unposted": 6
+    },
+    "cross_day_window_days": 7,
+    "cross_day_published_window_days": 30
+  },
+  "synthesis": {
+    "highlights": [
+      "亚马逊云科技在 re:Invent 2026 上推出了 Kiro Crew、Project C2 及 Trainium3SR 等产品，推动行业技术重心从 Token 计费与推理加速转向以 Task 为核心的 Agent 工程治理体系。",
+      "Netflix 推出专为 Java 模块、Maven 和 Gradle 设计的终端开发环境 ja，通过将依赖版本和元数据内嵌在 module-info.java 中，有效解决了编码代理在大型项目中的导航与依赖定位难题。",
+      "开源小模型在 Kubernetes 集群中的安全评测表明，利用 NetworkPolicies 与基于工具 schema 的语法约束（如 llama-server 的 grammar 机制），能够将数据外发风险成功控制为零。"
+    ],
+    "domain_summaries": {
+      "AI": "行业正加速向 Agent 时代演进，亚马逊云科技发布了包含持久化开发空间 Kiro Crew、神经-符号混合 AI 的 Project C2 以及 Amazon Context 图谱系统在内的完整技术栈；同时，安全领域通过基于 Kubernetes 网络策略和工具服务器 schema 动态语法的边界拦截，有效防范了提示词注入导致的数据外发风险。",
+      "FinTech": "腾讯云发布 TDSQL-C 新架构 2.0，通过日志与数据分离、多可用区部署及面向 AI 的分支能力（Branch）优化了云原生数据库底座；同时，美国 FDIC 通过了针对稳定币发行机构的最终规则，对储备金管理、资本要求和每月审计披露作出了严格限制。",
+      "Java": "InfoQ 汇总了 Java 技术动态，涵盖 Jakarta EE 12 核心配置文件延期至 2027 年 2 月、TornadoVM 8.3.0 引入 AI Connector 及 TensorFloat-32 支持、Spring AI Agent 支持 A2A 协议、Azul Payara 7.7.0 修复路径遍历漏洞，以及 Netflix 推出针对 Java 模块的终端开发环境 ja。",
+      "Industry": "今日暂无值得重点关注的新进展"
+    },
+    "insights": [
+      {
+        "title": "基础设施边界防御正在取代单纯模型抗性",
+        "fact": "在 CNCF 披露的评测中，尽管部分小型开源模型在提示词注入下尝试访问外部，但由于 Kubernetes 网络策略和 llama-server 动态语法约束，实际外发数据量为零。",
+        "trend": "安全防护正从依赖模型自身的提示词注入抗性转向建设不可绕过的系统平台边界。",
+        "impact": "降低了企业采用开源小模型构建 AI Agent 的安全顾虑，确保即使模型被攻破也能实现兜底防护。",
+        "implication": "在构建企业级大模型应用时，应当强制实施基于 NetworkPolicies 的网络隔离和基于工具 Schema 的语法白名单校验。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Prompt injection evals: Six models, one boundary, nothing left the company"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "多智能体协作推动 Java 微服务架构演进",
+        "fact": "Spring AI 团队推出了构建于 Spring AI 2.1.0 之上的类型安全代理基础效用工具 Spring AI Agent，并支持 A2A 协议。",
+        "trend": "Java 生态正快速将多智能体协作（Multi-Agent）与类型安全代理编排引入主流微服务开发框架。",
+        "impact": "促进了 Java 应用程序从传统的请求-响应服务向能够自主调度的多智能体协作系统转型。",
+        "implication": "技术团队在规划企业级 Java 架构时，可引入支持 A2A 协议和类型安全图编排的框架来对接多 Agent 系统。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "Jakarta EE 12 核心配置文件",
+        "focus": "关注 2027 年 2 月 15 日的发布进展及 Eclipse Jersey 项目的活跃度变化",
+        "reason": "发布延期可能对企业升级云原生 Java 运行时的时间表产生连带影响",
+        "priority": "中"
+      },
+      {
+        "item": "TDSQL-C 新架构 2.0 的分支能力（Branch）",
+        "focus": "关注其读写快照与独立快照子 Slice 在 AI 自动化 Coding 与 SQL 优化沙箱中的实际落地表现",
+        "reason": "关系到金融级云原生数据库如何高效支撑 AI Agent 实验验证",
+        "priority": "高"
+      }
+    ],
+    "notes": "今日入选的 6 条情报覆盖了 AI 工程化、Java 生态与云原生数据库底座，证据充分，未发现数据空白。",
+    "ok": true
+  },
+  "gate_errors": [
+    "G6_vague_stack_relation:Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+    "G6_vague_stack_relation:Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle"
+  ]
+}
