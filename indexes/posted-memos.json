@@ -311,6 +311,16 @@
         "week_tag": "2026-W50"
       },
       "ts": "2026-12-14T02:00:58"
+    },
+    "TIC-D-20261216": {
+      "memo": "memos/BWv3dduA94bv5mZbSrHXmf",
+      "url": "http://47.80.8.135:5230/m/BWv3dduA94bv5mZbSrHXmf",
+      "extra": {
+        "run_date": "2026-12-16",
+        "tag": "#技术情报/2026/12/16",
+        "url": "http://47.80.8.135:5230/m/BWv3dduA94bv5mZbSrHXmf"
+      },
+      "ts": "2026-12-16T00:36:42"
     }
   }
 }
