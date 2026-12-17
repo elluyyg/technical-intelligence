@@ -1,0 +1,570 @@
+{
+  "tic_id": "TIC-D-20261218",
+  "run_date": "2026-12-18",
+  "tag": "#技术情报/2026/12/18",
+  "revision": null,
+  "selected": [
+    {
+      "title": "Spring Tools for coding agents: Ten things to ask your agent",
+      "link": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
+      "source": "Spring 官方博客",
+      "source_kind": "spring",
+      "published_time": "2026-12-17T00:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "文章主要介绍 Spring Tools 5.5 及其增强的编码智能体插件如何帮助 Claude Code、GitHub Copilot CLI 等工具理解 Spring Boot 项目的配置、依赖和请求映射。",
+      "event_summary": "发布了 Spring Tools 5.5，其显著改进了针对 Claude Code、GitHub Copilot CLI、Codex 和 Open Code 2 的编码智能体插件。该插件通过嵌入 IDE 或独立运行的 MCP 服务器及 Jandex 元数据索引，让智能体能够从 Spring 视角读取和检查项目配置、Cron 表达式、迁移问题及请求映射。",
+      "core_facts": [
+        "Spring Tools 5.5 包含了一个显著改进的编码智能体插件，支持 Claude Code、Codex、GitHub Copilot CLI 和 Open Code 2，其中大部分工作由 Java Champion Patrick Baumgartner 贡献。",
+        "Spring Tools 自 2025 年 12 月起通过 IDE 内嵌的 MCP 服务器向编码智能体暴露 Spring 视角的应用信息，而独立插件支持在 IDE 关闭的终端中通过标准输入输出使用模型上下文协议通信。",
+        "该工具服务器能够解析 Maven 或 Gradle 类路径，并利用 Jandex 索引类与注解元数据，从而在应用启动前向智能体展示源码和构建类路径中的 Bean 及映射关系。",
+        "文章通过十个具体问题展示了智能体在 Spring Tools 辅助下检查配置语法、属性类型匹配、Cron 表达式、Spring Boot 4.2 迁移问题以及请求映射的能力。"
+      ],
+      "fact_quotes": [
+        "The recently released Spring Tools 5.5 includes a significantly improved plugin for coding agents like Claude Code, Codex, GitHub Copilot CLI, and Open Code 2.",
+        "Spring Tools began exposing application information from a Spring perspective to coding agents in December 2025 through an MCP server embedded in the IDE .",
+        "The agent starts a Spring Boot language server process and talks to it over standard input and output using the Model Context Protocol (MCP). The server resolves the Maven or Gradle classpath and indexes class and annotation metadata with Jandex.",
+        "I asked a coding agent ten questions about a small Spring Boot project. Some started with broken configuration or a version upgrade. Others came up while I traced a request or checked which beans a refactoring might touch."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "采用模型上下文协议（MCP）标准，使终端中的编码智能体能够直接与 Spring Boot 语言服务器进程通过标准输入输出进行通信，解决了以往智能体无法理解 Spring 框架内部装配逻辑的痛点。",
+        "通过集成 Jandex 对类和注解元数据进行索引，并解析 Maven 或 Gradle 类路径，工具能够在应用启动前静态识别 Bean、映射和配置错误。",
+        "依赖 IDE 语言服务器或独立的语言服务器进程，将静态字节码/类路径分析与大语言模型代码代理结合，但也存在部分智能体在特定版本迁移检查中需要额外辅助或手动确认的局限。"
+      ],
+      "impact": [
+        "显著提升了编码智能体在 Spring Boot 项目开发、重构和排错时的上下文感知能力，减少了智能体由于纯文本扫描导致的配置误判。",
+        "推动了 MCP（Model Context Protocol）在主流 Java 开发工具链中的深度落地，为开发者在终端或 IDE 中使用 AI 助手提供了更精准的底层框架知识支撑。"
+      ],
+      "stack_relations": [
+        "Spring Boot 3.x/4.x 演进",
+        "MCP Server 与工具集建设"
+      ],
+      "follow_ups": [
+        "关注 Spring Tools 后续版本在更多编码智能体及复杂微服务多模块项目中的支持表现。",
+        "观察 Spring Boot 4.x 演进过程中，基于 MCP 的静态诊断与迁移工具包在企业级生产环境中的实际应用效果。"
+      ],
+      "score": 88.5,
+      "breakdown": {
+        "R": 90,
+        "I": 85,
+        "T": 85,
+        "A": 90,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R：直接关联 Spring Boot 架构及 AI 辅助开发体系。I：对 Spring 生态中引入 AI 编码智能体的工程实践有实质推动。T：基于 2026 年 12 月发布的最新 Spring Tools 5.5。A：通过 MCP 与 Jandex 索引解决智能体不理解 Spring 装配的痛点，技术实现先进。C：来源于 Spring 官方博客，包含详细的代码与命令佐证。",
+      "dedupe_key": "Spring Tools 5.5 coding agents MCP plugin",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "发布了 Spring Tools 5.5，其显著改进了针对 Claude Code、GitHub Copilot CLI、Codex 和 Open Code 2 的编码智能体插件。该插件通过嵌入 IDE 或独立运行的 MCP 服务器及 Jandex 元数据索引，让智能体能够从 Spring 视角读取和检查项目配置、Cron 表达式、迁移问题及请求映射。",
+      "technical_interpretation": [
+        "采用模型上下文协议（MCP）标准，使终端中的编码智能体能够直接与 Spring Boot 语言服务器进程通过标准输入输出进行通信，解决了以往智能体无法理解 Spring 框架内部装配逻辑的痛点。",
+        "通过集成 Jandex 对类和注解元数据进行索引，并解析 Maven 或 Gradle 类路径，工具能够在应用启动前静态识别 Bean、映射和配置错误。",
+        "依赖 IDE 语言服务器或独立的语言服务器进程，将静态字节码/类路径分析与大语言模型代码代理结合，但也存在部分智能体在特定版本迁移检查中需要额外辅助或手动确认的局限。"
+      ],
+      "impact_analysis": [
+        "显著提升了编码智能体在 Spring Boot 项目开发、重构和排错时的上下文感知能力，减少了智能体由于纯文本扫描导致的配置误判。",
+        "推动了 MCP（Model Context Protocol）在主流 Java 开发工具链中的深度落地，为开发者在终端或 IDE 中使用 AI 助手提供了更精准的底层框架知识支撑。"
+      ],
+      "stack_correlation": [
+        "Spring Boot 3.x/4.x 演进",
+        "MCP Server 与工具集建设"
+      ],
+      "follow_up_observations": [
+        "关注 Spring Tools 后续版本在更多编码智能体及复杂微服务多模块项目中的支持表现。",
+        "观察 Spring Boot 4.x 演进过程中，基于 MCP 的静态诊断与迁移工具包在企业级生产环境中的实际应用效果。"
+      ],
+      "tech_tags": [
+        "Spring Boot",
+        "Spring",
+        "MCP",
+        "Agent",
+        "Java"
+      ],
+      "description": "",
+      "pub_dt": "2026-12-17T00:00:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2461,
+          "level": "NONE",
+          "reason": "below_threshold(0.2461)",
+          "new_facts": [],
+          "facts_sim": 0.0272,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Adk Python v2.17.0",
+      "link": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+      "source": "Google ADK Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-17T00:11:34Z",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文介绍的是 Google ADK Python 框架 v2.17.0 版本更新，涵盖大模型分类器、Gemini Live 会话更新、Model Context Protocol 及 Agent 相关能力。",
+      "event_summary": "Google 发布了 adk-python v2.17.0 版本，扩展了分类器多问题路由与 Vertex AI Decisions API 支持，增强了 MCP 服务端导出与实时会话上下文更新能力，并对 OAuth2、A2A 文件 URI 策略及沙箱隔离进行了安全性加固。",
+      "core_facts": [
+        "google/adk-python 发布了 v2.17.0 版本，扩展了分类器多问题路由与 Vertex AI Decisions API 支持。",
+        "新增了将完整 ADK App 实例直接导出为模型上下文协议服务端的支持，并可通过 include_output_schema 控制输出 schema 大小。",
+        "优化了实时会话上下文更新，支持在会话状态变化或轮次结束时自动重建并推送更新的系统指令与工具到活跃的 Gemini Live 会话中，无需重新连接。",
+        "加强了安全防护，修复了 OAuth2 状态验证、A2A 文件默认拒绝策略以及 AgentEngineSandboxCodeExecutor 的进程内沙箱绑定问题。"
+      ],
+      "fact_quotes": [
+        "google/adk-python released v2.17.0 (tag v2.17.0)",
+        "support App in to_mcp_server",
+        "Live context updates (RunConfig.enable_live_context_updates): Automatically rebuild and push updated system instructions and tools to active Gemini Live sessions when session state changes or a turn ends, without reconnecting",
+        "OAuth2 state validation on LlmAgent resume: To prevent OAuth login CSRF (where a callback with another user's code and state could bind attacker credentials to a session), custom LlmAgent callers returning a direct access_token for an ADK-generated OAuth2 request must echo oauth2.state from adk_request_credential"
+      ],
+      "quote_support_ratio": 0.5,
+      "tech_analysis": [
+        "引入了对模型上下文协议 MCP 的深度集成，允许将 ADK App 直接导出为 MCP 服务端，有助于推动大模型工具生态的标准化与互操作。",
+        "针对 Gemini Live 引入免重连的实时上下文更新机制，解决了长连接场景下动态调整系统指令与工具集的痛点。",
+        "安全加固方面修复了 OAuth2 回调登录 CSRF 风险，并将 A2A 文件 URI 策略默认设为拒绝，防范未授信调用者带来的任意文件拉取安全隐患。"
+      ],
+      "impact": [
+        "提升了基于 ADK 构建多智能体系统的通信与执行效率，降低了多智能体晚期轮次开销。",
+        "强化了企业级生产环境的安全边界，特别是对沙箱执行隔离、OAuth2 认证状态及 SSE 块过滤的加固，降低了提示词注入与远程代码执行风险。"
+      ],
+      "stack_relations": [
+        "MCP Server 与工具集建设"
+      ],
+      "follow_ups": [
+        "跟进 adk-python 后续版本在多智能体交互及 MCP 协议集成方面的演进指标。",
+        "验证生产环境升级该版本后，A2A 文件策略与安全补丁的实际运行效果。"
+      ],
+      "score": 86.5,
+      "breakdown": {
+        "R": 85,
+        "I": 80,
+        "T": 95,
+        "A": 85,
+        "C": 90
+      },
+      "grade": "重点情报",
+      "score_reason": "该情报直接来源于 Google ADK 官方 GitHub发布日志（时效性高、可信度高），涉及 Agent 架构、MCP 协议集成及安全加固，对 AI 架构设计有较高技术价值和参考意义。",
+      "dedupe_key": "google adk python v2.17.0 release",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Google 发布了 adk-python v2.17.0 版本，扩展了分类器多问题路由与 Vertex AI Decisions API 支持，增强了 MCP 服务端导出与实时会话上下文更新能力，并对 OAuth2、A2A 文件 URI 策略及沙箱隔离进行了安全性加固。",
+      "technical_interpretation": [
+        "引入了对模型上下文协议 MCP 的深度集成，允许将 ADK App 直接导出为 MCP 服务端，有助于推动大模型工具生态的标准化与互操作。",
+        "针对 Gemini Live 引入免重连的实时上下文更新机制，解决了长连接场景下动态调整系统指令与工具集的痛点。",
+        "安全加固方面修复了 OAuth2 回调登录 CSRF 风险，并将 A2A 文件 URI 策略默认设为拒绝，防范未授信调用者带来的任意文件拉取安全隐患。"
+      ],
+      "impact_analysis": [
+        "提升了基于 ADK 构建多智能体系统的通信与执行效率，降低了多智能体晚期轮次开销。",
+        "强化了企业级生产环境的安全边界，特别是对沙箱执行隔离、OAuth2 认证状态及 SSE 块过滤的加固，降低了提示词注入与远程代码执行风险。"
+      ],
+      "stack_correlation": [
+        "MCP Server 与工具集建设"
+      ],
+      "follow_up_observations": [
+        "跟进 adk-python 后续版本在多智能体交互及 MCP 协议集成方面的演进指标。",
+        "验证生产环境升级该版本后，A2A 文件策略与安全补丁的实际运行效果。"
+      ],
+      "tech_tags": [
+        "MCP",
+        "A2A",
+        "Agent"
+      ],
+      "description": "2.17.0 (2026-12-15) Highlights This release expands classifier capabilities with multi-question routing and Vertex AI Decisions API support, adds full App export to to_mcp_server , enables live session context updates without reconnecting, introduces FsspecArtifactService signed URLs and BaseEnvironment.release() , hardens A2A file URI handling and OAuth2 resume validation, and cuts multi-agent late-turn overhead. ClassifierNode and GeminiDecisionsClassifier : Batch multiple classification questions (including dynamic questions and custom routing) into a single ClassifierNode call, authenticate GeminiDecisionsClassifier against the Vertex AI Decisions API with IAM/ADC ( vertexai=True ), and default both backends to gemini-decision-2 . See the ClassifierNode unit guide and GeminiDecisionsClassifier unit guide for more details. ( 2b46f66 , 72988bf , 56beb33 ) to_mcp_server and McpToolset : Export full ADK App instances directly as Model Context Protocol (MCP) servers (see the agent-to-MCP unit guide for more details), and control oversized MCP output schemas on McpTool , McpToolset , and McpToolsetConfig with include_output_schema (see the MCP toolset unit guide for more details). ( 2255add , cecb9de ) Live context updates ( RunConfig.enable_live_context_updates ) : Automatically rebuild and push updated system instructions and tools to active Gemini Live sessions when session state changes or a turn ends, without reconnecting (enabled by default; set enable_live_context_updates=False to opt out). See the unit guide for more details. ( 11def2b ) FsspecArtifactService URLs and BaseEnvironment.release() : Generate authenticated and signed URLs ( get_authenticated_url , get_signed_url ) in FsspecArtifactService , and explicitly destroy session- or user-scoped environment resources with BaseEnvironment.release() . See the BaseEnvironment unit guide for more details. ( 444893e , d7a9a0a ) A2A FileUriPolicy , optimization, and performance : Control which A2A file URIs reach the model with FileUriPolicy (see the unit guide for more details), opt into successive-halving sweeps in GridSearchAgentOptimizer , allow OpenAI SDK 3.x, and cut late-turn multi-agent overhead by 9-16%. ( cd370b4 , c6e23e1 , a6ece03 , 95661be , 2d7f265 ) Security hardening OAuth2 state validation on LlmAgent resume : To prevent OAuth login CSRF (where a callback with another user's code and state could bind attacker credentials to a session), custom LlmAgent callers returning a direct access_token for an ADK-generated OAuth2 request must echo oauth2.state from adk_request_credential , and callers returning a bare auth_code without auth_response_uri must forward oauth2.state from the OAuth redirect callback alongside the code. ( 70ea649 ) A2A FileUriPolicy denies file URIs by default : To prevent untrusted A2A callers from directing the model to fetch arbitrary caller-chosen file URIs, A2A file URIs now become a text placeholder by default (and file URIs nested in FunctionResponse.parts are stripped); set file_uri_policy on A2aAgentExecutorConfig or A2aRemoteAgentConfig with FileUriPolicy.allow_prefixes(...) or FileUriPolicy.allow_all() to opt in. ( c6e23e1 , cd370b4 ) AgentEngineSandboxCodeExecutor stores sandbox bindings in process : To prevent callers from modifying session state to redirect code execution into another sandbox accessible to the server, sandbox bindings are now held in per-instance memory instead of session.state['sandbox_name'] , so pre-seeded session.state['sandbox_name'] is ignored and auto-created sandboxes are no longer shared across processes or replicas; configure sandbox_resource_name explicitly to share a sandbox across replicas. ( 80e438b ) ModelArmorPlugin buffers SSE chunks until output screening : To prevent unscreened text or grounding metadata from reaching callers before output screening completes, partial SSE chunks are held back when output screening is configured and only the aggregated final response is screened and emitted. ( 89a764e ) Behavior changes GeminiDecisionsClassifier defaults to gemini-decision-2 : Both the Gemini Developer API and Vertex AI ( global , us , and eu ) now default to gemini-decision-2 instead of gemini-decision-1 and gemini-decision-exp ; callers who tuned thresholds against gemini-decision-1 can pass model=\"gemini-decision-1\" or recalibrate for gemini-decision-2 . ( 56beb33 ) Deprecations and dependency updates FsspecArtifactService requires gcsfs &gt;= 2026.12.0 for GCS saves ( @experimental ) : Saving to gs:// with an older gcsfs now raises ImportError ; upgrade gcsfs to 2026.12.0 or newer. ( e3231dc ) GkeCodeExecutor sandbox mode updated for k8s-agent-sandbox &gt;= 0.5 : GkeCodeExecutor(executor_type=\"sandbox\") now targets k8s-agent-sandbox &gt;= 0.5,&lt;2 ( SandboxWarmPool ) and raises ValueError or ValidationError when an empty or None warmpool or template is passed explicitly ( sandbox_template still defaults to \"python-sandbox-template\" ); upgrade k8s-agent-sandbox if pinned below 0.5 and migrate from deprecated sandbox_template to sandbox_warmpool . ( da232f8 ) a2a_experimental deprecated : Applying @a2a_experimental now unconditionally emits a DeprecationWarning ; remove it or migrate to experimental(FeatureName.X) from google.adk.features . ( 5035d67 ) All changes Features a2a: add FileUriPolicy to control which A2A file URIs reach the model ( cd370b4 ) add opt-in successive halving scheduler to GridSearchAgentOptimizer ( a6ece03 ) artifacts: add get_authenticated_url and get_signed_url to FsspecArtifactService ( 444893e ) artifacts: require gcsfs 2026.12.0 or newer for GCS saves ( e3231dc ) cap MCP output schemas at 16,384 chars, add include_output_schema ( cecb9de ) classifiers: ask several questions in one ClassifierNode call ( 2b46f66 ), closes #8531 classifiers: call the Decisions API on Vertex AI from GeminiDecisionsClassifier ( 72988bf ), closes #8533 classifiers: default GeminiDecisionsClassifier to gemini-decision-2 ( 56beb33 ) environment: add BaseEnvironment.release() ( d7a9a0a ) firestore: add ADK client info to default Firestore clients ( 6d44e79 ) models: warn when ANY mode is used with grounding-only tools ( 5eabd69 ) store a SqliteSessionService.append_events batch in one transaction ( 978e460 ) support App in to_mcp_server ( 2255add ) support pre-populated session events in SessionInput ( 9101195 ), closes #4896 tools: identify the calling tool in Gemini Data Analytics API requests ( fba0a86 ) update live system instructions and tools when state changes or a turn ends ( 11def2b ) workflow: add should_retry and get_retry_delay methods on RetryConfig ( c806aed ) Bug Fixes a2a: give RemoteA2aAgent's own error events an error_code ( 62b135e ), closes #8160 a2a: scope is_user_input metadata to genuine user parts ( 0a9d846 ) a2a: stop passing caller-chosen file URIs to the model ( c6e23e1 ) accept a skill.md manifest in GCS skill directories ( dae3482 ), closes #7842 accept list-typed mapping schemas under Pydantic 2.14 ( cbdebcb ) add optional ADK_API_TOKEN Bearer auth middleware ( b7ce6b2 ) agents: log only environment ID or type in ManagedAgent ( 7b4b033 ) allow configurable truncation limits in LoggingPlugin ( c4b62fe ), closes #6056 allow google-cloud-discoveryengine below 1 in the extras ( 21aa1c6 ), closes #8056 apply rewind deltas in InMemoryMemoryService.add_events_to_memory ( 9ffb624 ) artifacts: encode app and user ids in sessionless in-memory keys ( 5630c88 ) artifacts: write every GCS bucket type with one pipe_file call ( c3578d2 ) auth: validate and pin server-issued OAuth2 state on resume ( 70ea649 ) bound JSON schema reference depth and expansions ( 5722135 ) cache: prevent inflated cache sizing on multi-hop continuations ( 4f97807 ) compare session keys exactly on MySQL and MariaDB ( 2d24fd9 ) count tool calls and results when sizing a context cache ( 2e10afc ) decode XML references in DOCX artifacts ( 5d64b2a ) deps: allow OpenAI SDK 3.x ( 95661be ), closes #8099 drop malformed streamed function calls in interactions ( 7f577eb ) enable built-in and function tool combination on Gemini 3+ ( 84b0a44 ) enable output_schema_and_tools for unmapped Vertex Gemini ( b41a974 ) eval: count streamed model generations once across chunks ( decea13 ), closes #7351 eval: keep three-argument EvalSetResultsManager subclasses working ( 0d3e185 ) eval: retry client-side timeouts in LLM judge evaluators ( 51d74ba ) eval: treat efficiency metrics as lower is better in min_over_runs ( 5d9f3df ), closes #8165 evaluation: avoid mutating caller inference results in LocalEvalService.evaluate ( 00c2a6f ), closes #7874 events: treat adk_request_confirmation calls as interrupts when long_running_tool_ids is missing ( 17717fe ) features: gate Pydantic models on model_validate too ( 07c3350 ) finalize callback responses in support_cfc ( dfb8b68 ) firestore: bound FirestoreMemoryService.search_memory to one query ( a293753 ) flows: derive stateful execution ID from app, user, and session ( 91ee804 ) flows: skip non-relayable peer events for include_contents='none' ( 0559918 ), closes #7813 #7814 hold back SSE deltas in ModelArmorPlugin until output screening ( 89a764e ) include HTTP 529 in transient retry and fallback status codes ( bd2b78b ) keep a required None when dumping validated schema output ( 6de0de6 ), closes #8047 keep config env_vars when --otel_to_cloud is set ( 4984c84 ), closes #7969 keep distinct RAG memory events that share a timestamp ( 93ecda3 ) keep environment simulation state per session ( 526e379 ), closes #8040 keep metadata-only A2A messages in convert_a2a_message_to_event ( 3a5027d ), closes #5185 keep rewound turns out of Interactions API chaining ( 85662c9 ), closes #7820 keep schema defaults for fields missing from a resume answer ( 60e567b ) keep source partial when on_event_callback replacement sets None ( 2e7259d ) keep structured output JSON serializable ( f530127 ) keep the API error when a streaming request is rejected ( d95678c ) keep workflow LLM node input out of the buffered session version ( 4f5da8a ) live: propagate caller cancellation during send_task teardown ( 0172246 ) log finalized LLM_REQUEST after before_model_callbacks in BQAA plugin ( 4fcf00d ), closes #8484 map OCI finish reasons to LlmResponse.finish_reason ( cb046c5 ) mark Optional tool parameters without a default as required ( e280c0f ) mcp: emit object inputSchema for parameterless tools in adk_to_mcp_tool_type ( f8ae18e ) mcp: pool one MCP session per event loop in MCPSessionManager ( 8f100db ) mcp: propagate caller cancellation during SessionContext.close ( 60cef52 ) mcp: skip mTLS transport for non-HTTPS URLs ( 62dc17e ) mcp: use asyncio.wait in SessionContext.close for clean cancellation ( 85690f8 ) memory: keep combining marks in words in InMemoryMemoryService search ( 50d22fc ), closes #8168 models: map allowed_function_names and VALIDATED in ApigeeLlm ( ca937f7 ), closes #8100 models: quote serialized tool responses in Gemma requests ( 05553b3 ) models: read the streamed function result call id from its step ( a14064c ) narrow schemas to Python types before building a TypeAdapter ( ae27ff8 ) normalize OpenAPI request body media types before encoding ( 44eda10 ) omit reasoning_content in LiteLlm assistant messages for Groq ( 3e70802 ) openai: drop unsupported stop_sequences in the Responses adapter ( 4aed406 ) openai: send the OpenAI Responses system prompt as the first developer message ( 9438237 ) optimization: fix shared agents, planner merge, and duplicate names ( 116767a ) parse rubric verdict by its first token ( a007a1f ), closes #7962 pass a use_as_output child's output to the caller's successors ( f313997 ) pass McpToolset credential_key to the McpTools it creates ( 3100b9f ) preserve and validate auth_config in build_node ( 137176d ) preserve custom_metadata on partial plugin events ( fdb3a86 ) preserve empty containers in streamed function call partial args ( fd5fec1 ) preserve hard-linked output files in ContainerCodeExecutor ( e8503aa ), closes #7906 read every page of an MCP server's tool list ( f17b433 ) reject Apigee tool calls with bad argument deltas ( 354f60c ) reject empty, whitespace-only, and None path parameters in RestApiTool ( 5745c06 ) render function responses in few-shot examples as JSON ( 8a33b06 ) report nonzero container exit codes as errors ( 67d5432 ), closes #8210 resolve toolset credentials before resuming a paused tool call ( 5b3096e ) restore single-turn node input when resuming a workflow ( b207369 ), closes #7650 return None from plugin callbacks that did not handle the event ( 372c89a ), closes #7390 run synchronous Google Cloud toolset functions in a worker thread ( d78434e ) runner: raise ValueError on empty LlmAgent session without input ( af59868 ), closes #7934 send v1beta per request for default Gemini API clients ( 19e61f7 ) serialize event actions in JSON mode for A2A metadata ( 2139500 ) serialize non-JSON tool values in eval judge prompts ( 083cbfa ) serialize rich Python types in to_user_content ( d42044e ), closes #8240 sessions: let an idle BufferedSessionService's closed event loop be garbage collected ( f56cef2 ) skip a tool whose prefixed name matches a framework tool ( 624374a ) skip empty event buckets when converting a session to eval cases ( 87bf592 ) skip up-to-date BigQuery analytics views and parallelize view setup ( de169d9 ), closes #8470 stop dropping state and artifact deltas in legacy A2A converter ( 99e8524 ) stop passing deprecated plugins= to the eval Runner without an App ( 92eb097 ) store Agent Engine sandbox bindings in process ( 80e438b ) store non-native app: and user: state as JSON-safe values ( 8ae0d4e ) support mariadb dialect in session schemas ( 643b7d0 ) tell the model when a RestApiTool response body is empty ( aebfa18 ) tolerate files removed by concurrent artifact deletion ( ea228e2 ) tools: keep docx paragraphs whole at p-prefixed XML tags ( e86cf9a ), closes #8177 treat session_id=None as the user namespace in artifact services ( 8834257 ) update GkeCodeExecutor sandbox mode for k8s-agent-sandbox &gt;= 0.5 ( da232f8 ), closes #7716 use final text when a finish_task response has no matching call ( c1326e0 ) validate a graph passed to Workflow directly ( 2fbd38d ), closes #8090 validate resource names and locations used in request URLs ( 7c28c38 ) warn when VertexAiSessionService gets multiple app names ( 678d887 ) workflow: do not replay failed attempt result on resume ( 84e103b ) workflow: enforce transfer target eligibility in transfer routing ( edf3caa ) workflow: pause ToolNode when a before_tool_callback requests confirmation or auth ( 5c67a37 ) workflow: preserve item rerun_on_resume across Node.model_copy ( b454d28 ) workflow: repopulate non-exchangeable credentials on confirmation resume ( 8aac65e ) Performance Improvements avoid importing optional a2a modules in build_node ( 1ae8dd3 ), closes #7767 cut late turns of multi-agent sessions by 9-16% ( 2d7f265 ) Documentation add a sample for live context updates ( 0c7129e ) classifiers: show full Workflow routing example in GeminiDecisionsClassifier guide ( e54d6a9 ) fix OAuth exchange timing in tool auth guide ( 8be84c4 )",
+      "pub_dt": "2026-12-17T00:11:34+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.1618,
+          "level": "NONE",
+          "reason": "below_threshold(0.1618)",
+          "new_facts": [],
+          "facts_sim": 0.0575,
+          "title_sim": 0.3333
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "source": "Kubernetes Blog",
+      "source_kind": "k8s",
+      "published_time": "2026-12-16T00:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文明确提到该版本特性能够为人工智能工作负载（如 AI agents 经常需要为短期任务启动新容器）提供支持，因此归入 AI 领域。",
+      "event_summary": "Kubernetes v1.38 发布，本次版本包含 69 项增强功能，其中 12 项升级为稳定版、28 项进入 Beta 版、29 项进入 Alpha 版。重点更新包括 Pod 级资源与原地调整大小、DRA 分区设备、WebSocket 流式传输默认启用等。",
+      "core_facts": [
+        "Kubernetes v1.38 共包含 69 项增强，其中 12 项升级为稳定版、28 项升级为 Beta 版、29 项进入 Alpha 版。",
+        "Pod 级资源和原地 Pod 级调整大小在 Kubernetes v1.38 中升级为稳定版，并在 Linux 节点上默认启用。",
+        "动态资源分配（DRA）中的分区设备功能在 Kubernetes v1.38 中升级为稳定版，DRAPartitionableDevices 特性门控现已锁定开启。",
+        "kubectl 的 WebSocket 流式传输在 v1.38 中升级为稳定版，相应的 API 服务器和 kubelet 特性门控不再能被禁用。"
+      ],
+      "fact_quotes": [
+        "This release consists of 69 enhancements. Of those enhancements, 12 have graduated to Stable, 28 have graduated to Beta, and 29 are entering Alpha.",
+        "Both Pod-level resources and in-place Pod-level resize graduate to Stable in Kubernetes v1.38 and are enabled by default on Linux nodes.",
+        "This feature graduates to Stable in Kubernetes v1.38, and the DRAPartitionableDevices feature gate is now locked on.",
+        "With the feature graduating to Stable in v1.38, the corresponding API server and kubelet feature gates can no longer be disabled."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "通过 Pod 级资源配置与原地调整大小（KEP 2837 和 KEP 5419），允许为整个 Pod 定义资源预算并直接在不重建 Pod 的情况下调整 CPU 与内存请求和限制，降低了工作负载变更时的运维开销。",
+        "动态资源分配（DRA）引入分区设备（KEP 4815），允许设备驱动程序通告物理设备的不同分区方式，使得工作负载可以请求比整个物理设备更小的分区，优化了硬件资源利用率。",
+        "将 streaming 连接从 SPDY 迁移到 WebSockets（KEP 4006）以提高与现代代理和负载均衡器的兼容性，目前相关 API 服务器和 kubelet 特性门控已被锁定开启，且 SPDY 回退机制正在被移除。"
+      ],
+      "impact": [
+        "提升了 Kubernetes 集群对 AI 智能体、机器学习训练等分布式工作负载的支持能力，特别是在动态容器创建和拓扑感知调度方面。",
+        "通过将关键网络流转协议由陈旧的 SPDY 升级为标准的 WebSocket，增强了云原生网络连接在现代化代理和负载均衡器环境下的兼容性与安全性。"
+      ],
+      "stack_relations": [
+        "对于基于 Spring AI 构建的智能体和 Java Agent 微服务集群，其底层底座在 Kubernetes v1.38 中对动态 Pod 及动态容器（Dynamic Containers）的支持可以显著改善 AI 任务频繁启动短期容器的性能和资源复用效率。"
+      ],
+      "follow_ups": [
+        "关注后续版本中动态 Pod（Dynamic Pods）从 Alpha 向 Beta 的演进情况，评估其对 AI 智能体场景下容器复用率的实际提升效果。",
+        "验证在生产环境中升级至 Kubernetes v1.38 后，Pod 原地调整大小（in-place resize）在 containerd 和 CRI-O 运行时上的稳定性表现。"
+      ],
+      "score": 86.2,
+      "breakdown": {
+        "R": 80,
+        "I": 85,
+        "T": 90,
+        "A": 85,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R 分数基于 Kubernetes 作为云原生底座与 AI/Java 微服务运行环境的间接关联；I 分数基于 Kubernetes 新版本对整个云原生生态及 AI 工作负载的重要升级；T 分数基于发布日期为 2026 年 12 月 16 日的最新版本公告；A 分数基于 Pod 原地调整大小、DRA 分区设备等前沿架构改进；C 分数基于官方 Kubernetes 博客的完整一手正文。",
+      "dedupe_key": "Kubernetes v1.38 release Lotus of the Heart",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Kubernetes v1.38 发布，本次版本包含 69 项增强功能，其中 12 项升级为稳定版、28 项进入 Beta 版、29 项进入 Alpha 版。重点更新包括 Pod 级资源与原地调整大小、DRA 分区设备、WebSocket 流式传输默认启用等。",
+      "technical_interpretation": [
+        "通过 Pod 级资源配置与原地调整大小（KEP 2837 和 KEP 5419），允许为整个 Pod 定义资源预算并直接在不重建 Pod 的情况下调整 CPU 与内存请求和限制，降低了工作负载变更时的运维开销。",
+        "动态资源分配（DRA）引入分区设备（KEP 4815），允许设备驱动程序通告物理设备的不同分区方式，使得工作负载可以请求比整个物理设备更小的分区，优化了硬件资源利用率。",
+        "将 streaming 连接从 SPDY 迁移到 WebSockets（KEP 4006）以提高与现代代理和负载均衡器的兼容性，目前相关 API 服务器和 kubelet 特性门控已被锁定开启，且 SPDY 回退机制正在被移除。"
+      ],
+      "impact_analysis": [
+        "提升了 Kubernetes 集群对 AI 智能体、机器学习训练等分布式工作负载的支持能力，特别是在动态容器创建和拓扑感知调度方面。",
+        "通过将关键网络流转协议由陈旧的 SPDY 升级为标准的 WebSocket，增强了云原生网络连接在现代化代理和负载均衡器环境下的兼容性与安全性。"
+      ],
+      "stack_correlation": [
+        "对于基于 Spring AI 构建的智能体和 Java Agent 微服务集群，其底层底座在 Kubernetes v1.38 中对动态 Pod 及动态容器（Dynamic Containers）的支持可以显著改善 AI 任务频繁启动短期容器的性能和资源复用效率。"
+      ],
+      "follow_up_observations": [
+        "关注后续版本中动态 Pod（Dynamic Pods）从 Alpha 向 Beta 的演进情况，评估其对 AI 智能体场景下容器复用率的实际提升效果。",
+        "验证在生产环境中升级至 Kubernetes v1.38 后，Pod 原地调整大小（in-place resize）在 containerd 和 CRI-O 运行时上的稳定性表现。"
+      ],
+      "tech_tags": [
+        "K8s"
+      ],
+      "description": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and the vibrant support from our community. This release consists of 69 enhancements. Of those enhancements, 12 have graduated to Stable, 28 have graduated to Beta, and 29 are entering Alpha. Release theme and logo 2026 dawned under the clear spring skies of ハル (Haru) (v1.36) and wound its way up the Himalayan trails of Garhwal (v1.37). Now, as the year comes to a close, we come down from the peaks to still water, where the Hridaya Kamalam, the Lotus of the Heart, blooms. Inspired by the South Indian tradition of Kolam 1 , the geometric art drawn at the doorsteps of homes, the Lotus of the Heart reimagines the Kubernetes logo we all know and love. The Hridaya Kamalam kolam is drawn in a single unbroken line that loops around every dot and closes back where it began, much like our community, which carries each release straight into the next without ever breaking the streak. Kubernetes v1.38 also arrives on the first day of Margazhi (மார்கழி), the winter month of the Tamil calendar 2 . For the next thirty days, people across South India will wake before dawn to draw their biggest, most elaborate kolams of the year, with each house greeting the sunrise with a pattern at its door. We think that's a fitting season for a release to bloom. Kubernetes v1.38 is our Margazhi kolam. One unbroken line drawn by thousands of hands that keep the community going. Thank you to everyone who helped draw it! 1. Kolam (கோலம்) in Tamil is also called Kolam (കോലം) in Malayalam, Muggu (ముగ్గు) in Telugu, and Rangoli (ರಂಗೋಲಿ) in Kannada. 2. Also called Dhanu (ധനു) in Malayalam, Dhanurmasam (ధనుర్మాసం) in Telugu, and Dhanurmasa (ಧನುರ್ಮಾಸ) in Kannada. Spotlight on key updates Kubernetes v1.38 is packed with new features and improvements. Here are a few select updates the Release Team would like to highlight! Stable: Pod-level resources and in-place Pod-level resize Instead of specifying resource requests and limits for every container in a Pod, you can now define a shared budget for CPU, memory and hugepages using spec.resources . Containers within the Pod can even share these resources. If the resource requirements of your workload change you can also adjust the Pod's CPU and memory requests and limits without recreating it. Both Pod-level resources and in-place Pod-level resize graduate to Stable in Kubernetes v1.38 and are enabled by default on Linux nodes. If your nodes use LimitedSwap , make sure to read about the change in swap behavior before upgrading. This work was done as part of KEP #2837 and KEP #5419 , led by SIG Node . Stable: DRA partitionable devices A lot of the times a workload needs a GPU but it doesn't really need the entire GPU. With support for partitionable devices in Dynamic Resource Allocation (DRA), device drivers can advertise different ways of partitioning a physical device. Workloads can request a whole device or a smaller partition and the scheduler ensures that conflicting partitions are not allocated at the same time. This feature graduates to Stable in Kubernetes v1.38, and the DRAPartitionableDevices feature gate is now locked on. This work was done as part of KEP #4815 , led by SIG Scheduling . Stable: WebSocket streaming in kubectl Commands like kubectl exec , attach , cp and port-forward stream data between the client and a Pod. Kubernetes has been moving these connections from SPDY to WebSockets to improve compatibility with modern proxies and load balancers. kubectl has preferred WebSockets over SPDY by default for exec , attach and cp since v1.30, and for port-forward since v1.31. With the feature graduating to Stable in v1.38, the corresponding API server and kubelet feature gates can no longer be disabled. This work was done as part of KEP #4006 , led by SIG API Machinery . Beta: Workload-aware scheduling Scheduling Pods independently isn't always sufficient for distributed workloads such as machine learning training jobs. This is because a workload might need a minimum number of Pods to be scheduled together or it might need those Pods to run within the same network topology domain to reduce communication latency. Workload-aware scheduling (WAS) lets Kubernetes take these requirements into account when making scheduling and preemption decisions. Gang scheduling and workload-aware preemption graduated to Beta in v1.37. This release builds on that work by graduating topology-aware scheduling, the CompositePodGroup API, reusable scheduling APIs for workload controllers, and Job integration to Beta. You can now express scheduling requirements for a Job directly through its spec.scheduling field. Workload-aware scheduling remains opt-in in v1.38. This work was done as part of several KEPs, including KEP #4671 , KEP #5710 , KEP #5732 , KEP #6012 , KEP #6089 and KEP #5547 , led by SIG Scheduling and SIG Apps . Alpha: Dynamic Pods Once a Pod is created most of its spec can't change. This can be limiting for workloads such as AI agents that frequently need to start new containers for short-lived tasks. Rather than creating and initializing a new Pod for every task, these workloads could benefit from reusing an existing Pod. Kubernetes v1.38 introduces two Alpha features that make this possible through the new pods/dynamic subresource. In clusters with the DynamicContainers feature gate enabled, Kubernetes allows you to add and remove regular containers in eligible running Linux Pods. The DynamicNodeLocalEphemeralVolumes feature gate extends this functionality to node-local ephemeral volumes such as emptyDir , configMap and secret . This work was done as part of KEP #5972 and KEP #6395 , led by SIG Node and SIG Storage . Features graduating to Stable Here are some of the enhancements that graduated to Stable (also known as General Availability ). This release includes a total of 12 enhancements promoted to Stable. For a full list, see the Graduations to Stable . Streaming list for informers Listing a large collection has long been a good way to push kube-apiserver into using a lot of memory. In big clusters, a handful of list requests is enough to cause trouble. With this feature, informers no longer page through the data from etcd. They open a watch that is fulfilled from the API server's watch cache and receive the existing objects as a stream. The stream ends with a bookmark event, which tells the informer it is in sync. Introduced as Alpha in v1.27 and Beta in v1.32, it graduates to Stable in v1.38. The WatchList and WatchListClient feature gates are now locked on. In a 5000-node scale test with compression enabled, the P99 latency of the streamed pod list dropped from 60 seconds (the highest value the histogram can record) to about 30 seconds. This work was done as part of KEP #3157 led by SIG API Machinery . Transition from SPDY to WebSockets kubectl exec , attach , cp and port-forward need a connection that streams data in both directions, and for years that has meant SPDY/3.1. SPDY has been deprecated since 2015, and many proxies and load balancers don't support it. These commands now try a WebSocket connection first and fall back to SPDY when the server can't handle it. The API server translates or tunnels the stream, using the new v5.channel.k8s.io and v2.portforward.k8s.io subprotocols. Introduced as Alpha in v1.29, with remote command streaming reaching Beta in v1.30 and port-forward in v1.31, the feature graduates to Stable in v1.38. The API server and kubelet feature gates are locked on, and the two kubectl environment variables that let users opt out of WebSockets are removed. This work was done as part of KEP #4006 led by SIG API Machinery . kuberc is now Stable Your kubeconfig holds cluster addresses and credentials, which is not the best place for personal habits. The optional kuberc file keeps user preferences separate. It lets you define your own command aliases and default flag values. Flags typed on the command line still take precedence over the defaults. It also lets you set a policy for which credential plugins kubectl may run, including an allowlist. The kubectl kuberc command can view and edit the file. Introduced as Alpha in v1.33 and Beta in v1.34, kuberc graduates to Stable in v1.38. Stable kuberc files use the kubectl.config.k8s.io/v1 API version. kubectl still reads files that use v1alpha1 or v1beta1 , but those versions are deprecated. This work was done as part of KEP #3104 led by SIG CLI . Pod-level resources and in-place resize Pod-level resources and in-place resizing of those values, covered in the spotlight above, both graduate to Stable in v1.38. Pod-level resources was introduced as Alpha in v1.32 and reached Beta in v1.34, and in-place resize was introduced as Alpha in v1.35 and reached Beta in v1.36. Resizing needs a container runtime that implements UpdatePodSandboxResources , which containerd and CRI-O do. This work was done as part of KEP #2837 and KEP #5419 led by SIG Node . DRA features graduating to Stable DRA: partitionable devices Partitionable devices , covered in the spotlight above, lets a DRA driver advertise a device together with its possible partitions, even when those partitions overlap, and the scheduler makes sure it never hands out two that conflict. The KEP's two main use cases are creating NVIDIA MIG partitions on demand and scheduling multi-host TPUs. Introduced as Alpha in v1.33 and Beta in v1.36, it graduates to Stable in v1.38. This work was done as part of KEP #4815 led by SIG Scheduling . DRA: consumable capacity Consumable capacity lets independent ResourceClaims, even from unrelated Pods or different namespaces, each take a share of the same device. Before, sharing meant several Pods referencing one claim that already held the allocation. A claim now states how much capacity it needs. The scheduler keeps the total across claims within what the device offers and applies any requestPolicy the driver defines, such as a minimum amount per claim. A distinct attribute constraint stops a single claim from getting the same shareable device twice when that isn't wanted. Introduced as Alpha in v1.34 and Beta in v1.36, it graduates to Stable in v1.38. This work was done as part of KEP #5075 led by SIG Scheduling . DRA: device binding conditions Device binding conditions lets the scheduler hold off binding a Pod until an external infrastructure resource reports that it is ready. This helps with devices that need time to prepare, such as fabric-attached GPUs or FPGAs that must be reprogrammed. Devices declare BindingConditions and BindingFailureConditions , and the scheduler checks them in the PreBind phase. If preparation fails, the allocation can be cleared and the Pod scheduled again. Introduced as Alpha in v1.34 and Beta in v1.36, it graduates to Stable in v1.38. This work was done as part of KEP #5007 led by SIG Scheduling . Features graduating to Beta Support for TLS credentials in gRPC probes The gRPC health probe in Kubernetes supported sending health probes to gRPC in plaintext. When users wanted to use TLS, they needed workarounds. This feature introduces the support for TLS connection mode to the gRPC probe to use TLS without certificate verification. You can configure this behavior by setting mode: TLS in your probe's grpc configuration alongside port and service . In v1.38, this feature graduates from Alpha to Beta. This work was done as part of KEP #4939 , led by SIG Node . CRI List streaming CRI's List* RPCs return results in a single response. On nodes running a very large pool of containers and pods, responses can exceed the gRPC message limit. This feature adds new streaming RPCs (such as StreamContainers and StreamPodSandboxes) that stream results one item at a time to avoid hitting the gRPC message size limits while maintaining backward compatibility. In v1.38, this feature graduates from Alpha to Beta. This work was done as part of KEP #5825 , led by SIG Node . Container Stop Signals Before this feature, you could only define STOPSIGNAL in container image files, which your container runtime uses to stop your container. This comes with a limitation for pre-built images where you can't define or introduce a change to it. This feature adds support for setting a custom stop signal for containers in the Pod specification. In v1.38, this feature graduates from Alpha to Beta. This work was done as part of KEP #4960 , led by SIG Node . Windows CPU and memory affinity Kubernetes v1.38 brings CPU, Memory and Topology Manager support for Windows nodes to Beta. This allows Windows workloads to make use of CPU and memory affinity, particularly when multiple workloads are sharing a node. With this enhancement, kubelet can assign CPU affinity to Windows containers and use it to influence memory locality. The Topology Manager coordinates these allocations based on node’s hardware topology. Memory locality is best effort, since Windows does not guarantee NUMA-local memory allocation. The WindowsCPUAndMemoryAffinity feature gate is enabled by default in v1.38. CPU and memory affinity are applied only when administrators configure the corresponding manager policies. This work was done as part of KEP #4885 , led by SIG Windows . API server write throughput improvements Kubernetes v1.38 includes newly Beta changes to improve API server write throughput, with the ConsistentGetFromCache feature gate enabled by default. The enhancement reduces memory allocations in kube-apiserver when handling write requests. Consistent get requests and retries after transaction conflicts can be served from the watch cache instead of fetching objects directly from etcd. This means kube-apiserver can reuse objects that are already decoded in memory, instead of fetching and decoding them again. These changes help reduce the work kube-apiserver and etcd need to do when handling write traffic, especially during traffic spikes or disruptions. This work was done as part of KEP #6404 , led by SIG API Machinery . New features in Alpha Per-container ulimits configuration Ulimits are inherited from the container runtime, which in turn inherits them from the host operating system or systemd configuration, so users cannot configure them for individual containers. Workloads with specific resource requirements often need finer control. For instance, high-concurrency servers may require higher limits for open files or processes than the runtime defaults. Without native support, users rely on workarounds that lack portability, security, and scalability in multi-tenant clusters. Kubernetes v1.38 adds a ulimits field to the Container SecurityContext, letting users set POSIX resource limits (rlimits) such as nofile (open files), nproc (process count), and memlock per container. This work was done as part of KEP #5758 led by SIG Node . API server authentication to admission webhooks By default, kube-apiserver does not authenticate itself to admission webhooks, so any entity with service network access can send requests to a webhook endpoint and impersonate kube-apiserver. CVE-2025-1974 in the ingress-nginx admission controller demonstrated real-world consequences of this class of vulnerability. Existing options such as client certificates or bearer tokens require manual credential management and an API server restart to change. Kubernetes v1.38 lets kube-apiserver and aggregated API servers authenticate themselves to admission webhooks, without requiring manual credential configuration. They present a short-lived service account token bound to the webhook configuration, which webhooks can verify using a new token verification library for client-go and controller-runtime. Existing kubeconfig-based webhook authentication setups continue to work without modification. This work was done as part of KEP #6060 led by SIG Auth . Workload-aware scheduling for Deployments Long-running inference services, such as multi-GPU model servers and disaggregated prefill/decode pipelines, commonly run as Deployments and require all replicas to be placed atomically to avoid wasting accelerator capacity on partially placed groups. Previously, the only native path to gang-schedule a Deployment was to manually create a PodGroup and inject its name into the Pod template. This approach is fragile: a Pod created before its referenced PodGroup exists hangs silently in Pending with no event or error. Kubernetes v1.38 integrates workload-aware scheduling into Deployments through a user-facing spec.scheduling field (gated behind WorkloadWithDeployment , which requires GenericWorkload ), allowing users to express scheduling intent such as gang scheduling, topology placement, disruption handling, and DRA resource claims. The Deployment and ReplicaSet controllers now manage Workload and PodGroup lifecycles automatically. In this alpha release, gang scheduling requires the Recreate strategy ( RollingUpdate with gang scheduling is rejected at admission). This work was done as part of KEP #6276 , led by SIG Apps . Named rules for Job pod failure policies Higher-level APIs such as JobSet use Jobs as building blocks and need to distinguish different types of Job failures. Before this change, different pod failure policy rules targeting different failure modes all used the same generic PodFailurePolicy condition reason, so users could not identify which rule caused a Job failure. Kubernetes v1.38 adds an optional name field to PodFailurePolicyRule in the Job API. When a rule with action: FailJob matches a failed Pod, the Job controller includes the rule name in the Job failure condition message. The PodFailurePolicy condition reason and the existing matching and action semantics are preserved. This work was done as part of KEP #4443 led by SIG Apps . EvictionRequest API Evicting a Pod isn't always as simple as terminating it. Applications may be in the middle of important work, such as data migration or cleanup, and tools like kubectl drain rely on API-initiated eviction, which is application-agnostic. Kubernetes v1.38 introduces new declarative APIs called EvictionRequest and Eviction behind the EvictionRequestAPI feature gate, whose purpose is to coordinate the eviction of a Pod from a node. They create a contract between the eviction requester, the Pod, and the responder. Pods carry a new .spec.evictionResponders field, which allows multiple actors to take an action before the Pod is terminated, such as migrating data or waiting for important computations to complete. The responder with the highest priority is executed first. If there is no responder, or responders stop making progress, the eviction falls back to the existing API-initiated eviction, taking PodDisruptionBudgets into consideration. This work was done as part of KEP #4563 led by SIG Node . Other notable changes Stable: IP/CIDR validation improvements Kubernetes has accepted any string that Go's net.ParseIP and net.ParseCIDR would parse, including some that different parsers read differently. Go versions before 1.17 read 012.000.001.002 as 12.0.1.2 , while libc-based code reads it as octal 10.0.1.2 . That gap is behind CVE-2021-29923 . Stricter validation now rejects IPv4 addresses with leading zeros, IPv4-mapped IPv6 addresses such as ::ffff:1.2.3.4 , and ambiguous CIDRs such as 192.12.2.8/24 where a network address is expected. Introduced as Alpha in v1.33 and Beta in v1.36, it graduates to Stable in v1.38. The StrictIPCIDRValidation feature gate has been on by default since Beta, and the API server has warned about such values for several releases. Since this can reject values that used to be accepted, check before upgrading: Look for API server warnings saying a value &quot;will be considered invalid in a future Kubernetes release&quot;. Search manifests, Helm charts and automation for leading-zero or ::ffff: addresses, for example in dnsConfig.nameservers , hostAliases , loadBalancerSourceRanges and clusterIPs . Check templates that recreate Pods, such as DaemonSets, and third-party controllers that write IPs. A Pod whose template holds an invalid value can't be recreated. Existing objects keep working. Invalid values already stored can stay as long as an update doesn't touch them, but new or changed values must be valid. Endpoints and EndpointSlices are stricter: invalid addresses stay only if the whole subsets or endpoints list is unchanged. To fix a value, write it in canonical form, such as 5.6.7.8 instead of 05.06.07.08 . This work was done as part of KEP #4858 led by SIG Network . Beta: HTTP/2 cleartext (h2c) container probes Kubernetes v1.38 graduates support for HTTP/2 cleartext (h2c) in container probes to Beta. This is useful for applications that use HTTP/2 without TLS inside the cluster, such as gRPC-based services. Before this feature, kubelet’s HTTP probes could only use HTTP/1.1 for cleartext requests. This meant that applications had to run a separate HTTP/1.1 port for probes or use a TCP probe, which only checks if the port is open. With this enhancement, users can set protocol: HTTP2 in their existing httpGet probe configuration. The kubelet can then perform the probe over h2c, without requiring a separate port or changes to how the application serves traffic. This work was done as part of KEP #5999 , led by SIG Node and SIG Network . Beta: Workload-aware preemption now uses the GenericWorkload feature gate With workload-aware preemption , Kubernetes can preempt a whole PodGroup together instead of treating each Pod individually. This is useful for workloads like AI training jobs, where Pods need to run together. With Pod-based preemption, preempting a single Pod could leave the rest of the workload running without making any progress. Workload-aware preemption lets users set the priority of a PodGroup and define how it can be disrupted. Then the scheduler can make room for higher-priority workloads while avoiding unnecessary disruptions. In v1.38 the PodGroupPreemptionPolicy feature gate is merged into GenericWorkload , so both capabilities are now managed under the same feature gate. This work was done as part of KEP #5710 , led by SIG Scheduling . Alpha: Leader election recovery for controller managers Kubernetes controller managers use Lease-based leader election to provide mutual exclusion. When Lease renewal fails for longer than the configured RenewDeadline , the controller manager exits. As a consequence, temporary kube-apiserver or etcd unavailability amplifies into larger interruptions, forcing every controller to rebuild its caches and restart its reconciliation. Kubernetes v1.38 introduces an opt-in recovery mode, behind the LeaderElectionRecovery feature gate, built around a write gate that is only open when the controller manager is the leader. The write gate is a transport wrapper that the controller manager applies to the clients its controllers use. While the gate is closed, only safe HTTP methods (GET, HEAD, OPTIONS, TRACE) pass, every other request is rejected, and any in-flight write requests are cancelled. Losing the lease no longer forces the process to exit. Instead, the election loop keeps running with the same identity, and if a later renewal succeeds, the controller manager reopens the gate. The controllers never stopped, so reconciliation simply resumes with the existing caches. This work was done as part of KEP #6361 led by SIG API Machinery . Choose the key algorithm for kubelet certificates The kubelet configuration file has two new fields, clientCertificateKeyAlgorithm and serverCertificateKeyAlgorithm , that set the key algorithm for the kubelet's client and serving certificates. You can choose ECDSA P-256 or P-384, RSA, or the post-quantum ML-DSA algorithms. The default stays ECDSA P-256. The fields only take effect when rotateCertificates and serverTLSBootstrap are enabled, respectively. A December 2026 NSA advisory lists elliptic curves other than P-384 and P-521 among the cryptography to replace, so consider setting both fields to ECDSA-P384 . ML-DSA needs the API server's CertificateSigningRequestMLDSA feature gate, which is on by default in v1.38, as well as TLS 1.3 and clients that support it. Before you switch, check that any external signer, CSR approver, or proxy in front of the API server accepts the new key type. This work was done as part of kubernetes/kubernetes#142046 , led by SIG Node and SIG Auth . Graduations, deprecations, and removals in v1.38 Graduations to Stable This lists all the features that graduated to Stable (also known as general availability). For a full list of updates including new features and graduations from Alpha to Beta, see the release notes . This release includes a total of 12 enhancements promoted to Stable: Allow informers for getting a stream of data instead of chunking Introduce kuberc In-Place Pod-Level Resources Resize IP/CIDR Validation Improvements Explicitly Indicating Future Conformance Tests Migrate kubernetes-mixin from kubernetes-monitoring to kubernetes-sigs organization DRA Consumable Capacity Pod Level Resource Specifications Transition from SPDY to WebSockets DRA Device Binding Conditions Publishing ktesting DRA Partitionable Devices Deprecations, removals and community updates As Kubernetes develops and matures, features may be deprecated, removed, or replaced with better ones for the project's overall health. See the Kubernetes deprecation and removal policy for more details on this process. Many of these deprecations and removals were announced in the Kubernetes v1.38 Sneak Peek blog post. kubectl : WebSocket opt-out environment variables removed kubectl has used WebSockets instead of SPDY by default for exec , attach and cp since v1.30, and for port-forward since v1.31. If you needed to, you could switch that off with the KUBECTL_REMOTE_COMMAND_WEBSOCKETS and KUBECTL_PORT_FORWARD_WEBSOCKETS environment variables. Now that the move to WebSockets is Stable in v1.38, both variables are gone. kubectl always tries WebSockets first and only falls back to SPDY when it has to. If your scripts or CI pipelines still set either variable, you can safely delete them. They don't do anything anymore. To learn more, refer to KEP #4006 . kubectl : name removed from kuberc credential plugin allowlist entries kuberc is Stable in v1.38, and it comes with a new kubectl.config.k8s.io/v1 API. In that API, a credential plugin allowlist entry only takes command . The old name alias (deprecated since v1.36) didn't make the cut. If any of your allowlist entries still use name , switch them to command . To learn more, read kubectl user preferences (kuberc) or refer to KEP #3104 . kubectl stops using the /openapi/v2 schema kubectl no longer downloads the deprecated /openapi/v2 document. kubectl apply , create , replace and diff use /openapi/v3 and server-side validation instead, and kubectl explain no longer falls back to v2 when v3 isn't available. The kubectl explain --output=plaintext-openapiv2 option is now deprecated and will be removed in a future release, so if you use it, now is a good time to switch to the default output. See kubernetes/kubernetes#143396 and kubernetes/kubernetes#143328 for details. Removal of the metrics.k8s.io/v1alpha1 and apidiscovery.k8s.io/v2beta1 APIs Two old API versions are gone in v1.38. The metrics.k8s.io/v1alpha1 API was deprecated and unused, so it's been removed. If anything still calls it, move it to metrics.k8s.io/v1 , which went Stable in v1.37. The apidiscovery.k8s.io/v2beta1 aggregated discovery types (and the AggregatedDiscoveryRemoveBetaType feature gate) have also been removed. Clients should use apidiscovery.k8s.io/v2 . See kubernetes/kubernetes#140862 and kubernetes/kubernetes#141208 for details. Pod-level resources: swap behavior changes on LimitedSwap nodes This one is easy to miss. On Linux nodes running cgroup v2 with swapBehavior: LimitedSwap , the kubelet now works out swap limits for Pods that use pod-level resources from the Pod's pod-level memory settings. In practice, that means a Pod whose pod-level memory request equals its memory limit gets no swap at all, for the Pod or any of its containers, even if a container sets a memory request lower than its limit. If you have workloads that rely on swap, check them before you upgrade. To learn more, refer to KEP #2837 . Feature gates removed for long-stable features A batch of feature gates for features that have been Stable and locked on for several releases were removed in v1.38, including DynamicResourceAllocation , NodeSwap , SeparateTaintEvictionController , PodSchedulingReadiness , MatchLabelKeysInPodAffinity , RelaxedEnvironmentVariableValidation , CustomResourceFieldSelectors , CRDValidationRatcheting , ExecProbeTimeout , SystemdWatchdog , KubeletTracing and SupplementalGroupsPolicy . The features themselves aren't going anywhere. Only the switches are gone. If you still set any of these in --feature-gates or a component config file, take them out before you upgrade. The full list is in the release notes . Release notes Check out the full details of the Kubernetes v1.38 release in our release notes . Availability Kubernetes v1.38 is available for download on GitHub or on the Kubernetes download page . To get started with Kubernetes, check out these interactive tutorials or run local Kubernetes clusters using minikube . You can also easily install v1.38 using kubeadm . Release team Kubernetes is only possible with the support, commitment, and hard work of its community. Each release team is made up of dedicated community volunteers who work together to build the many pieces that make up the Kubernetes releases you rely on. This requires the specialized skills of people from all corners of our community, from the code itself to its documentation and project management. We would like to thank the entire release team for the hours spent hard at work to deliver the Kubernetes v1.38 release to our community. The Release Team's membership ranges from first-time shadows to returning team leads with experience forged over several release cycles. A very special thanks goes out to our release lead, Sreeram Venkitesh , for supporting us through a successful release cycle, advocating for us, making sure that we could all contribute in the best way possible, and challenging us to improve the release process. Project velocity The CNCF K8s DevStats project aggregates a number of interesting data points related to the velocity of Kubernetes and various sub-projects. This includes everything from individual contributions to the number of companies that are contributing and is an illustration of the depth and breadth of effort that goes into evolving this ecosystem. In the v1.38 release cycle, which ran for 15 weeks from August 31st, 2026, to December 16th, 2026, contributions to Kubernetes reached a maximum of 328 different companies and 2762 individuals. Source for this data: Companies contributing to Kubernetes Overall ecosystem contributions By contribution we mean when someone makes a commit, code review, comment, creates an issue or PR, reviews a PR (including blogs and documentation), or comments on issues and PRs. If you are interested in contributing, see our getting started page. Event updates Explore the upcoming KubeCons worldwide: KubeCon + CloudNativeCon Europe : March 15–18, 2027, in Barcelona, Spain KubeCon + CloudNativeCon China : May 12–13, 2027, in Shanghai, China KubeCon + CloudNativeCon Japan : August 25–26, 2027, in Yokohama, Japan KubeCon + CloudNativeCon India : September 9–10, 2027, in Bengaluru, India KubeCon + CloudNativeCon North America : November 8–11, 2027, in New Orleans, United States Explore the upcoming Kubernetes Community Days (KCDs) taking place in the first half of 2027: January 2027 KCD Panama : January 22, 2027, in Panama City, Panama February 2027 KCD Florida – Miami : February 19, 2027, in Miami, United States March 2027 KCD Beijing : March 20, 2027, in Beijing, China KCD Bangkok : March 25, 2027, in Bangkok, Thailand April 2027 KCD Washington DC : April 13, 2027, in Washington, DC, United States KCD Cairo : April 16, 2027, in Cairo, Egypt You can find the latest event details at the CNCF Events Page . Upcoming release webinar Join members of the Kubernetes v1.38 Release Team on Wednesday, January 13th, 2027 at [TIME TBD] (UTC) to learn about the release highlights of this release. For more information and registration, visit the event page on the CNCF Online Programs site [LINK TBD]. Get involved The simplest way to get involved with Kubernetes is by joining one of the many Special Interest Groups (SIGs) that align with your interests. If you don't know where to start, join our monthly New Contributor Orientations where we teach the community how the project is structured, and we'll guide you on how to make your first contribution to the project. Read more on how to become a Kubernetes Contributor Read more about what’s happening with Kubernetes on our blog Join us on Slack Follow us on X Follow us on LinkedIn Follow us on Bluesky for the latest updates Join the community discussion on Discuss Post questions (or answer questions) on Stack Overflow Share your Kubernetes End User Story Learn more about the Kubernetes Release Team",
+      "pub_dt": "2026-12-16T00:00:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.083,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4",
+      "source": "InfoQ 中文",
+      "source_kind": "infoq_cn",
+      "published_time": "2026-12-17T23:39:47+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "正文报道了谷歌 DeepMind 发布两款实时语音大模型 Gemini Live 1 和 Gemini Live Duplex 1，属于人工智能与多模态语音大模型领域。",
+      "event_summary": "北京时间 12 月 17 日凌晨，谷歌 DeepMind 正式发布了两款实时语音模型，分别为 Gemini Live 1 和 Gemini Live Duplex 1。其中 Gemini Live Duplex 1 是谷歌首款能够同时看、听、说的全双工模型，支持连续信息流处理；Gemini Live 1 则面向大规模商业化部署，支持多语言、2000 多种音色及长时间对话能力。",
+      "core_facts": [
+        "北京时间 12 月 17 日凌晨，谷歌 DeepMind 正式发布了两款实时语音模型，分别为 Gemini Live 1 和 Gemini Live Duplex 1。",
+        "Gemini Live Duplex 1 是谷歌首款能够同时看、听、说的全双工（Full Duplex）模型，即使正在回答问题，依然能够持续处理用户的声音、摄像头画面以及共享屏幕中的信息。",
+        "Gemini Live 1 面向大规模商业化部署，支持超过 70 种语言、2000 多种预设音色，进一步增强了多语言任务执行、工具调用和长时间对话能力。",
+        "在第三方评测机构 Artificial Analysis 的语音对语音（Speech-to-Speech）综合榜单中，Gemini Live Duplex 1 首次上榜便位居第一，Gemini Live 1 排名第三。"
+      ],
+      "fact_quotes": [
+        "北京时间 12 月 17 日凌晨，谷歌 DeepMind 正式发布了两款实时语音模型，分别为 Gemini Live 1 和 Gemini Live Duplex 1 。",
+        "其中，最受关注的是 Gemini Live Duplex 1，这是谷歌首款能够同时看、听、说的全双工（Full Duplex）模型。即使正在回答问题，它依然能够持续处理用户的声音、摄像头画面以及共享屏幕中的信息。",
+        "另一款 Gemini Live 1 则面向大规模商业化部署，支持超过 70 种语言、2000 多种预设音色，进一步增强了多语言任务执行、工具调用和长时间对话能力。",
+        "在第三方评测机构 Artificial Analysis 的语音对语音（Speech-to-Speech）综合榜单中，Gemini Live Duplex 1 首次上榜便位居第一，Gemini Live 1 排名第三。"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "Gemini Live Duplex 1 采用全双工连续信息流处理机制，将用户输入的语音、实时视频以及自身正在生成的语音整合到一个连续的信息流中进行并行处理，打破了传统的轮次式语音交互系统（Turn-based Dialogue）限制。",
+        "两款模型引入了隐式上下文缓存机制，命中缓存的输入 Token 可以享受 95% 的价格优惠，用于降低长时间、多轮语音对话产生的推理成本。",
+        "Gemini Live Duplex 1 在保持全双工连接时不论用户和 AI 是否说话均会计费且不适用全天候保持在线的应用，同时其纯语音会话和视频会话按分钟计费并对后台推理和工具调用另行收费。"
+      ],
+      "impact": [
+        "全双工实时语音模型推动了在线教育、演讲陪练、方案讨论和远程技术支持等场景中更自然的实时多模态交互体验。",
+        "商业化版本 Gemini Live 1 针对智能客服和电话助手进行了任务完成能力与多语言支持的优化，直接影响企业的客服运营成本和人工转接率。"
+      ],
+      "stack_relations": [
+        "Java Agent 与 Agent 微服务架构可参考 Gemini Live 系列模型在工具调用、多步骤函数调用以及长程对话中的设计思路，提升智能客服与后端系统集成的任务闭环能力。"
+      ],
+      "follow_ups": [
+        "观察 Gemini Live Duplex 1 在 v1beta 接口开放后的实际落地表现与计费策略调整。",
+        "关注后续第三方评测机构对 Gemini Live 系列模型在多语言任务和全双工交互稳定性方面的持续追踪数据。"
+      ],
+      "score": 86.0,
+      "breakdown": {
+        "R": 75,
+        "I": 85,
+        "T": 95,
+        "A": 90,
+        "C": 90
+      },
+      "grade": "重点情报",
+      "score_reason": "R：与智能客服、Agent 微服务及多模态交互技术体系相关，打 75 分；I：谷歌发布的新一代全双工语音大模型在行业内具较高关注度与影响力，打 85 分；T：发布于 2026 年 12 月 17 日，时效性极强，打 95 分；A：全双工连续信息流处理与隐式上下文缓存展现了较高的技术先进性，打 90 分；C：源自 InfoQ 报道及谷歌官方发布，数据有据可查，打 90 分。",
+      "dedupe_key": "谷歌发布Gemini Live 1与Gemini Live Duplex 1实时语音大模型",
+      "cross_verified_publishers": 3,
+      "cross_publishers": [
+        "eu.36kr.com",
+        "36kr",
+        "36氪"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "北京时间 12 月 17 日凌晨，谷歌 DeepMind 正式发布了两款实时语音模型，分别为 Gemini Live 1 和 Gemini Live Duplex 1。其中 Gemini Live Duplex 1 是谷歌首款能够同时看、听、说的全双工模型，支持连续信息流处理；Gemini Live 1 则面向大规模商业化部署，支持多语言、2000 多种音色及长时间对话能力。",
+      "technical_interpretation": [
+        "Gemini Live Duplex 1 采用全双工连续信息流处理机制，将用户输入的语音、实时视频以及自身正在生成的语音整合到一个连续的信息流中进行并行处理，打破了传统的轮次式语音交互系统（Turn-based Dialogue）限制。",
+        "两款模型引入了隐式上下文缓存机制，命中缓存的输入 Token 可以享受 95% 的价格优惠，用于降低长时间、多轮语音对话产生的推理成本。",
+        "Gemini Live Duplex 1 在保持全双工连接时不论用户和 AI 是否说话均会计费且不适用全天候保持在线的应用，同时其纯语音会话和视频会话按分钟计费并对后台推理和工具调用另行收费。"
+      ],
+      "impact_analysis": [
+        "全双工实时语音模型推动了在线教育、演讲陪练、方案讨论和远程技术支持等场景中更自然的实时多模态交互体验。",
+        "商业化版本 Gemini Live 1 针对智能客服和电话助手进行了任务完成能力与多语言支持的优化，直接影响企业的客服运营成本和人工转接率。"
+      ],
+      "stack_correlation": [
+        "Java Agent 与 Agent 微服务架构可参考 Gemini Live 系列模型在工具调用、多步骤函数调用以及长程对话中的设计思路，提升智能客服与后端系统集成的任务闭环能力。"
+      ],
+      "follow_up_observations": [
+        "观察 Gemini Live Duplex 1 在 v1beta 接口开放后的实际落地表现与计费策略调整。",
+        "关注后续第三方评测机构对 Gemini Live 系列模型在多语言任务和全双工交互稳定性方面的持续追踪数据。"
+      ],
+      "tech_tags": [],
+      "description": "点击查看原文>",
+      "pub_dt": "2026-12-17T23:39:47+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2596,
+          "level": "NONE",
+          "reason": "below_threshold(0.2596)",
+          "new_facts": [],
+          "facts_sim": 0.0231,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    }
+  ],
+  "meta": {
+    "run_date": "2026-12-18",
+    "total_collected": 117,
+    "total_researched": 11,
+    "total_selected": 4,
+    "distribution": {
+      "AI": 3,
+      "FinTech": 0,
+      "Java": 1,
+      "Industry": 0
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 25,
+      "PARTIAL_TEXT": 2,
+      "ABSTRACT_ONLY": 3,
+      "TITLE_ONLY": 3,
+      "INACCESSIBLE": 3
+    },
+    "source_type_counts": {
+      "spring": 1,
+      "github": 1,
+      "k8s": 1,
+      "infoq_cn": 1
+    },
+    "cross_verified": 1,
+    "excluded_reasons": {
+      "stock_rating_noise": 4,
+      "status_INACCESSIBLE": 3,
+      "status_ABSTRACT_ONLY": 3,
+      "status_TITLE_ONLY": 3,
+      "analysis_failed": 1,
+      "score_below_70": 4,
+      "final_gate_duplicate": 2
+    },
+    "merged_duplicates": [],
+    "event_decisions": [
+      {
+        "title": "Spring Tools for coding agents: Ten things to ask your agent",
+        "link": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Adk Python v2.17.0",
+        "link": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Apache Seata (Incubating) 2.7.0",
+        "link": "https://github.com/apache/incubator-seata/releases/tag/v2.7.0",
+        "status": "UPDATED",
+        "event_id": "EV-483e57b956897f75",
+        "reason": "已有事件出现可验证新事实（4 条）",
+        "new_facts": [
+          "Apache Seata 发布了 2.7.0 版本，Git tag 为 v2.7.0，Maven Central 坐标为 org.apache.seata。",
+          "新版本新增了 Benchmark CLI 工具并为其添加了 XA、TCC 及 SAGA_ANNOTATION 模式支持。",
+          "新增了 NamingServer 的 metrics 支持并为其添加了 Grafana dashboard。",
+          "修复了 Kingbase 的 undo log insert SQL 错误以及 DM 和 Kingbase 中的主键索引识别失败问题。"
+        ]
+      },
+      {
+        "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
+        "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Kubernetes v1.38: The Lotus of the Heart",
+        "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+        "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "OpenAI Agents SDK v1.0.0-alpha.7",
+        "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Apache Seata (Incubating) 2.7.0",
+        "link": "https://github.com/apache/incubator-seata/releases/tag/v2.7.0",
+        "status": "DROPPED_BY_FINAL_GATE",
+        "event_id": "EV-483e57b956897f75",
+        "reason": "发布前门禁判定为重复/无新事实，已重新筛选并重新渲染",
+        "new_facts": []
+      },
+      {
+        "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
+        "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/",
+        "status": "DROPPED_BY_FINAL_GATE",
+        "event_id": null,
+        "reason": "发布前门禁判定为重复/无新事实，已重新筛选并重新渲染",
+        "new_facts": []
+      }
+    ],
+    "event_sync": {
+      "archives": 28,
+      "items": 133,
+      "created": 0,
+      "updated": 133,
+      "skipped_unposted": 7
+    },
+    "cross_day_window_days": 7,
+    "cross_day_published_window_days": 30
+  },
+  "synthesis": {
+    "highlights": [
+      "Spring Tools 5.5 发布并通过内嵌或独立的 MCP 服务器结合 Jandex 索引，使编码智能体能够在应用启动前读取和检查 Spring Boot 配置、类路径以及请求映射。",
+      "Google 发布 adk-python v2.17.0 并在 Kubernetes v1.38 中推进了 Pod 原地调整大小和 DRA 分区设备等能力，进一步完善了多智能体与云原生底层基础设施。"
+    ],
+    "domain_summaries": {
+      "AI": "Google 发布了 adk-python v2.17.0，扩展了分类器多问题路由、Vertex AI Decisions API 支持以及 MCP 服务端导出能力；同时 DeepMind 发布了 Gemini Live 1 与 Gemini Live Duplex 1 两款实时全双工语音大模型，并在 Kubernetes v1.38 中强化了 DRA 分区设备和 WebSocket 流式传输等 AI/云原生支撑能力。",
+      "FinTech": "今日暂无值得重点关注的新进展。",
+      "Java": "Spring Tools 5.5 发布，显著改进了针对多种编码智能体的 MCP 插件支持，配合 Jandex 元数据索引实现静态配置检查；同时 Apache Seata 2.7.0 发布，带来了 Benchmark CLI 工具、NamingServer 指标支持并修复了多项国产数据库适配缺陷。",
+      "Industry": "InfoQ 汇总了 Java 生态多项关键进展，包括 Jakarta EE 12 Core Profile 延期至 2027 年 2 月，以及 Azul Payara 7.7.0 修复了一项高危路径遍历漏洞 CVE-2026-121002。"
+    },
+    "insights": [
+      {
+        "title": "MCP 协议深度赋能 Java 静态框架分析",
+        "fact": "Spring Tools 5.5 与 TornadoVM AI Connector 均通过模型上下文协议 MCP 服务端向 Claude Code 等编码智能体暴露出框架内部的类路径、Jandex 索引及 API 参考。",
+        "trend": "开发工具正加速转向以 MCP 标准为基础、将静态框架元数据直接暴露给大模型智能体的架构模式。",
+        "impact": "减少了智能体由于纯文本扫描导致的 Spring 配置误判，显著提升了辅助重构与排错的准确性。",
+        "implication": "内部定制的 Java 基础框架可尝试引入 MCP 服务端组件，将实体映射与路由配置直接对接 AI 助手。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Spring Tools for coding agents: Ten things to ask your agent",
+          "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "分布式事务与云原生中间件的信创适配深化",
+        "fact": "Apache Seata 2.7.0 修复了 Kingbase 的 undo log 插入错误以及 DM 和 Kingbase 数据库中的主键索引识别失败问题。",
+        "trend": "开源分布式事务框架正持续加大对国产数据库兼容性的修复与产品化支撑力度。",
+        "impact": "降低了金融等信创核心场景在推进分布式事务改造时的适配成本。",
+        "implication": "在使用 Seata 推进微服务架构升级时，应对接最新发布的 2.7.0 版本以验证国产数据库的事务一致性表现。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Apache Seata (Incubating) 2.7.0"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "Spring Tools 5.x 及其 MCP 服务端功能",
+        "focus": "关注其在真实复杂企业级 Spring Boot 项目中的静态代码检查与重构辅助表现",
+        "reason": "评估模型上下文协议在 Java 编译前代码分析中的实际研发效能",
+        "priority": "高"
+      },
+      {
+        "item": "Apache Seata 2.7.0",
+        "focus": "验证新增 Benchmark CLI 工具在多事务模式下的性能表现及 Kingbase/DM 数据库的生产级稳定性",
+        "reason": "判断其是否满足金融核心业务在信创环境下的分布式事务改造要求",
+        "priority": "中"
+      }
+    ],
+    "notes": "今日情报证据充足，主要技术领域（Java 生态、AI 工具链演进、云原生及底层框架升级）均有明确的版本与事件支撑。",
+    "ok": true
+  },
+  "gate_errors": []
+}
