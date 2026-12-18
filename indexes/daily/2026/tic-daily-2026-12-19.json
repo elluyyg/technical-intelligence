@@ -1,0 +1,532 @@
+{
+  "tic_id": "TIC-D-20261219",
+  "run_date": "2026-12-19",
+  "tag": "#技术情报/2026/12/19",
+  "revision": null,
+  "selected": [
+    {
+      "title": "Spring Boot v4.2.1",
+      "link": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
+      "source": "Spring Boot Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-18T09:49:46Z",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文为 Spring Boot v4.2.1 版本的发布说明，详细记录了该 Java 框架的变更、缺陷修复与依赖升级。",
+      "event_summary": "Spring Boot 已经发布了 v4.2.1 版本。该版本默认不再启用 gRPC 反射功能，扩展了入站消息和元数据最大值属性对无限制的支持，修复了多项缺陷并升级了多个底层依赖组件。",
+      "core_facts": [
+        "Spring Boot 默认不再启用 gRPC 反射，如果升级正在使用 gRPC 反射的应用，现在需要将 spring.grpc.server.reflection.enabled 设置为 true。",
+        "属性 spring.grpc.server.inbound.message.max-size 和 spring.grpc.server.inbound.metadata.max-size 现在支持设置为 -1 以表示无限制。",
+        "修复了 server.ssl.key-store-password 被错误应用于从 PEM 证书属性创建的密钥库的问题。",
+        "升级了多项依赖，包括将 Hibernate 升级至 7.4.18.Final、将 Logback 升级至 1.6.8、将 Netty 升级至 4.2.22.Final 等。"
+      ],
+      "fact_quotes": [
+        "Spring Boot no longer enables gRPC reflection by default. If you're upgrading an application that uses gRPC reflection you now need to set `spring.grpc.server.reflection.enabled` to `true`.",
+        "The `spring.grpc.server.inbound.message.max-size` and `spring.grpc.server.inbound.metadata.max-size` properties now support `-1` for unlimited.",
+        "server.ssl.key-store-password is incorrectly applied to the key store created from PEM certificate properties",
+        "Upgrade to Hibernate 7.4.18.Final"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "默认关闭 gRPC 反射功能提升了生产环境的安全性，避免在未授权的情况下泄露服务元数据，倾向于建议在开发和测试环境中按需显式开启。",
+        "为 gRPC 入站消息与元数据大小限制引入 -1 无限制配置，解决了高吞吐、大报文传输场景下的硬编码限制问题。",
+        "通过修复 SSL 密钥库密码配置、字符集解码以及多项数据库连接串编码缺陷，增强了企业级生产环境的鲁棒性。"
+      ],
+      "impact": [
+        "使用 Spring Boot 4.2 体系构建微服务和 gRPC 服务的团队在升级到 v4.2.1 时，需要注意 gRPC 反射默认关闭的兼容性调整。",
+        "通过底层依赖（如 Hibernate、Netty、Logback 等）的同步升级，有助于金融等行业应用在稳定性、安全性和性能上获得持续改进。"
+      ],
+      "stack_relations": [
+        "与 Spring Boot 4.x 演进技术体系直接相关，涉及微服务底层通信协议 gRPC、日志组件 Logback 及 ORM 框架 Hibernate 的版本升级。"
+      ],
+      "follow_ups": [
+        "观察后续生产环境中升级 Spring Boot v4.2.1 后的 gRPC 服务调用兼容性及依赖组件的运行表现。"
+      ],
+      "score": 89.0,
+      "breakdown": {
+        "R": 90,
+        "I": 85,
+        "T": 95,
+        "A": 80,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R 维度高，直接契合 Spring Boot 4.x 演进；I 维度反映了框架版本迭代对生产环境的重要变更；T 维度为最新发布的版本说明，时效性极高；A 维度体现了底层框架的缺陷修复与安全性调整；C 维度来源于 GitHub 官方发布说明，可信度高。",
+      "dedupe_key": "Spring Boot v4.2.1 release",
+      "cross_verified_publishers": 8,
+      "cross_publishers": [
+        "CSDN",
+        "Binance",
+        "OrcaRouter",
+        "维科号",
+        "TradingView"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Spring Boot 已经发布了 v4.2.1 版本。该版本默认不再启用 gRPC 反射功能，扩展了入站消息和元数据最大值属性对无限制的支持，修复了多项缺陷并升级了多个底层依赖组件。",
+      "technical_interpretation": [
+        "默认关闭 gRPC 反射功能提升了生产环境的安全性，避免在未授权的情况下泄露服务元数据，倾向于建议在开发和测试环境中按需显式开启。",
+        "为 gRPC 入站消息与元数据大小限制引入 -1 无限制配置，解决了高吞吐、大报文传输场景下的硬编码限制问题。",
+        "通过修复 SSL 密钥库密码配置、字符集解码以及多项数据库连接串编码缺陷，增强了企业级生产环境的鲁棒性。"
+      ],
+      "impact_analysis": [
+        "使用 Spring Boot 4.2 体系构建微服务和 gRPC 服务的团队在升级到 v4.2.1 时，需要注意 gRPC 反射默认关闭的兼容性调整。",
+        "通过底层依赖（如 Hibernate、Netty、Logback 等）的同步升级，有助于金融等行业应用在稳定性、安全性和性能上获得持续改进。"
+      ],
+      "stack_correlation": [
+        "与 Spring Boot 4.x 演进技术体系直接相关，涉及微服务底层通信协议 gRPC、日志组件 Logback 及 ORM 框架 Hibernate 的版本升级。"
+      ],
+      "follow_up_observations": [
+        "观察后续生产环境中升级 Spring Boot v4.2.1 后的 gRPC 服务调用兼容性及依赖组件的运行表现。"
+      ],
+      "tech_tags": [
+        "Spring Boot",
+        "Spring"
+      ],
+      "description": "⚠️ Attention Required Spring Boot no longer enables gRPC reflection by default. If you're upgrading an application that uses gRPC reflection you now need to set spring.grpc.server.reflection.enabled to true . #53163 The spring.grpc.server.inbound.message.max-size and spring.grpc.server.inbound.metadata.max-size properties now support -1 for unlimited. #52802 🐞 Bug Fixes server.ssl.key-store-password is incorrectly applied to the key store created from PEM certificate properties #53174 Named gRPC channel with an in-process target fails to be created #53172 JavaLoggingSystem corrupts a logging.file.path with non-ASCII characters when passing it to JUL #53171 Buildpack docker values can be incorrectly decoded using the wrong charset #53169 Config tree values can be incorrectly decoded using the wrong charset #53167 SDKMAN defaults to older Spring Boot 4.1.0 instead of 4.2.0 #53106 Avoid adding empty option to MongoDB connection string #53023 Buildpack JSON mapping code throws StringIndexOutOfBoundsException instread of IllegalStateException when names are empty #53021 Configuration Processor does not exclude static fields when processing Lombok annotations #53019 Calling setReverse on an active InMemoryHttpExchangeRepository does not reorder existing entries #53010 OriginTrackedPropertiesLoader does not deal with writepace escaped property keys correctly #53008 StandardStackTracePrinter can incorrectly truncate stacktraces at length boundaries #53006 Auto-configured Couchbase templates ignore the TranslationService bean #52999 MessageSourceAutoConfiguration backs off when spring.messages.basename is configured using list syntax #52938 EntityManagerFactoryBuilder determines Hibernate's auto-commit handling using the primary DataSource rather than the one it is given #52934 OAuth2ClientProperties are not available when a user-defined ReactiveClientRegistrationRepository bean is provided #52930 Properties migrator does not migrate some additional properties renamed in 4.0 #52927 OpenTelemetry timeout of 0 causes 'long overflow' ArithmeticException #52895 Bindable.withAnnotations causes loss of bind restrictions #52894 Spaces within 'spring.messages.basename' filesnames are incorrectly removed #52886 StopMojo#readPassword leaves file resource open #52884 server.jetty.max-connections has no effect with reactive Jetty or with SSL #52880 NoUniqueBeanDefinitionException is thown when there's a user-defined ResourceHandlerRegistrationCustomizer and an auto-configured resource chain is enabled #52871 JsonWriter MemberPath is incrrect after writing a pair with an empty name #52868 MongoDB database names are not encoded in the connection string #52866 Docker Compose can select incorrect port mapping when multiple protocols are in use #52862 Message source auto-configuration returns incorrect results when called with different context classloaders #52860 Docker image name validation logic does not deal with double characters correctly #52858 JavaLoggingSystem getLoggerConfiguration behaves differently to other systems when using the root logger name #52840 MySQL and ClickHouse database names in Docker Compose JDBC URLs are not URL encoded #52836 Common messages are not read using spring.messages.encoding #52829 AMQP URI values are not decoded when no port is specified with AMQP 1.0 #52819 Caffeine async cache mode does not use an AsyncCacheLoader bean #52465 📔 Documentation Fix typo in PlaceholdersResolver's JavaDoc #53165 Link to Maven's documentation for package manager installation examples #53036 Document that the \"/cloudfoundryapplication\" path is reserved for Spring Boot #53032 Fix rolling file name pattern names in Logback how-to #53016 Fix name of the WebFlux starter in HTTP/2 how-to #53012 Fix typos in Javadoc and reference documentation #52949 Fix documentation for prefix of the properties applied to MongoClientSettings #52892 Fix incorrect names in the test modules table documenation #52890 Fix documented description of how the SSL health indicator reports expiring certificates #52888 Add Endpoints reference and mention 'enabled' property in Info actuator doc. #52838 Fix typo in Javadoc #52834 🔨 Dependency Upgrades Upgrade to Elasticsearch Client 9.5.7 #53094 Upgrade to GraphQL Java 26.2 #53095 Upgrade to Groovy 5.1.4 #53150 Upgrade to Hibernate 7.4.18.Final #53151 Upgrade to Infinispan 16.3.3 #53152 Upgrade to Jackson 2 Bom 2.21.9 #52974 Upgrade to Jackson Bom 3.1.9 #52975 Upgrade to Jetty 12.1.16 #53153 Upgrade to jOOQ 3.21.10 #52976 Upgrade to Liquibase 5.0.5 #53154 Upgrade to Logback 1.6.8 #52977 Upgrade to Micrometer 1.18.1 #53078 Upgrade to Micrometer Tracing 1.8.1 #53079 Upgrade to MSSQL JDBC 13.6.3.jre11 #52978 Upgrade to Native Build Tools Plugin 1.1.21 #53155 Upgrade to Netty 4.2.22.Final #53156 Upgrade to Postgresql 42.7.15 #52982 Upgrade to Protobuf Maven Plugin 5.1.13 #52981 Upgrade to R2DBC Proxy 1.1.8.RELEASE #53157 Upgrade to Reactor Bom 2026.0.1 #53080 Upgrade to Spring AMQP 4.2.1 #53081 Upgrade to Spring Batch 6.1.1 #53082 Upgrade to Spring Data Bom 2026.1.1 #53083 Upgrade to Spring Framework 7.1.1 #53084 Upgrade to Spring GraphQL 2.1.1 #53085 Upgrade to Spring Integration 7.2.1 #53086 Upgrade to Spring Kafka 4.2.1 #53087 Upgrade to Spring LDAP 4.2.1 #53088 Upgrade to Spring Security 7.2.1 #53089 Upgrade to Spring WS 5.1.1 #53090 Upgrade to Tomcat 11.0.30 #53158 Upgrade to UnboundID LDAPSDK 7.0.7 #53159 ❤️ Contributors Thank you to all the contributors who worked on this release: @DOKL57 , @KamilPatora , @Kazumi565 , @NowHappy , @RicardoRB , @ShakilUrRehman21 , @Tanishq-Choudhary , @Vicente-MD , @amalsaidov , @anqorithm , @beyondwin , @cvas22 , @eatmoreduck , @farisbasha , @fml2 , @guru-bharadwaj20 , @gztong666 , @manthansharma6767 , @miguelperezcolom , @quaff , @raunakpandey1 , @scottfrederick , @sehyuk080101 , @sonic8-8 , @stdiodh , @urmil255 , @ykartsev , @zemiles , @zhangxiangnan , and @zhoubiao188",
+      "pub_dt": "2026-12-18T09:56:01+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0843,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Spring Boot v4.1.4",
+      "link": "https://github.com/spring-projects/spring-boot/releases/tag/v4.1.4",
+      "source": "Spring Boot Releases",
+      "source_kind": "github",
+      "published_time": "2026-12-18T09:48:25Z",
+      "status": "FULL_TEXT",
+      "domain": "Java",
+      "domain_reason": "原文介绍了 Spring Boot v4.1.4 版本的发布信息，包含 Bug 修复、文档更新以及大量 Java 生态核心依赖库的升级。",
+      "event_summary": "Spring Boot 团队发布了 v4.1.4 版本。该版本移除了对 gRPC 反射的默认启用，修复了一系列 Bug，并升级了包括 Spring Framework 7.0.12、Spring Security 7.1.4、Hibernate 7.4.18.Final、Tomcat 11.0.30 在内的多项底层依赖。",
+      "core_facts": [
+        "Spring Boot 从 v4.1.4 版本开始不再默认启用 gRPC 反射，使用该功能的应用程序需要将配置属性显式设置为 true。",
+        "Spring Boot v4.1.4 修复了多个 Bug，例如解决 server.ssl.key-store-password 错误应用于从 PEM 证书属性创建的密钥库的问题。",
+        "Spring Boot v4.1.4 对底层技术栈进行了大量依赖升级，其中包括将 Spring Framework 升级到 7.0.12，将 Spring Security 升级到 7.1.4，将 Tomcat 升级到 11.0.30。"
+      ],
+      "fact_quotes": [
+        "Spring Boot no longer enables gRPC reflection by default. If you're upgrading an application that uses gRPC reflection you now need to set `spring.grpc.server.reflection.enabled` to `true`. [#53123](https://github.com/spring-projects/spring-boot/issues/53123)",
+        "server.ssl.key-store-password is incorrectly applied to the key store created from PEM certificate properties [#53173](https://github.com/spring-projects/spring-boot/issues/53173)",
+        "Upgrade to Spring Framework 7.0.12 [#53071](https://github.com/spring-projects/spring-boot/issues/53071)"
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "默认关闭 gRPC 反射机制可能基于安全加固考虑，减少生产环境中暴露不必要的服务元数据风险。",
+        "修复非 ASCII 字符处理、字符集解码以及多协议端口映射等 Bug，有助于提升企业级应用在国际化和复杂网络环境下的稳定性。"
+      ],
+      "impact": [
+        "升级到 Spring Boot v4.1.4 时，若系统依赖 gRPC 动态反射，需要显式调整配置参数，否则可能导致相关调试或客户端自省功能失效。",
+        "底层依赖组件（如 Spring Framework、Spring Security、Hibernate 及各类数据库驱动）的集中升级，有助于修复既有漏洞并提升框架整体的兼容性与运行性能。"
+      ],
+      "stack_relations": [
+        "Spring Boot 4.x 演进：该版本属于 Spring Boot 4.x 的维护升级，直接关系到架构师正在推进的 Spring Boot 3.x/4.x 技术栈演进路线。"
+      ],
+      "follow_ups": [
+        "持续观察 Spring Boot 后续版本对 gRPC 及云原生组件特性的默认配置策略演进。"
+      ],
+      "score": 88.5,
+      "breakdown": {
+        "R": 90,
+        "I": 80,
+        "T": 95,
+        "A": 85,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R：高度契合 Spring Boot 4.x 演进路线。I：涉及 gRPC 默认行为变更和大量核心组件升级，对微服务系统有实际影响。T：发布时间为 2026 年 12 月 18 日，属于最新版本。A：涵盖框架缺陷修复与多项依赖库升级。C：来源于 Spring Boot 官方 Release 页面，信息完全可验证。",
+      "dedupe_key": "Spring Boot v4.1.4 released with default gRPC reflection change and dependency upgrades",
+      "cross_verified_publishers": 8,
+      "cross_publishers": [
+        "腾讯云",
+        "rceo.cn",
+        "财新网",
+        "凤凰网科技",
+        "18183游戏网"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Spring Boot 团队发布了 v4.1.4 版本。该版本移除了对 gRPC 反射的默认启用，修复了一系列 Bug，并升级了包括 Spring Framework 7.0.12、Spring Security 7.1.4、Hibernate 7.4.18.Final、Tomcat 11.0.30 在内的多项底层依赖。",
+      "technical_interpretation": [
+        "默认关闭 gRPC 反射机制可能基于安全加固考虑，减少生产环境中暴露不必要的服务元数据风险。",
+        "修复非 ASCII 字符处理、字符集解码以及多协议端口映射等 Bug，有助于提升企业级应用在国际化和复杂网络环境下的稳定性。"
+      ],
+      "impact_analysis": [
+        "升级到 Spring Boot v4.1.4 时，若系统依赖 gRPC 动态反射，需要显式调整配置参数，否则可能导致相关调试或客户端自省功能失效。",
+        "底层依赖组件（如 Spring Framework、Spring Security、Hibernate 及各类数据库驱动）的集中升级，有助于修复既有漏洞并提升框架整体的兼容性与运行性能。"
+      ],
+      "stack_correlation": [
+        "Spring Boot 4.x 演进：该版本属于 Spring Boot 4.x 的维护升级，直接关系到架构师正在推进的 Spring Boot 3.x/4.x 技术栈演进路线。"
+      ],
+      "follow_up_observations": [
+        "持续观察 Spring Boot 后续版本对 gRPC 及云原生组件特性的默认配置策略演进。"
+      ],
+      "tech_tags": [
+        "Spring Boot",
+        "Spring Security",
+        "Spring"
+      ],
+      "description": "⚠️ Attention Required Spring Boot no longer enables gRPC reflection by default. If you're upgrading an application that uses gRPC reflection you now need to set spring.grpc.server.reflection.enabled to true . #53123 🐞 Bug Fixes server.ssl.key-store-password is incorrectly applied to the key store created from PEM certificate properties #53173 JavaLoggingSystem corrupts a logging.file.path with non-ASCII characters when passing it to JUL #53170 Buildpack docker values can be incorrectly decoded using the wrong charset #53168 Config tree values can be incorrectly decoded using the wrong charset #53166 JarUrlClassLoader load operations result in an unnecessary performance hit if names are known to be not valid #53024 Avoid adding empty option to MongoDB connection string #53022 Buildpack JSON mapping code throws StringIndexOutOfBoundsException instread of IllegalStateException when names are empty #53020 Configuration Processor does not exclude static fields when processing Lombok annotations #53018 Calling setReverse on an active InMemoryHttpExchangeRepository does not reorder existing entries #53009 OriginTrackedPropertiesLoader does not deal with writepace escaped property keys correctly #53007 StandardStackTracePrinter can incorrectly truncate stacktraces at length boundaries #53005 Auto-configured Couchbase templates ignore the TranslationService bean #52998 Named gRPC channel with an in-process target fails to be created #52984 MessageSourceAutoConfiguration backs off when spring.messages.basename is configured using list syntax #52937 EntityManagerFactoryBuilder determines Hibernate's auto-commit handling using the primary DataSource rather than the one it is given #52933 OAuth2ClientProperties are not available when a user-defined ReactiveClientRegistrationRepository bean is provided #52929 Properties migrator does not migrate some additional properties renamed in 4.0 #52926 Bindable.withAnnotations causes loss of bind restrictions #52893 Spaces within 'spring.messages.basename' filesnames are incorrectly removed #52885 StopMojo#readPassword leaves file resource open #52883 server.jetty.max-connections has no effect with reactive Jetty or with SSL #52879 OpenTelemetry timeout of 0 causes 'long overflow' ArithmeticException #52878 JsonWriter MemberPath is incrrect after writing a pair with an empty name #52867 MongoDB database names are not encoded in the connection string #52865 Docker Compose can select incorrect port mapping when multiple protocols are in use #52861 Message source auto-configuration returns incorrect results when called with different context classloaders #52859 Docker image name validation logic does not deal with double characters correctly #52857 JavaLoggingSystem getLoggerConfiguration behaves differently to other systems when using the root logger name #52839 MySQL and ClickHouse database names in Docker Compose JDBC URLs are not URL encoded #52835 📔 Documentation Fix typo in PlaceholdersResolver's JavaDoc #53164 Link to Maven's documentation for package manager installation examples #53035 Fix rolling file name pattern names in Logback how-to #53015 Fix name of the WebFlux starter in HTTP/2 how-to #53011 Fix typos in Javadoc and reference documentation #52948 Fix documentation for prefix of the properties applied to MongoClientSettings #52891 Fix incorrect names in the test modules table documenation #52889 Fix documented description of how the SSL health indicator reports expiring certificates #52887 Add Endpoints reference and mention 'enabled' property in Info actuator doc. #52837 Fix typo in Javadoc #52833 🔨 Dependency Upgrades Upgrade to Elasticsearch Client 9.4.10 #53091 Upgrade to GraphQL Java 25.2 #53092 Upgrade to Hibernate 7.4.18.Final #53133 Upgrade to Jackson 2 Bom 2.21.9 #52956 Upgrade to Jackson Bom 3.1.9 #52957 Upgrade to Jetty 12.1.16 #53134 Upgrade to jOOQ 3.21.10 #52959 Upgrade to Liquibase 5.0.5 #53135 Upgrade to Log4j2 2.25.6 #53136 Upgrade to Micrometer 1.17.4 #53065 Upgrade to Micrometer Tracing 1.7.4 #53066 Upgrade to Native Build Tools Plugin 1.1.21 #53137 Upgrade to Netty 4.2.22.Final #53138 Upgrade to Postgresql 42.7.15 #52968 Upgrade to Protobuf Maven Plugin 5.1.13 #52966 Upgrade to R2DBC Proxy 1.1.8.RELEASE #53139 Upgrade to Reactor Bom 2025.0.10 #53067 Upgrade to Spring AMQP 4.1.4 #53068 Upgrade to Spring Batch 6.0.7 #53069 Upgrade to Spring Data Bom 2026.0.4 #53070 Upgrade to Spring Framework 7.0.12 #53071 Upgrade to Spring GraphQL 2.0.8 #53072 Upgrade to Spring Integration 7.1.4 #53073 Upgrade to Spring Kafka 4.1.4 #53074 Upgrade to Spring LDAP 4.1.4 #53075 Upgrade to Spring Security 7.1.4 #53076 Upgrade to Spring WS 5.0.5 #53077 Upgrade to Tomcat 11.0.30 #53140 Upgrade to UnboundID LDAPSDK 7.0.7 #53141 ❤️ Contributors Thank you to all the contributors who worked on this release: @DOKL57 , @KamilPatora , @Kazumi565 , @NowHappy , @RicardoRB , @ShakilUrRehman21 , @anqorithm , @beyondwin , @cvas22 , @eatmoreduck , @fml2 , @guru-bharadwaj20 , @gztong666 , @manthansharma6767 , @quaff , @raunakpandey1 , @scottfrederick , @sehyuk080101 , @sonic8-8 , @stdiodh , @urmil255 , @ykartsev , @zemiles , @zhangxiangnan , and @zhoubiao188",
+      "pub_dt": "2026-12-18T09:48:25+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.1073,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "source_kind": "openai",
+      "published_time": "2026-12-18T08:00:00+00:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文介绍了 OpenAI 发布的具备全双工视频与音频能力的语音模型 GPT-Live-1.2，属于大模型与多模态 AI 领域。",
+      "event_summary": "OpenAI 推出了具备全双工视频能力的语音模型 GPT-Live-1.2。该模型支持同时听、说、看，并作为默认模型覆盖 ChatGPT 的多个付费订阅级别及 API 开发者。",
+      "core_facts": [
+        "OpenAI 推出了全新语音模型 GPT-Live-1.2，具备原生支持全双工视频的能力，使 ChatGPT 能够同时听、说和看。",
+        "GPT-Live-1.2 已成为 ChatGPT 中 Plus、Pro、Business 和 Enterprise 用户的默认语音模型，并包含 iOS 和 Android 平台上的实时视频与屏幕共享功能。",
+        "开发者现在可以在 OpenAI API 中使用 GPT-Live-1.2，包括其全双工视频功能，并可通过新增的 speech_eagerness 参数控制对话响应节奏。",
+        "在安全性方面，GPT-Live-1.2 引入了专门针对实时视频的保护机制，训练模型能够从视频输入中识别线索并在响应时考虑潜在风险。"
+      ],
+      "fact_quotes": [
+        "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+        "GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android.",
+        "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities.",
+        "GPT‑Live‑1.2 builds on the safety training and safeguards of our previous voice models and introduces additional protections designed specifically for live video."
+      ],
+      "quote_support_ratio": 1.0,
+      "tech_analysis": [
+        "模型将全双工音频架构扩展到实时视频领域，使模型能够持续处理语音和来自摄像头或手机屏幕的视频帧，并在实时中决定何时发言或将复杂推理任务分流到前沿模型。",
+        "API 中引入了 speech_eagerness 参数，允许开发者调整模型响应的速度，以便在更快的交互与给用户更多思考时间之间进行权衡。",
+        "局限性方面，模型在使用实时视频时仍可能出现失误，例如漏掉快速动作、误读小字或误判用户已完成某个跳过的步骤。"
+      ],
+      "impact": [
+        "全双工音视频与屏幕共享能力使 AI 代理能够实时处理多模态输入，推动音视频智能代理在客户支持、自动化流程及辅助工具中的落地。",
+        "API 的开放使开发者能够构建具备听、说、看能力的视听代理，进一步拓展了多模态大模型在垂直行业中的应用场景。"
+      ],
+      "stack_relations": [
+        "可与 Java 体系中的 Agent 微服务和 Agent 应用开发相结合，探索利用 API 构建具备实时多模态交互能力的智能体。"
+      ],
+      "follow_ups": [
+        "观察 GPT-Live-1.2 在 OpenAI API 实际生产环境中的多模态处理延迟与稳定性表现。",
+        "跟进后续版本在降低全双工视频误判率和提升复杂视觉推理方面的进展。"
+      ],
+      "score": 85.8,
+      "breakdown": {
+        "R": 75,
+        "I": 85,
+        "T": 90,
+        "A": 90,
+        "C": 95
+      },
+      "grade": "重点情报",
+      "score_reason": "R：属于大模型与多模态 AI 范畴，与 Java 架构体系的关联主要在于 Agent 与 API 调用；I：作为 OpenAI 的核心语音与多模态模型升级，对行业影响显著；T：发布时间为 2026 年 12 月 18 日，时效性极强；A：全双工音视频扩展及参数控制体现了较高的技术先进性；C：来源于 OpenAI 官方新闻稿，内容详细权威。",
+      "dedupe_key": "OpenAI GPT-Live-1.2 with full-duplex video",
+      "cross_verified_publishers": 1,
+      "cross_publishers": [
+        "OpenAI"
+      ],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "OpenAI 推出了具备全双工视频能力的语音模型 GPT-Live-1.2。该模型支持同时听、说、看，并作为默认模型覆盖 ChatGPT 的多个付费订阅级别及 API 开发者。",
+      "technical_interpretation": [
+        "模型将全双工音频架构扩展到实时视频领域，使模型能够持续处理语音和来自摄像头或手机屏幕的视频帧，并在实时中决定何时发言或将复杂推理任务分流到前沿模型。",
+        "API 中引入了 speech_eagerness 参数，允许开发者调整模型响应的速度，以便在更快的交互与给用户更多思考时间之间进行权衡。",
+        "局限性方面，模型在使用实时视频时仍可能出现失误，例如漏掉快速动作、误读小字或误判用户已完成某个跳过的步骤。"
+      ],
+      "impact_analysis": [
+        "全双工音视频与屏幕共享能力使 AI 代理能够实时处理多模态输入，推动音视频智能代理在客户支持、自动化流程及辅助工具中的落地。",
+        "API 的开放使开发者能够构建具备听、说、看能力的视听代理，进一步拓展了多模态大模型在垂直行业中的应用场景。"
+      ],
+      "stack_correlation": [
+        "可与 Java 体系中的 Agent 微服务和 Agent 应用开发相结合，探索利用 API 构建具备实时多模态交互能力的智能体。"
+      ],
+      "follow_up_observations": [
+        "观察 GPT-Live-1.2 在 OpenAI API 实际生产环境中的多模态处理延迟与稳定性表现。",
+        "跟进后续版本在降低全双工视频误判率和提升复杂视觉推理方面的进展。"
+      ],
+      "tech_tags": [],
+      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "pub_dt": "2026-12-18T08:00:00+00:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.302,
+          "level": "NONE",
+          "reason": "below_threshold(0.302)",
+          "new_facts": [],
+          "facts_sim": 0.0224,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    },
+    {
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "source": "Kubernetes Blog",
+      "source_kind": "k8s",
+      "published_time": "2026-12-17T10:30:00-08:00",
+      "status": "FULL_TEXT",
+      "domain": "AI",
+      "domain_reason": "原文明确提到 AI/ML training 等分布式工作负载需要调度器将一组 Pod 视为一个整体进行调度、拓扑感知和抢占。",
+      "event_summary": "Kubernetes v1.38 发布，标志着工作负载感知调度（Workload-Aware Scheduling, WAS）核心正式进入 Beta 阶段。拓扑感知调度和 CompositePodGroup API 升级为 Beta，结合此前在 v1.37 进入 Beta 的帮派调度和工作负载感知抢占，使得整个 WAS 核心首次全部处于 Beta。",
+      "core_facts": [
+        "在 Kubernetes v1.38 中，拓扑感知调度和 CompositePodGroup API 升级为 Beta，与 v1.37 的帮派调度和工作负载感知抢占一起，使整个 WAS 核心首次进入 Beta 阶段。",
+        "PlacementFeasible 从 v1.38 开始在 KubeSchedulerConfiguration 中变为可配置的扩展点，GangScheduling 插件不再实现 Permit，仅通过 PreEnqueue 和 PlacementFeasible 工作。",
+        "工作负载感知抢占在 v1.38 中继续作为 GenericWorkload 特性门控的一部分保持 Beta，并且 DefaultPreemption 插件在模拟过程中按抢占成本对候选节点进行排序，以便优先使用免费节点和已被破坏的受害者组。",
+        "PodGroup、CompositePodGroup 和 Workload 模板中的 preemptionPolicy 字段脱离单独的 Alpha 特性门控，成为由 GenericWorkload 门控的 Beta API 的一部分。"
+      ],
+      "fact_quotes": [
+        "In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta. They join gang scheduling and workload-aware preemption, which got there in v1.37, so for the first time the entire WAS core is in Beta.",
+        "Starting with v1.38, you can configure placementFeasible in KubeSchedulerConfiguration like any other extension point, so out-of-tree plugins can add their own feasibility rules for PodGroups.",
+        "In v1.38, the DefaultPreemption plugin ranks candidate nodes by preemption cost during that pass, before filtering and scoring is performed for each Pod of the group.",
+        "In v1.37, PodGroups, CompositePodGroup and Workload templates gained a preemptionPolicy field, gated by the separate Alpha PodGroupPreemptionPolicy feature gate. In v1.38 that feature gate is removed, and the field is part of the Beta API, gated by GenericWorkload (and by CompositePodGroup for CompositePodGroups)."
+      ],
+      "quote_support_ratio": 0.75,
+      "tech_analysis": [
+        "调度核心演进：Kubernetes v1.38 将拓扑感知调度和 CompositePodGroup API 推进至 Beta，统一了 gang 调度与工作负载级抢占的底层架构机制，增强了大规模分布式训练和批处理场景下的调度能力。",
+        "扩展点重构：PlacementFeasible 成为可配置扩展点并替代了部分 Permit 职责，使得 out-of-tree 插件能够针对 PodGroup 注入自定义的可行性规则，减少了不必要的调度循环开销。",
+        "抢占策略优化：DefaultPreemption 引入了基于抢占成本的节点候选排序机制，并在模拟阶段通过 Reserve 标记被淘汰的受害者，优先复用已有空闲或已被驱逐的节点，从而降低集群整体的驱逐震荡。"
+      ],
+      "impact": [
+        "AI 与大数据基础设施：显著提升了 Kubernetes 原生调度器对 AI/ML 训练及批处理作业的批次原子性、拓扑亲和性与驱逐效率。",
+        "调度器生态扩展：通过将 PlacementFeasible 开放给配置，允许社区和企业开发更多定制化的 PodGroup 调度可行性检查插件。"
+      ],
+      "stack_relations": [],
+      "follow_ups": [
+        "关注 Kubernetes v1.39 版本中 Workload 和 PodGroup APIs、帮派调度以及工作负载感知抢占是否能按计划顺利推进至 General Availability (GA)。",
+        "验证生产环境中启用 GenericWorkload 特性门控后的 kube-scheduler 资源开销与大规模集群调度延迟表现。"
+      ],
+      "score": 81.2,
+      "breakdown": {
+        "R": 60,
+        "I": 85,
+        "T": 90,
+        "A": 85,
+        "C": 95
+      },
+      "grade": "值得关注",
+      "score_reason": "R分（60）：直接对应 Kubernetes 调度核心演进，对底层基础设施架构师有参考价值。I分（85）：WAS 核心进入 Beta 是 Kubernetes 容器编排领域在 AI/ML 和批处理支持上的重要里程碑。T分（90）：发布于 2026 年 12 月 17 日的最新 v1.38 版本情报。A分（85）：涉及复杂的调度扩展点重构与抢占成本排序算法优化。C分（95）：来源于 Kubernetes 官方博客的详细版本发布说明，事实完整可核验。",
+      "dedupe_key": "kubernetes-v1.38-workload-aware-scheduling-beta",
+      "cross_verified_publishers": 0,
+      "cross_publishers": [],
+      "fetch_status": "FULL_TEXT",
+      "event_overview": "Kubernetes v1.38 发布，标志着工作负载感知调度（Workload-Aware Scheduling, WAS）核心正式进入 Beta 阶段。拓扑感知调度和 CompositePodGroup API 升级为 Beta，结合此前在 v1.37 进入 Beta 的帮派调度和工作负载感知抢占，使得整个 WAS 核心首次全部处于 Beta。",
+      "technical_interpretation": [
+        "调度核心演进：Kubernetes v1.38 将拓扑感知调度和 CompositePodGroup API 推进至 Beta，统一了 gang 调度与工作负载级抢占的底层架构机制，增强了大规模分布式训练和批处理场景下的调度能力。",
+        "扩展点重构：PlacementFeasible 成为可配置扩展点并替代了部分 Permit 职责，使得 out-of-tree 插件能够针对 PodGroup 注入自定义的可行性规则，减少了不必要的调度循环开销。",
+        "抢占策略优化：DefaultPreemption 引入了基于抢占成本的节点候选排序机制，并在模拟阶段通过 Reserve 标记被淘汰的受害者，优先复用已有空闲或已被驱逐的节点，从而降低集群整体的驱逐震荡。"
+      ],
+      "impact_analysis": [
+        "AI 与大数据基础设施：显著提升了 Kubernetes 原生调度器对 AI/ML 训练及批处理作业的批次原子性、拓扑亲和性与驱逐效率。",
+        "调度器生态扩展：通过将 PlacementFeasible 开放给配置，允许社区和企业开发更多定制化的 PodGroup 调度可行性检查插件。"
+      ],
+      "stack_correlation": [],
+      "follow_up_observations": [
+        "关注 Kubernetes v1.39 版本中 Workload 和 PodGroup APIs、帮派调度以及工作负载感知抢占是否能按计划顺利推进至 General Availability (GA)。",
+        "验证生产环境中启用 GenericWorkload 特性门控后的 kube-scheduler 资源开销与大规模集群调度延迟表现。"
+      ],
+      "tech_tags": [
+        "K8s"
+      ],
+      "description": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building these capabilities into kube-scheduler , one release at a time. In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta. They join gang scheduling and workload-aware preemption, which got there in v1.37, so for the first time the entire WAS core is in Beta. Workload controllers get a common language for these features, too: the building blocks they embed in their own APIs graduate alongside the core, so gang scheduling or a topology constraint looks the same on a Job, a Deployment, or any other workload whose controller adopts them. The Job integration built on them is Beta, and the Deployment integration debuts in Alpha. This release is less about new concepts and more about making the existing ones dependable. kube-apiserver and kube-scheduler now enforce the same consistency rules at every level of a workload, scheduling failures are reported on the objects you would check first, preemption prefers cheaper victims, and topology-aware scheduling stays fast in large clusters because it no longer evaluates every possible placement. Workload-aware scheduling in v1.38 at a glance Area KEP Stage in v1.38 Feature gate Change since v1.37 Gang scheduling, Workload and PodGroup APIs KEP-4671 Beta GenericWorkload Stays in Beta Workload-aware preemption KEP-5710 Beta GenericWorkload Stays in Beta; the PodGroup preemptionPolicy field joins the Beta Topology-aware scheduling KEP-5732 Beta TopologyAwareWorkloadScheduling Graduates from Alpha CompositePodGroup API KEP-6012 Beta CompositePodGroup Graduates from Alpha; now served in v1beta1 Controller integration APIs KEP-6089 Beta None of its own Graduates from Alpha; building blocks move to scheduling.k8s.io/v1 Job controller integration KEP-5547 Beta WorkloadWithJob Graduates from Alpha Deployment controller integration KEP-6276 Alpha WorkloadWithDeployment New in v1.38 All of these feature gates are disabled by default, and so is the scheduling.k8s.io/v1beta1 API group; Getting started lists what to enable. The plan for this release originally included graduating the Workload and PodGroup APIs, gang scheduling and workload-aware preemption to General Availability (GA). With work on preemption still in progress, they stay in Beta for one more release, and GA is now targeted for v1.39. If you tried any of these features in v1.37, each area section below ends with the behavior changes to check before you upgrade. Gang scheduling and the Workload and PodGroup APIs The Workload and PodGroup APIs, together with gang scheduling, remain in Beta in v1.38. Most of the work in this release went into the extension point that gang scheduling is built on, and into making it obvious why a group is not being scheduled. PlacementFeasible is now a configurable extension point During a PodGroup scheduling cycle , kube-scheduler evaluates the Pods of a PodGroup one by one against a single snapshot of the cluster. After each Pod, PlacementFeasible plugins check whether the PodGroup meets its requirements, or can still meet them, so the scheduler can give up early when it can't. The GangScheduling plugin uses this to enforce minCount . For a CompositePodGroup, the same check runs after each of its child groups is evaluated, which is how GangScheduling enforces minGroupCount . Starting with v1.38, you can configure placementFeasible in KubeSchedulerConfiguration like any other extension point, so out-of-tree plugins can add their own feasibility rules for PodGroups. Because it now covers what gang scheduling previously used Permit for, the GangScheduling plugin no longer implements Permit ; it works only through PreEnqueue and PlacementFeasible . Clearer reasons when a group cannot be scheduled When a PodGroup fails as a whole, its Pods no longer repeat the group's failure details. Their PodScheduled condition just points at the group ( parent pod group &quot;training-workers&quot; is unschedulable ), and the details are reported once, in the PodGroupInitiallyScheduled condition of the PodGroup. For a gang that can't reach its minCount , that condition now says how close the gang got: how many Pods were scheduled, how many were found unschedulable, and how many weren't evaluated yet. A new PodGroupError reason separates configuration problems from capacity problems. If the Pods of a group don't all use the same schedulerName , or don't match the group's priority or preemptionPolicy , the scheduler reports PodGroupError on the PodGroup instead of trying to schedule it. A note for controller authors kube-scheduler identifies a PodGroup by its namespace and name. If a controller replaces a PodGroup with a new one that has the same name but a different scheduling policy, Pods can be placed according to the wrong policy. Use a new name for every runtime PodGroup instance, for example by deriving it from the UID of the owning object. Metrics The PodGroup scheduling and queue metrics now distinguish between PodGroups and CompositePodGroups: scheduler_podgroup_schedule_attempts_total , scheduler_podgroup_scheduling_attempt_duration_seconds and scheduler_podgroup_scheduling_algorithm_duration_seconds have a new entity label ( podgroup or compositepodgroup ). scheduler_podgroup_scheduling_algorithm_duration_seconds also gains a profile label. The type label of scheduler_queued_entities and scheduler_queue_incoming_entities_total is renamed to entity ( pod , podgroup or compositepodgroup ). Other improvements: Once PodGroupInitiallyScheduled is True , it stays True : a race that could flip it back to False is fixed. Optimizations of the scheduling queue for PodGroups that are still waiting for their Pods to be created. If a PodGroup is deleted and recreated under the same name while the scheduler's watch is interrupted, the scheduler now treats it as a new object instead of an update of the old one. Upgrading from v1.37: If a custom KubeSchedulerConfiguration lists GangScheduling under plugins.permit.enabled , remove that entry before upgrading; otherwise kube-scheduler fails to start. Update dashboards and alerts that filter scheduler_queued_entities or scheduler_queue_incoming_entities_total by the type label; the label is now called entity . Workload-aware preemption Workload-aware preemption lets kube-scheduler evict lower-priority Pods and groups across many nodes at once to make room for a whole PodGroup, while honoring the disruptionMode of the groups it preempts. It remains in Beta in v1.38 as part of the GenericWorkload feature gate, and it got considerably better at choosing what to preempt. Victim-aware node ranking To find room for a preemptor PodGroup, the scheduler simulates removing all potential victims, runs the PodGroup scheduling algorithm once, and then reprieves as many victims as it can. Until now, all nodes looked equally empty during that simulated pass, so the Pods of the preemptor could scatter across nodes with expensive victims even when free nodes, or nodes already being cleared for the same group, were available. In v1.38, the DefaultPreemption plugin ranks candidate nodes by preemption cost during that pass, before filtering and scoring is performed for each Pod of the group. When a Pod of the group is tentatively placed on a node, all potential victims on that node become condemned . This simplification keeps ranking fast, but a condemned victim can still be reprieved at the end. The ranking works as follows: Nodes that need no additional evictions rank best. These are nodes without potential victims, and nodes whose victims were already condemned by earlier Pods of the same group (for example, the remaining nodes of a multi-node victim group with the all disruption mode). Other nodes are ordered by preemption cost: fewer PodDisruptionBudget violations first, lower-priority victims first, then fewer of them at each priority level, and finally less important victim types (individual Pods before PodGroups with mode all , PodGroups before CompositePodGroups, smaller groups before larger ones). Score plugins only break ties between feasible nodes within the best available rank. Ranks are recomputed for each Pod of the group, so later Pods take into account the victims condemned by earlier ones. As a result, the scheduler packs the preemptor onto free nodes and already-disrupted victim groups first, minimizing unnecessary evictions across the rest of the cluster. To track condemned victims, DefaultPreemption now also implements the Reserve extension point, which is enabled by default when the GenericWorkload feature gate is enabled. Group-level preemption policy joins the Beta In v1.37, PodGroups, CompositePodGroups and Workload templates gained a preemptionPolicy field, gated by the separate Alpha PodGroupPreemptionPolicy feature gate. In v1.38 that feature gate is removed, and the field is part of the Beta API, gated by GenericWorkload (and by CompositePodGroup for CompositePodGroups). The field works like preemptionPolicy on Pods: when a PodGroup or CompositePodGroup is created and the field is omitted, the priority admission controller fills it in from the group's PriorityClass or from the global default class. It is authoritative for the whole group. A PodGroup with preemptionPolicy: Never never triggers workload-aware preemption, and every Pod in the group must use the same policy as the group: apiVersion : scheduling.k8s.io/v1 kind : PriorityClass metadata : name : high-priority-nonpreempting value : 1000000 preemptionPolicy : Never --- apiVersion : scheduling.k8s.io/v1beta1 kind : PodGroup metadata : name : analytics-workers spec : priorityClassName : high-priority-nonpreempting # preemptionPolicy: Never is filled in from the PriorityClass. schedulingPolicy : gang : minCount : 8 Two consistency rules come with it: kube-apiserver rejects newly created Workloads whose templates don't all share the same preemptionPolicy , as it already did for priorityClassName and priority . kube-scheduler doesn't schedule a PodGroup whose Pods don't match its preemptionPolicy , and reports the mismatch with the PodGroupError reason. PodGroups created in v1.37 without preemptionPolicy keep working: for them, the scheduler falls back to the previous behavior, which requires all Pods in the group to share the same preemptionPolicy and uses it for the group. Metrics Workload-aware preemption metrics now tell PodGroup and CompositePodGroup preemptors apart, and report what kind of victims were evicted: scheduler_workload_preemption_attempts_total and scheduler_workload_preemption_victims have a new preemptor label ( podgroup or compositepodgroup ). scheduler_preemption_evaluation_duration_seconds now reports CompositePodGroup preemptors as compositepodgroup . scheduler_preemption_workload_disruptions has a new victim label. A disruption is either a whole group evicted with the all disruption mode ( victim is podgroup or compositepodgroup , the type of its topmost all group), or a single Pod evicted on its own ( victim=&quot;pod&quot; ). scheduler_framework_extension_point_duration_seconds reports the time spent ranking nodes during preemption under extension_point=&quot;RankNodes&quot; . Other improvements: The all disruption mode now requires the gang scheduling policy: kube-apiserver rejects new PodGroups, CompositePodGroups and Workload templates that combine all with the basic policy. Existing objects can still be updated. A Pod of a group with the single disruption mode is evicted on its own, so when choosing victims, the scheduler now ranks it like a standalone Pod of the same priority. Previously, such Pods were needlessly treated as more important than standalone Pods of the same priority, which were therefore evicted first. Fixed nomination handling for PodGroups: stale nominatedNodeName values of failed or unplaced PodGroup Pods are cleared, and so are the nominations of lower-priority Pods on the nodes nominated for a preempting PodGroup. At startup, kube-scheduler logs an error for every enabled PostFilter plugin that is not also enabled at PodGroupPostFilter , because such plugins never run for Pods of a PodGroup. Upgrading from v1.37: Remove PodGroupPreemptionPolicy from the --feature-gates flags; Kubernetes components refuse to start when they are given an unrecognized feature gate. New Workloads must use the same preemptionPolicy in all templates; a mix of set and unset values is rejected as well. New PodGroups, CompositePodGroups and Workload templates can no longer combine the all disruption mode with the basic scheduling policy. If a custom KubeSchedulerConfiguration disables DefaultPreemption at the Reserve extension point, workload-aware preemption falls back to unranked node selection. Adapt dashboards to reflect changes in workload-aware preemption metrics. Topology-aware scheduling Topology-aware scheduling (TAS) keeps the Pods of a group within a single topology domain, such as a rack or a zone, which matters for distributed training and other workloads that are sensitive to network latency between their Pods. You request it with a topology constraint on a PodGroup, or on its template in a Workload: apiVersion : scheduling.k8s.io/v1beta1 kind : PodGroup metadata : name : training-workers spec : schedulingPolicy : gang : minCount : 8 schedulingConstraints : topology : - key : topology.example.com/rack For such a group, kube-scheduler generates candidate placements, one for each value of the rack label, checks whether the group fits into each of them, and picks the best feasible one. In v1.38, TAS graduates to Beta, behind the TopologyAwareWorkloadScheduling feature gate. The Beta focuses on predictable performance in large clusters and on working well with the rest of the WAS core. Bounded placement evaluation Checking a placement means simulating the whole group on that placement's nodes, so in large clusters with fine-grained topology keys, checking every candidate placement gets expensive. Similar to how percentageOfNodesToScore limits node scoring for individual Pods, the new percentageOfPlacementsToScore setting limits how many feasible placements the scheduler looks for before it stops searching and scores the ones it found. For example, if 500 placements are generated and the value is 30, the scheduler stops after finding 150 feasible placements. You can set it globally or per scheduling profile: apiVersion : kubescheduler.config.k8s.io/v1 kind : KubeSchedulerConfiguration percentageOfPlacementsToScore : 30 profiles : - schedulerName : default-scheduler When the setting is unset or 0 , the scheduler adapts the percentage to the size of the problem. It decreases linearly from 100% when the generated placements contain few nodes in total, to 10% when they contain 5,000 nodes, and keeps decreasing beyond that, down to a minimum of 5%. The scheduler always tries to find at least one feasible placement. Preemption and nominated nodes TAS works together with workload-aware preemption: if no topology domain has enough free capacity, the scheduler can preempt lower-priority workloads to make room for the group within a single domain. After a preemption, the Pods of the group are nominated to the nodes being freed up. Placement selection now respects these nominations and evaluates the placement that contains the nominated nodes first, so the group doesn't end up in a different domain than the one where victims were just evicted. This also applies within CompositePodGroup hierarchies. Composable placement generation You can now configure more than one PlacementGenerate plugin. The scheduler runs them independently and intersects their results, so you can combine topology-based placements with placements produced by another plugin, for example an out-of-tree one. Other improvements: Nodes whose topology label value is an empty string are no longer treated as a topology domain. Placement metrics ( scheduler_generated_placements_total , scheduler_placement_evaluations_total and scheduler_placement_evaluation_duration_seconds ) now distinguish PodGroups from CompositePodGroups. As in v1.37, each group can specify a single topology constraint. Upgrading from v1.37: With TopologyAwareWorkloadScheduling enabled, the scheduler now evaluates an adaptive subset of placements by default. To keep evaluating all placements as in v1.37, set percentageOfPlacementsToScore: 100 . CompositePodGroup API The CompositePodGroup API, introduced in v1.37, lets you express multi-level scheduling requirements by organizing a workload in a tree-shaped hierarchy consisting of CompositePodGroups (which group other groups) and PodGroups (which group Pods). kube-scheduler treats such a tree as a single scheduling unit and attempts to satisfy the scheduling requirements specified at every level. In v1.38, the CompositePodGroup API graduates to Beta and is now served in scheduling.k8s.io/v1beta1 behind the CompositePodGroup feature gate. The Beta brings improvements in elasticity, performance, observability and validation mechanisms of the feature. Status at every level of the hierarchy In v1.38, kube-scheduler populates status.conditions on every CompositePodGroup in a hierarchy. After each scheduling attempt, the scheduler sets the CompositePodGroupInitiallyScheduled condition with an appropriate reason, indicating if the group has been initially scheduled. Once set to True , the condition does not revert to False if Pods or child groups are later evicted or fail in subsequent scheduling cycles. Scheduling failures are also propagated down the group tree. When an ancestor CompositePodGroup cannot be scheduled, descendant groups that fit on their own (or were skipped, once the ancestor's policy could no longer be satisfied) cannot be bound either. The scheduler marks those descendant groups Unschedulable with a message naming the failed ancestor. Elastic hierarchies with a mutable minGroupCount minGroupCount field in the gang scheduling policy of CompositePodGroup and CompositePodGroupTemplate is now mutable, matching the mutability of minCount in the PodGroup API. A workload controller can now lower its value to fit a smaller portion of a multi-level workload or raise it as the workload grows. Changes apply to future scheduling cycles and don't affect Pods that are already scheduled. When minGroupCount is decreased, the scheduler re-queues the pending hierarchy for another scheduling attempt. Stricter validation and deletion protection kube-apiserver rejects Workloads whose templates break the parent-child rules: child templates of a CompositePodGroupTemplate with the gang policy must use the gang policy too, and child templates of a template with the all disruption mode must use the all mode as well. kube-scheduler extends the runtime hierarchy validation: all groups must refer to the same Workload, all Pods must share the same schedulerName , all groups and Pods must share the same priority and preemptionPolicy . Policies and disruption modes must satisfy the same parent-child constraints as templates in the Workload API. Violations are reported in the group statuses with the CompositePodGroupError and PodGroupError reasons. The maximum depth of a hierarchy increases from 4 to 5 levels, allowing up to 4 levels of CompositePodGroups above the leaf PodGroups. The scheduling.k8s.io/compositepodgroup-protection finalizer, added automatically at admission and removed by kube-controller-manager , prevents a CompositePodGroup from being deleted while child groups still refer to it, so hierarchies are always cleaned up bottom-up. Designing hierarchies that schedule well Finding a valid placement for a multi-level workload is an NP-hard problem, so kube-scheduler evaluates sibling groups greedily, in a single pass without backtracking. When sibling groups with different resource or scheduling requirements compete for the same nodes, the order of evaluation can determine whether a placement is found - for example, a more flexible group placed first can consume the capacity needed by a sibling with stricter requirements. The documentation now includes workload design recommendations to improve the chances of successfully placing a workload in a resource-constrained cluster. Upgrading from v1.37: Switch CompositePodGroup manifests and clients from scheduling.k8s.io/v1alpha3 to scheduling.k8s.io/v1beta1 . Once migrated, you no longer need to enable the scheduling.k8s.io/v1alpha3 API version. Existing hierarchies that violate the runtime validation rules above are no longer scheduled; kube-scheduler reports the CompositePodGroupError reason on affected CompositePodGroups and PodGroupError on leaf PodGroups. Controller integration APIs Most users do not create Workload and PodGroup objects by hand. They expect workload controllers, such as Job, JobSet, or a training operator, to create those objects for them. Kubernetes v1.37 introduced the controller integration APIs. These APIs give controller authors two tools: Reusable API building blocks for the scheduling policy, scheduling constraints, disruption mode, and shared ResourceClaims. A controller embeds these structs in its own API so that users configure workload-aware scheduling the same way across controllers. The workloadbuilder Go library. This library validates the scheduling configuration and compiles it into Workload, PodGroup, and CompositePodGroup objects. In v1.38, the controller integration APIs graduate to Beta. For example, this Job uses the building blocks in its spec.scheduling field: apiVersion : batch/v1 kind : Job metadata : name : training spec : parallelism : 8 completions : 8 scheduling : schedulingPolicy : gang : minCount : 8 schedulingConstraints : topology : - key : topology.example.com/rack template : spec : restartPolicy : Never containers : - name : worker image : registry.example/training:latest The Job controller compiles spec.scheduling into a Workload and a PodGroup, and kube-scheduler places all 8 Pods in a single rack, or none of them. Building blocks move to scheduling.k8s.io/v1 Controllers embed the building blocks directly into stable v1 APIs, such as spec.scheduling on a batch/v1 Job or an apps/v1 Deployment. Moving embedded types through a temporary v1beta1 package breaks client code, so the building blocks move directly into k8s.io/api/scheduling/v1 . This example shows how the Job API composes them: import schedulingv1 &#34;k8s.io/api/scheduling/v1&#34; // JobSchedulingConfiguration is the type of the spec.scheduling field of a Job. type JobSchedulingConfiguration struct { SchedulingPolicy * schedulingv1 . WorkloadPodGroupSchedulingPolicy SchedulingConstraints * schedulingv1 . WorkloadPodGroupSchedulingConstraints DisruptionMode * schedulingv1 . WorkloadPodGroupDisruptionMode ResourceClaims [] schedulingv1 . WorkloadPodGroupResourceClaim } The types in k8s.io/api/scheduling/v1alpha3 remain as Go type aliases of the v1 types. Existing controllers continue to compile while their maintainers update imports. The leaf ( WorkloadPodGroupSchedulingConstraints ) and composite ( WorkloadCompositePodGroupSchedulingConstraints ) constraint blocks now share a single WorkloadTopologyConstraint type. CompositePodGroup does not support ResourceClaims yet, so there is no composite ResourceClaims building block. The building blocks are not standalone API resources and have no feature gate of their own. Users interact with them only through the controllers that embed them. A stricter, more helpful workloadbuilder In v1.38, the workloadbuilder library adds several improvements: It compiles Workload , PodGroup , and CompositePodGroup objects to scheduling.k8s.io/v1beta1 . It validates the same hierarchy rules that kube-apiserver enforces for Workload objects. These rules cover depth and size limits, gang children under gang parents, all children under all parents, and one priorityClassName across the tree. Validation errors point to the API field paths of the controller so that the controller can reject invalid input early. It supports update-time validation through ValidationInput.OldRoot . Controllers pass the old configuration there so that declarative validation checks immutability, while each controller decides which fields to freeze. It copies preemptionPolicy from each template to the PodGroup and CompositePodGroup objects that the template produces. It provides GenerateWorkloadName and GeneratePodGroupName . These helpers derive deterministic names from the UID of the owner. As a result, a recreated owner does not collide with leftover objects, and sibling owners get separate PodGroups. When the scheduling inputs do not change on an update, skip Validate . This ratcheting validation pattern makes sure that stricter checks in future releases never break already-persisted objects. When a feature gate is disabled, kube-apiserver silently drops the compiled fields that depend on that gate. If TopologyAwareWorkloadScheduling is off, kube-apiserver drops schedulingConstraints without an error. Therefore, a successful create call does not guarantee that kube-apiserver stored every field. Delegating group creation across controllers Some controllers create intermediate objects that lower-level controllers turn into Pods. For example, a Kubeflow TrainJob creates a JobSet, and that JobSet creates Jobs. The TrainJob controller can compile the Workload for the full training run. However, it cannot create a PodGroup for each Job because it does not create those Jobs. In these chains, the parent controller passes scheduling metadata down through well-known annotations on the child object: scheduling.k8s.io/workload-name (new in v1.38) names the Workload that holds the template, so a controller at any depth can fetch it directly. scheduling.k8s.io/group-template-name names the PodGroupTemplate or CompositePodGroupTemplate to build groups from. scheduling.k8s.io/parent-compositepodgroup names the parent CompositePodGroup that the new groups attach to. The parent controller must set scheduling.k8s.io/workload-name and scheduling.k8s.io/group-template-name together as non-empty, immutable values without inline spec.scheduling . The lower-level controller reads these annotations, fetches the Workload , and passes it to NewBuilderFromExistingWorkload . It then calls NewPodGroup or NewCompositePodGroup to create the runtime groups without recompiling the Workload . The built-in Job, Deployment, and ReplicaSet controllers honor the Workload and template annotations, and the Job controller also honors the parent annotation. Job integration graduates to Beta Built on these building blocks and workloadbuilder , the Job controller integration graduates to Beta in v1.38 behind the WorkloadWithJob feature gate. Key behavior updates since v1.37 include: Owned Jobs (such as Jobs created by a CronJob) that omit spec.scheduling no longer get basic Workload and PodGroup objects. A Job that sets spec.scheduling always gets a Workload and a PodGroup. A Job that omits it gets the basic defaults only if it has no controller owner. When you suspend a Job, the controller deletes its owned PodGroup and keeps the Workload . When the Job resumes, the controller creates a new PodGroup from that Workload . If referenced scheduling objects are missing or invalid, the controller sets a new SchedulingBlocked condition and pauses Pod creation instead of failing the Job. The Job controller honors all three delegation annotations ( workload-name , group-template-name , and parent-compositepodgroup ), so higher-level controllers can delegate PodGroup creation to it. Deployment integration arrives in Alpha In v1.38, the Deployment and ReplicaSet controllers add an Alpha integration behind the WorkloadWithDeployment feature gate. A Deployment can declare spec.scheduling with the same building blocks as a Job. The Deployment controller compiles spec.scheduling into one Workload and passes the delegation annotations to each ReplicaSet. The ReplicaSet controller then creates one PodGroup per active ReplicaSet before it creates Pods. Gang scheduling on a Deployment requires the Recreate strategy. When a Deployment omits spec.scheduling , the controllers create no Workload or PodGroup objects. Ecosystem adoption Several out-of-tree workload controllers already use the building blocks and workloadbuilder : JobSet , LeaderWorkerSet , and Kubeflow Trainer merged initial workloadbuilder -based integrations. The Spark Operator has design and implementation work in progress. Upgrading from v1.37: Controller authors: import the building blocks from k8s.io/api/scheduling/v1 . The v1alpha3 aliases keep existing code working, and new code must use v1 . Controller authors: the topology field of the building blocks ( WorkloadPodGroupSchedulingConstraints / WorkloadCompositePodGroupSchedulingConstraints ) now takes WorkloadTopologyConstraint . Code that fills it with v1alpha3.TopologyConstraint no longer compiles. The PodGroup and CompositePodGroup APIs themselves still use TopologyConstraint . Controller authors: update callers of BuildWorkload , NewPodGroup , and NewCompositePodGroup to expect scheduling.k8s.io/v1beta1 objects. Controller authors: if the scheduling inputs do not change on an update, skip Validate . If they change, pass ValidationInput.OldRoot so that declarative validation checks immutability. Also expect Validate to reject invalid trees, such as basic children under a gang parent or mixed priorityClassName values. Controller authors: review AllowedPolicies and AllowedDisruptionModes . An empty allow-list now rejects everything, including implicit basic and single defaults. WorkloadWithJob users: owned Jobs (for example, CronJob children) without spec.scheduling no longer get Workload or PodGroup objects. When you suspend a Job, the controller now deletes its PodGroup until resume. What's next? With the entire core in Beta, the focus of the Workload-Aware Scheduling Working Group shifts to maturity and adoption: GA for the foundation: the Workload and PodGroup APIs, gang scheduling, workload-aware preemption and the controller integration APIs are targeted to graduate to GA in v1.39, with topology-aware scheduling and the CompositePodGroup API following as they mature. Ecosystem integration: helping controllers such as JobSet and LeaderWorkerSet complete their integrations based on the controller integration APIs, and aligning queueing systems such as Kueue with workload-aware scheduling, so that none of them has to implement gang scheduling and topology-aware placement on its own. Your feedback: Beta is the best time to tell us what doesn't work for your workloads, while the APIs can still change. The priority and order of this work are subject to change. Getting started The scheduling features in this article are disabled by default. To try them out in a test cluster: Enable the scheduling.k8s.io/v1beta1 API group on kube-apiserver with --runtime-config=scheduling.k8s.io/v1beta1=true . Enable the feature gates for the features you want to use: GenericWorkload on kube-apiserver , kube-controller-manager and kube-scheduler enables the Workload and PodGroup APIs, gang scheduling and workload-aware preemption. TopologyAwareWorkloadScheduling on kube-apiserver and kube-scheduler enables topology-aware scheduling. It requires GenericWorkload . CompositePodGroup on kube-apiserver , kube-controller-manager and kube-scheduler enables the CompositePodGroup API. It requires both GenericWorkload and TopologyAwareWorkloadScheduling on every component where you enable it. WorkloadWithJob on kube-apiserver and kube-controller-manager lets Jobs request these features through spec.scheduling . It requires GenericWorkload . WorkloadWithDeployment (Alpha) on kube-apiserver and kube-controller-manager lets Deployments request these features through spec.scheduling . It requires GenericWorkload . For example, to enable all of them: # kube-apiserver --runtime-config = scheduling.k8s.io/v1beta1 = true --feature-gates = GenericWorkload = true,TopologyAwareWorkloadScheduling = true,CompositePodGroup = true,WorkloadWithJob = true,WorkloadWithDeployment = true # kube-controller-manager --feature-gates = GenericWorkload = true,TopologyAwareWorkloadScheduling = true,CompositePodGroup = true,WorkloadWithJob = true,WorkloadWithDeployment = true # kube-scheduler --feature-gates = GenericWorkload = true,TopologyAwareWorkloadScheduling = true,CompositePodGroup = true If you maintain a workload controller, the building blocks are in the k8s.io/api/scheduling/v1 package, and the workloadbuilder library, together with usage examples, is in k8s.io/component-helpers . Neither needs a feature gate of its own, but the objects that the library compiles are only served when the API group and feature gates above are enabled. We encourage you to try out workload-aware scheduling in your test clusters and share your experiences to help shape the future of Kubernetes scheduling. You can send your feedback by: Reaching out via Slack (#wg-workload-aware-scheduling) . Joining the WG Workload-Aware Scheduling or SIG Scheduling meetings. Filing a new issue in the Kubernetes repository. Learn more To learn how to use these features, read the documentation: Workload API , PodGroup API and CompositePodGroup API PodGroup scheduling and gang scheduling Workload-aware preemption Topology-aware workload scheduling Scheduling building block APIs and the workloadbuilder library Job integration with Workload APIs Deployment automatic PodGroup management To dive deeper into the architecture and design of these features, read the KEPs: KEP-4671: Gang Scheduling Support in Kubernetes KEP-5710: Workload-aware preemption KEP-5732: Topology-aware workload scheduling KEP-6012: CompositePodGroup API KEP-6089: WAS: Controller Integration APIs KEP-5547: WAS: Integrate Workload APIs with Job controller KEP-6276: WAS: Integrate Workload APIs with Deployment controller",
+      "pub_dt": "2026-12-17T10:30:00-08:00",
+      "event_id": null,
+      "event_status": "NEW",
+      "event_decision": {
+        "status": "NEW",
+        "publishable": true,
+        "event_id": null,
+        "match": {
+          "event_id": null,
+          "score": 0.2,
+          "level": "NONE",
+          "reason": "below_threshold(0.2)",
+          "new_facts": [],
+          "facts_sim": 0.0518,
+          "title_sim": 0.65
+        },
+        "reason": "未匹配到历史事件，按新事件处理"
+      }
+    }
+  ],
+  "meta": {
+    "run_date": "2026-12-19",
+    "total_collected": 129,
+    "total_researched": 9,
+    "total_selected": 4,
+    "distribution": {
+      "AI": 2,
+      "FinTech": 0,
+      "Java": 2,
+      "Industry": 0
+    },
+    "read_status_counts": {
+      "FULL_TEXT": 31,
+      "PARTIAL_TEXT": 2,
+      "ABSTRACT_ONLY": 0,
+      "TITLE_ONLY": 2,
+      "INACCESSIBLE": 1
+    },
+    "source_type_counts": {
+      "github": 2,
+      "openai": 1,
+      "k8s": 1
+    },
+    "cross_verified": 2,
+    "excluded_reasons": {
+      "stock_rating_noise": 1,
+      "status_INACCESSIBLE": 1,
+      "status_TITLE_ONLY": 2,
+      "analysis_failed": 3,
+      "score_below_70": 3,
+      "event_duplicate": 2
+    },
+    "merged_duplicates": [],
+    "event_decisions": [
+      {
+        "title": "Adk Python v2.17.0",
+        "link": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+        "status": "DUPLICATE",
+        "event_id": "EV-165dae0a26c7ede5",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Kubernetes v1.38: The Lotus of the Heart",
+        "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+        "status": "DUPLICATE",
+        "event_id": "EV-11907bdbf4d44d62",
+        "reason": "同一事件的重复报道（相同链接或相同内容）",
+        "new_facts": []
+      },
+      {
+        "title": "Spring Boot v4.2.1",
+        "link": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Spring Boot v4.1.4",
+        "link": "https://github.com/spring-projects/spring-boot/releases/tag/v4.1.4",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "link": "https://openai.com/index/introducing-gpt-live-1-2",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      },
+      {
+        "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+        "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+        "status": "NEW",
+        "event_id": null,
+        "reason": "未匹配到历史事件，按新事件处理",
+        "new_facts": []
+      }
+    ],
+    "event_sync": {
+      "archives": 29,
+      "items": 137,
+      "created": 0,
+      "updated": 137,
+      "skipped_unposted": 7
+    },
+    "cross_day_window_days": 7,
+    "cross_day_published_window_days": 30
+  },
+  "synthesis": {
+    "highlights": [
+      "Spring Boot 发布 v4.2.1 与 v4.1.4 版本，默认关闭 gRPC 反射功能以提升生产安全性，并集中升级了 Hibernate、Spring Framework 等底层依赖组件。",
+      "Kubernetes v1.38 标志着工作负载感知调度核心正式进入 Beta 阶段，进一步优化了 AI 与批处理场景下的资源调度与抢占策略。"
+    ],
+    "domain_summaries": {
+      "AI": "OpenAI 推出了具备全双工视频与屏幕共享能力的语音模型 GPT-Live-1.2，并将其作为默认模型覆盖多级订阅与 API 开发者；同时 Kubernetes v1.38 将工作负载感知调度核心全面推进至 Beta 阶段，增强了 AI 训练及批处理作业的拓扑与调度能力。",
+      "FinTech": "今日暂无值得重点关注的新进展",
+      "Java": "Spring Boot 连续发布 v4.2.1 与 v4.1.4 两个版本，默认禁用 gRPC 反射以增强安全性，并引入 -1 无限制配置支持大报文传输，同时完成了对 Spring Framework 7、Hibernate 7 及 Tomcat 11 等核心依赖的升级。",
+      "Industry": "今日暂无值得重点关注的新进展"
+    },
+    "insights": [
+      {
+        "title": "Spring Boot 调整 gRPC 默认配置",
+        "fact": "Spring Boot v4.2.1 和 v4.1.4 均默认不再启用 gRPC 反射功能，同时将入站消息与元数据大小限制属性扩展支持设置为 -1。",
+        "trend": "微服务框架在安全性默认策略上正变得更加严格，同时放宽了高吞吐场景下的硬编码限制。",
+        "impact": "升级到这两个版本的微服务应用若依赖 gRPC 动态反射，将会导致客户端自省或调试功能失效。",
+        "implication": "各团队在升级 Spring Boot 版本时，必须在配置中显式核对 gRPC 反射开关并做好回归测试。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Spring Boot v4.2.1",
+          "Spring Boot v4.1.4"
+        ],
+        "_grounded": true
+      },
+      {
+        "title": "Kubernetes 调度核心演进至 Beta",
+        "fact": "Kubernetes v1.38 将拓扑感知调度和 CompositePodGroup API 升级为 Beta，标志着整个工作负载感知调度核心首次全部处于 Beta 阶段。",
+        "trend": "容器编排系统正加速完善面向 AI/ML 训练及批处理作业的原子调度与抢占机制。",
+        "impact": "有助于提升大规模分布式训练和批处理场景下的批次原子性、拓扑亲和性与驱逐效率。",
+        "implication": "基础设施团队可评估在测试环境中引入 Kubernetes v1.38 的工作负载感知调度特性，优化集群资源利用率。",
+        "confidence": "高",
+        "evidence_titles": [
+          "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta"
+        ],
+        "_grounded": true
+      }
+    ],
+    "tracking": [
+      {
+        "item": "Spring Boot 4.2.x",
+        "focus": "关注后续小版本对 gRPC 默认配置或企业级依赖组件的进一步调整",
+        "reason": "评估其在生产环境大规模落地时的兼容性风险",
+        "priority": "高"
+      },
+      {
+        "item": "Kubernetes v1.38",
+        "focus": "跟踪工作负载感知调度核心在生产集群中的稳定性与性能表现",
+        "reason": "为未来支撑 AI/ML 基础设施升级提供数据支持",
+        "priority": "中"
+      }
+    ],
+    "notes": "今日入选情报覆盖 Java 技术栈框架升级与 AI 基础设施调度更新，证据充分，无证据不足的情况。",
+    "ok": true
+  },
+  "gate_errors": []
+}
