@@ -65,7 +65,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-21T00:32:16"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-d33ceda162d90963": {
       "event_id": "EV-d33ceda162d90963",
@@ -201,7 +201,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-5b6a9c4d039f7327": {
       "event_id": "EV-5b6a9c4d039f7327",
@@ -317,7 +317,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-fdbe17c0fe6c010a": {
       "event_id": "EV-fdbe17c0fe6c010a",
@@ -423,7 +423,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-006f9a88cd0e21d2": {
       "event_id": "EV-006f9a88cd0e21d2",
@@ -538,7 +538,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-096063bf548e5455": {
       "event_id": "EV-096063bf548e5455",
@@ -622,7 +622,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-0b0a144440d6eb1c": {
       "event_id": "EV-0b0a144440d6eb1c",
@@ -731,7 +731,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:58",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-a2518f7922fbc362": {
       "event_id": "EV-a2518f7922fbc362",
@@ -839,7 +839,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-4976011e36d92e89": {
       "event_id": "EV-4976011e36d92e89",
@@ -918,7 +918,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-69a2cbdda2e02216": {
       "event_id": "EV-69a2cbdda2e02216",
@@ -999,7 +999,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:00"
     },
     "EV-db0c8b4d46b70be6": {
       "event_id": "EV-db0c8b4d46b70be6",
@@ -1127,7 +1127,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-d73e09cc60ada181": {
       "event_id": "EV-d73e09cc60ada181",
@@ -1224,7 +1224,7 @@
         }
       ],
       "created_at": "2026-12-10T00:36:07",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-133950f476bf76d7": {
       "event_id": "EV-133950f476bf76d7",
@@ -1301,7 +1301,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-69a67f06c7fd1cc6": {
       "event_id": "EV-69a67f06c7fd1cc6",
@@ -1371,7 +1371,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-29a425e1e2c703e4": {
       "event_id": "EV-29a425e1e2c703e4",
@@ -1444,7 +1444,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-4e0c959fed02564b": {
       "event_id": "EV-4e0c959fed02564b",
@@ -1538,7 +1538,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-51c98aa52b866503": {
       "event_id": "EV-51c98aa52b866503",
@@ -1612,7 +1612,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-6139a65f60cb661e": {
       "event_id": "EV-6139a65f60cb661e",
@@ -1683,7 +1683,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-5044ee0b23c5acc2": {
       "event_id": "EV-5044ee0b23c5acc2",
@@ -1773,7 +1773,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-75d0f42e10a0c92b": {
       "event_id": "EV-75d0f42e10a0c92b",
@@ -1859,7 +1859,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-2895c9c2c69b6227": {
       "event_id": "EV-2895c9c2c69b6227",
@@ -1918,7 +1918,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-eb5c9e2789b8ef29": {
       "event_id": "EV-eb5c9e2789b8ef29",
@@ -2010,7 +2010,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-377cc4f4fa29bde5": {
       "event_id": "EV-377cc4f4fa29bde5",
@@ -2096,7 +2096,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-006afe2862176e28": {
       "event_id": "EV-006afe2862176e28",
@@ -2178,7 +2178,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-abbef1edec3e09e0": {
       "event_id": "EV-abbef1edec3e09e0",
@@ -2248,7 +2248,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-5df7e7b3e8e37c95": {
       "event_id": "EV-5df7e7b3e8e37c95",
@@ -2310,7 +2310,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c0f6169775c53aaa": {
       "event_id": "EV-c0f6169775c53aaa",
@@ -2387,7 +2387,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-de5eb4861ef872d6": {
       "event_id": "EV-de5eb4861ef872d6",
@@ -2467,7 +2467,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-9e7ef03ded83642b": {
       "event_id": "EV-9e7ef03ded83642b",
@@ -2545,7 +2545,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-64cf916373dc7ec5": {
       "event_id": "EV-64cf916373dc7ec5",
@@ -2607,7 +2607,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-6aca0ea5958df8e9": {
       "event_id": "EV-6aca0ea5958df8e9",
@@ -2665,7 +2665,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-a023b8ca8e85a550": {
       "event_id": "EV-a023b8ca8e85a550",
@@ -2747,7 +2747,7 @@
         }
       ],
       "created_at": "2026-12-06T00:32:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-730748fc075cbb19": {
       "event_id": "EV-730748fc075cbb19",
@@ -2895,7 +2895,7 @@
         }
       ],
       "created_at": "2026-12-14T00:33:37",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-8d42ef90d910f51a": {
       "event_id": "EV-8d42ef90d910f51a",
@@ -2957,7 +2957,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-e45cc4b45f53e876": {
       "event_id": "EV-e45cc4b45f53e876",
@@ -3024,7 +3024,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c76446ec424e4865": {
       "event_id": "EV-c76446ec424e4865",
@@ -3106,7 +3106,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-1c1037088a4d8a3b": {
       "event_id": "EV-1c1037088a4d8a3b",
@@ -3173,7 +3173,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-5231461949bbb1df": {
       "event_id": "EV-5231461949bbb1df",
@@ -3312,7 +3312,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-32d4695893f37c70": {
       "event_id": "EV-32d4695893f37c70",
@@ -3392,7 +3392,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-0966820a6de902c2": {
       "event_id": "EV-0966820a6de902c2",
@@ -3467,7 +3467,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-1d5368f4b4c41cfc": {
       "event_id": "EV-1d5368f4b4c41cfc",
@@ -3527,7 +3527,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-2953cd0def7754e8": {
       "event_id": "EV-2953cd0def7754e8",
@@ -3596,7 +3596,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-97d498cb2ffe717e": {
       "event_id": "EV-97d498cb2ffe717e",
@@ -3675,7 +3675,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-29ffa7de89483cc4": {
       "event_id": "EV-29ffa7de89483cc4",
@@ -3746,7 +3746,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-0fe27e66b0396e65": {
       "event_id": "EV-0fe27e66b0396e65",
@@ -3807,7 +3807,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-5768b161d18ac817": {
       "event_id": "EV-5768b161d18ac817",
@@ -3885,7 +3885,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-31f0598ffd31b89a": {
       "event_id": "EV-31f0598ffd31b89a",
@@ -3965,7 +3965,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c271d33a2b38feaf": {
       "event_id": "EV-c271d33a2b38feaf",
@@ -4023,7 +4023,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-cb883ed65f2349ba": {
       "event_id": "EV-cb883ed65f2349ba",
@@ -4087,7 +4087,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-a5da9a89f8d40527": {
       "event_id": "EV-a5da9a89f8d40527",
@@ -4153,7 +4153,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-32d5b438ea7f7f55": {
       "event_id": "EV-32d5b438ea7f7f55",
@@ -4224,7 +4224,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-0cac5335e367944f": {
       "event_id": "EV-0cac5335e367944f",
@@ -4288,7 +4288,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-b96ff355ca38bbe1": {
       "event_id": "EV-b96ff355ca38bbe1",
@@ -4353,7 +4353,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:01",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-425126ff2ba4f8ed": {
       "event_id": "EV-425126ff2ba4f8ed",
@@ -4425,7 +4425,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-a1a027c6b255e2fe": {
       "event_id": "EV-a1a027c6b255e2fe",
@@ -4488,7 +4488,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:09",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-0cebb13330a7c6e5": {
       "event_id": "EV-0cebb13330a7c6e5",
@@ -4546,7 +4546,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:09",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-ba4d522bb9a01d8a": {
       "event_id": "EV-ba4d522bb9a01d8a",
@@ -4641,7 +4641,7 @@
         }
       ],
       "created_at": "2026-12-11T00:35:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-54e419e96afcd50f": {
       "event_id": "EV-54e419e96afcd50f",
@@ -4706,7 +4706,7 @@
         }
       ],
       "created_at": "2026-12-06T00:33:09",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-0c732bb9763f013d": {
       "event_id": "EV-0c732bb9763f013d",
@@ -4767,7 +4767,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-0f3826e93b5fa370": {
       "event_id": "EV-0f3826e93b5fa370",
@@ -4828,7 +4828,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-07f1d0a59764aaf9": {
       "event_id": "EV-07f1d0a59764aaf9",
@@ -4907,7 +4907,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-dfb06a13cce333f8": {
       "event_id": "EV-dfb06a13cce333f8",
@@ -4972,7 +4972,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-3218f37b0f12c175": {
       "event_id": "EV-3218f37b0f12c175",
@@ -5036,7 +5036,7 @@
         }
       ],
       "created_at": "2026-12-07T00:33:12",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-6afbb61b751c6b80": {
       "event_id": "EV-6afbb61b751c6b80",
@@ -5124,7 +5124,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-231119333eeb86ba": {
       "event_id": "EV-231119333eeb86ba",
@@ -5211,7 +5211,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-b20110cf2ef117c0": {
       "event_id": "EV-b20110cf2ef117c0",
@@ -5273,7 +5273,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-3e8b339620994d93": {
       "event_id": "EV-3e8b339620994d93",
@@ -5344,7 +5344,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-efbdd7f32a9361f8": {
       "event_id": "EV-efbdd7f32a9361f8",
@@ -5402,7 +5402,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-aa1d6beb425490b7": {
       "event_id": "EV-aa1d6beb425490b7",
@@ -5459,7 +5459,7 @@
         }
       ],
       "created_at": "2026-12-08T06:38:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-b73960804086523b": {
       "event_id": "EV-b73960804086523b",
@@ -5531,7 +5531,7 @@
         }
       ],
       "created_at": "2026-12-09T00:34:51",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-50d5c054e0b30cbc": {
       "event_id": "EV-50d5c054e0b30cbc",
@@ -5596,7 +5596,7 @@
         }
       ],
       "created_at": "2026-12-09T00:34:51",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-4c0fb385eb452b98": {
       "event_id": "EV-4c0fb385eb452b98",
@@ -5655,7 +5655,7 @@
         }
       ],
       "created_at": "2026-12-10T00:36:07",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-812f435061d0307f": {
       "event_id": "EV-812f435061d0307f",
@@ -5726,7 +5726,7 @@
         }
       ],
       "created_at": "2026-12-10T00:36:07",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-050d162fd468b093": {
       "event_id": "EV-050d162fd468b093",
@@ -5792,7 +5792,7 @@
         }
       ],
       "created_at": "2026-12-10T00:36:07",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-e368deac12af7443": {
       "event_id": "EV-e368deac12af7443",
@@ -5862,7 +5862,7 @@
         }
       ],
       "created_at": "2026-12-11T00:35:59",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c1100e4068bd85d6": {
       "event_id": "EV-c1100e4068bd85d6",
@@ -5935,7 +5935,7 @@
         }
       ],
       "created_at": "2026-12-11T00:36:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-66c00862bd594470": {
       "event_id": "EV-66c00862bd594470",
@@ -6001,7 +6001,7 @@
         }
       ],
       "created_at": "2026-12-11T00:36:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-86957f38d33438c7": {
       "event_id": "EV-86957f38d33438c7",
@@ -6066,7 +6066,7 @@
         }
       ],
       "created_at": "2026-12-11T00:36:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-66e269decab3c709": {
       "event_id": "EV-66e269decab3c709",
@@ -6131,7 +6131,7 @@
         }
       ],
       "created_at": "2026-12-11T00:36:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-860e59aa15840b6b": {
       "event_id": "EV-860e59aa15840b6b",
@@ -6204,7 +6204,7 @@
         }
       ],
       "created_at": "2026-12-12T00:34:09",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-37d79b42610921d9": {
       "event_id": "EV-37d79b42610921d9",
@@ -6272,7 +6272,7 @@
         }
       ],
       "created_at": "2026-12-12T00:34:09",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-dee569f9f17d1a0d": {
       "event_id": "EV-dee569f9f17d1a0d",
@@ -6337,7 +6337,7 @@
         }
       ],
       "created_at": "2026-12-12T00:34:09",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-0df93d0af28f6642": {
       "event_id": "EV-0df93d0af28f6642",
@@ -6404,7 +6404,7 @@
         }
       ],
       "created_at": "2026-12-12T00:34:09",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c746703d91e08d4f": {
       "event_id": "EV-c746703d91e08d4f",
@@ -6474,7 +6474,7 @@
         }
       ],
       "created_at": "2026-12-13T00:33:13",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-b6388900c11e8a2b": {
       "event_id": "EV-b6388900c11e8a2b",
@@ -6530,7 +6530,7 @@
         }
       ],
       "created_at": "2026-12-13T00:33:13",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-483e57b956897f75": {
       "event_id": "EV-483e57b956897f75",
@@ -6614,7 +6614,7 @@
         }
       ],
       "created_at": "2026-12-14T00:33:37",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-a810651f96fabdca": {
       "event_id": "EV-a810651f96fabdca",
@@ -6679,7 +6679,7 @@
         }
       ],
       "created_at": "2026-12-14T00:33:37",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-1a2ba1597f45c9c2": {
       "event_id": "EV-1a2ba1597f45c9c2",
@@ -6745,7 +6745,7 @@
         }
       ],
       "created_at": "2026-12-14T00:33:37",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-6e265fc1119875e1": {
       "event_id": "EV-6e265fc1119875e1",
@@ -6818,7 +6818,7 @@
         }
       ],
       "created_at": "2026-12-16T00:36:42",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-d706da71950ba3ca": {
       "event_id": "EV-d706da71950ba3ca",
@@ -6880,7 +6880,7 @@
         }
       ],
       "created_at": "2026-12-16T00:36:43",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-a0dd08ad99a84614": {
       "event_id": "EV-a0dd08ad99a84614",
@@ -6947,7 +6947,7 @@
         }
       ],
       "created_at": "2026-12-16T00:36:43",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-88c9bce781ae8257": {
       "event_id": "EV-88c9bce781ae8257",
@@ -7014,7 +7014,7 @@
         }
       ],
       "created_at": "2026-12-16T00:36:43",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-d8502645593fdb96": {
       "event_id": "EV-d8502645593fdb96",
@@ -7077,7 +7077,7 @@
         }
       ],
       "created_at": "2026-12-17T00:36:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-cccda1915f987bbd": {
       "event_id": "EV-cccda1915f987bbd",
@@ -7147,7 +7147,7 @@
         }
       ],
       "created_at": "2026-12-17T00:36:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c947a215bad585de": {
       "event_id": "EV-c947a215bad585de",
@@ -7212,7 +7212,7 @@
         }
       ],
       "created_at": "2026-12-17T00:36:08",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-d83df0bcdae7a9cb": {
       "event_id": "EV-d83df0bcdae7a9cb",
@@ -7292,7 +7292,7 @@
         }
       ],
       "created_at": "2026-12-18T00:34:31",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-165dae0a26c7ede5": {
       "event_id": "EV-165dae0a26c7ede5",
@@ -7360,7 +7360,7 @@
         }
       ],
       "created_at": "2026-12-18T00:34:31",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-11907bdbf4d44d62": {
       "event_id": "EV-11907bdbf4d44d62",
@@ -7429,7 +7429,7 @@
         }
       ],
       "created_at": "2026-12-18T00:34:31",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-8e64723a05993dda": {
       "event_id": "EV-8e64723a05993dda",
@@ -7492,7 +7492,7 @@
         }
       ],
       "created_at": "2026-12-18T00:34:31",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-2e980fd02988f8f8": {
       "event_id": "EV-2e980fd02988f8f8",
@@ -7558,7 +7558,7 @@
         }
       ],
       "created_at": "2026-12-19T00:36:28",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-848eed87983207a2": {
       "event_id": "EV-848eed87983207a2",
@@ -7621,7 +7621,7 @@
         }
       ],
       "created_at": "2026-12-19T00:36:28",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c689559232f234eb": {
       "event_id": "EV-c689559232f234eb",
@@ -7688,7 +7688,7 @@
         }
       ],
       "created_at": "2026-12-19T00:36:28",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-a5a3f8e5c80894e5": {
       "event_id": "EV-a5a3f8e5c80894e5",
@@ -7765,7 +7765,7 @@
         }
       ],
       "created_at": "2026-12-19T00:36:28",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-052a6d5ce305f81e": {
       "event_id": "EV-052a6d5ce305f81e",
@@ -7836,7 +7836,7 @@
         }
       ],
       "created_at": "2026-12-20T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-2cdd5ef1c3f3046c": {
       "event_id": "EV-2cdd5ef1c3f3046c",
@@ -7901,7 +7901,7 @@
         }
       ],
       "created_at": "2026-12-20T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c8a3875a04bb63f7": {
       "event_id": "EV-c8a3875a04bb63f7",
@@ -7969,7 +7969,7 @@
         }
       ],
       "created_at": "2026-12-20T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-eb383787d5acddfd": {
       "event_id": "EV-eb383787d5acddfd",
@@ -8034,7 +8034,7 @@
         }
       ],
       "created_at": "2026-12-20T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-8193fe41418822b8": {
       "event_id": "EV-8193fe41418822b8",
@@ -8102,7 +8102,7 @@
         }
       ],
       "created_at": "2026-12-20T00:33:00",
-      "updated_at": "2026-12-21T00:32:17"
+      "updated_at": "2026-12-22T00:34:01"
     },
     "EV-c7fe6e541e1da47b": {
       "event_id": "EV-c7fe6e541e1da47b",
@@ -8163,7 +8163,379 @@
         }
       ],
       "created_at": "2026-12-21T00:32:22",
-      "updated_at": "2026-12-21T00:32:22"
+      "updated_at": "2026-12-22T00:34:01"
+    },
+    "EV-c4002ff016e9fa39": {
+      "event_id": "EV-c4002ff016e9fa39",
+      "event_title": "Apache Dubbo Java 3.3.8",
+      "normalized_title": "apache dubbo java 3 3 8",
+      "domain": "Java",
+      "entities": [
+        "host:github.com",
+        "org:apache",
+        "product:apache/dubbo",
+        "proper:admin",
+        "proper:apache",
+        "proper:content-type",
+        "proper:dubbo",
+        "proper:istio",
+        "proper:java",
+        "proper:triple",
+        "proper:workload",
+        "version:0.8.0"
+      ],
+      "event_type": "release",
+      "product_key": "apache/dubbo",
+      "version_key": "0.8.0",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_published": "2026-12-22",
+      "last_published": "2026-12-22",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "615ff7c55f9d4e56"
+      ],
+      "source_urls": [
+        "https://github.com/apache/dubbo/releases/tag/3.3.8"
+      ],
+      "normalized_urls": [
+        "https://github.com/apache/dubbo/releases/tag/3.3.8"
+      ],
+      "core_facts_hash": "19e6521ebf024153",
+      "last_published_facts_hash": "19e6521ebf024153",
+      "facts_text": "apache dubbo java 3 3 8 版本支持使用可选的 dubbo xds 模块通过 istio 发现 triple 工作负载 在托管模式下配合 dubbo admin 0 8 0 和 workload v2 解析修订版本特定的元数据 新版本允许通过 content type 选择 triple 编解码器并向消费者通告支持的格式 同时支持配置最大服务器连接年龄以轮换长寿命连接 升级指南指出需要将 org apache dubbo dubbo bom 设置为 3 3 8 并对齐显式版本的 dubbo 模块 仅为使用原生 xds 的应用程序添加 org apache dubbo dubbo xds",
+      "published_facts": [
+        "31dff7f95fd2",
+        "cc147ad3835c",
+        "d4cd0469504b"
+      ],
+      "published_fact_texts": [
+        "Apache Dubbo Java 3.3.8 版本支持使用可选的 dubbo-xds 模块通过 Istio 发现 Triple 工作负载，在托管模式下配合 Dubbo Admin 0.8.0 和 Workload v2 解析修订版本特定的元数据。",
+        "新版本允许通过 Content-Type 选择 Triple 编解码器并向消费者通告支持的格式，同时支持配置最大服务器连接年龄以轮换长寿命连接。",
+        "升级指南指出需要将 org.apache.dubbo:dubbo-bom 设置为 3.3.8 并对齐显式版本的 Dubbo 模块，仅为使用原生 xDS 的应用程序添加 org.apache.dubbo:dubbo-xds。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-22",
+          "tic_id": "TIC-D-20261222",
+          "status": "NEW",
+          "article_id": "615ff7c55f9d4e56",
+          "new_facts": [],
+          "ts": "2026-12-22T00:34:10"
+        }
+      ],
+      "created_at": "2026-12-22T00:34:10",
+      "updated_at": "2026-12-22T00:34:10"
+    },
+    "EV-0d156334fffb6d72": {
+      "event_id": "EV-0d156334fffb6d72",
+      "event_title": "Fluid-Sinapis: Intelligent cloud native cache management",
+      "normalized_title": "intelligent cloud native cache management",
+      "domain": "AI",
+      "entities": [
+        "host:www.cncf.io",
+        "org:kubernetes",
+        "product:fluid-sinapis",
+        "proper:fluid",
+        "proper:fluid-sinapis",
+        "proper:intelligent",
+        "proper:kubernetes",
+        "proper:llm",
+        "proper:prometheus",
+        "proper:sinapis"
+      ],
+      "event_type": "other",
+      "product_key": "fluid-sinapis",
+      "version_key": "",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_published": "2026-12-22",
+      "last_published": "2026-12-22",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "6be0b3442a757eb2"
+      ],
+      "source_urls": [
+        "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/"
+      ],
+      "normalized_urls": [
+        "https://cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management"
+      ],
+      "core_facts_hash": "5c3e2a891b0571b5",
+      "last_published_facts_hash": "5c3e2a891b0571b5",
+      "facts_text": "fluid sinapis 是一个构建在 llm 代理框架上的 fluid 弹性缓存管理系统 旨在将 fluid 缓存管理从传统的人工或基于规则的管理升级为自主感知 智能决策和自动执行的系统 该系统的核心闭环包含六个步骤 定时收集多源指标 sinapis 大模型智能分析 生成缓存执行计划 sinapis 大模型评审计划 调用 fluid 技能执行以及记录执行结果 系统通过插件化方式采集来自 fluid 缓存状态 kubernetes 集群以及业务系统本身的数据 并将其统一存储在时序数据库 prometheus 中 当前版本提供了四种内置的 fluid 操作技能 缓存文件预加载 缓存文件移除 缓存容量扩展和缓存容量减少 用户还可以编写自定义策略技能来注入自己的决策逻辑",
+      "published_facts": [
+        "662dec33e21e",
+        "c5edda405480",
+        "d4b5dd2993f8",
+        "e4e3e9cdccef"
+      ],
+      "published_fact_texts": [
+        "Fluid-Sinapis 是一个构建在 LLM 代理框架上的 Fluid 弹性缓存管理系统，旨在将 Fluid 缓存管理从传统的人工或基于规则的管理升级为自主感知、智能决策和自动执行的系统。",
+        "该系统的核心闭环包含六个步骤：定时收集多源指标、Sinapis 大模型智能分析、生成缓存执行计划、Sinapis 大模型评审计划、调用 Fluid 技能执行以及记录执行结果。",
+        "系统通过插件化方式采集来自 Fluid 缓存状态、Kubernetes 集群以及业务系统本身的数据，并将其统一存储在时序数据库 Prometheus 中。",
+        "当前版本提供了四种内置的 Fluid 操作技能：缓存文件预加载、缓存文件移除、缓存容量扩展和缓存容量减少，用户还可以编写自定义策略技能来注入自己的决策逻辑。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-22",
+          "tic_id": "TIC-D-20261222",
+          "status": "NEW",
+          "article_id": "6be0b3442a757eb2",
+          "new_facts": [],
+          "ts": "2026-12-22T00:34:10"
+        }
+      ],
+      "created_at": "2026-12-22T00:34:10",
+      "updated_at": "2026-12-22T00:34:10"
+    },
+    "EV-916215355eed3ef1": {
+      "event_id": "EV-916215355eed3ef1",
+      "event_title": "v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
+      "normalized_title": "v2 4 0 new oauth client skills extensions api and middleware",
+      "domain": "AI",
+      "entities": [
+        "host:github.com",
+        "product:modelcontextprotocol/python-sdk",
+        "proper:api",
+        "proper:connectionclosederror",
+        "proper:mcperror",
+        "proper:new",
+        "proper:oauth",
+        "proper:python",
+        "proper:requesttimeouterror",
+        "proper:sessionnotfounderror",
+        "proper:skills",
+        "version:2.3.0"
+      ],
+      "event_type": "release",
+      "product_key": "modelcontextprotocol/python-sdk",
+      "version_key": "2.3.0",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_published": "2026-12-22",
+      "last_published": "2026-12-22",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "71eab9522006970f"
+      ],
+      "source_urls": [
+        "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
+      ],
+      "normalized_urls": [
+        "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
+      ],
+      "core_facts_hash": "d89edb951d9f75f1",
+      "last_published_facts_hash": "d89edb951d9f75f1",
+      "facts_text": "mcp 2 4 0 版本引入了内置的 oauth 客户端 mcp client oauth 暂行代理技能支持 自定义协议方法与中间件的公共扩展点 并支持 python 3 15 同时丢弃了对 python 3 10 的支持 新增了专用的 mcperror 传输失败子类 包括 requesttimeouterror connectionclosederror 和 sessionnotfounderror 使超时 断开连接和丢失会话能够被分别捕获 升级要求 python 3 11 及以上版本 python 3 10 不再受支持 使用 pip 和 uv 在 python 3 10 上将继续安装 2 3 0 版本",
+      "published_facts": [
+        "f651531db1b3",
+        "fd2d76a9642f",
+        "ff76f824e1cf"
+      ],
+      "published_fact_texts": [
+        "mcp 2.4.0 版本引入了内置的 OAuth 客户端（mcp.client.oauth）、暂行代理技能支持、自定义协议方法与中间件的公共扩展点，并支持 Python 3.15 同时丢弃了对 Python 3.10 的支持。",
+        "新增了专用的 MCPError 传输失败子类，包括 RequestTimeoutError、ConnectionClosedError 和 SessionNotFoundError，使超时、断开连接和丢失会话能够被分别捕获。",
+        "升级要求 Python 3.11 及以上版本，Python 3.10 不再受支持，使用 pip 和 uv 在 Python 3.10 上将继续安装 2.3.0 版本。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-22",
+          "tic_id": "TIC-D-20261222",
+          "status": "NEW",
+          "article_id": "71eab9522006970f",
+          "new_facts": [],
+          "ts": "2026-12-22T00:34:10"
+        }
+      ],
+      "created_at": "2026-12-22T00:34:10",
+      "updated_at": "2026-12-22T00:34:10"
+    },
+    "EV-1848c9ef0ef17466": {
+      "event_id": "EV-1848c9ef0ef17466",
+      "event_title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "normalized_title": "终结 写给人看的代码 anthropic 开源新语言 rattle 目标是比 rust 快 10 倍",
+      "domain": "AI",
+      "entities": [
+        "host:www.infoq.cn",
+        "org:anthropic",
+        "org:apache",
+        "org:github",
+        "product:anthropic",
+        "proper:anthropic",
+        "proper:antt",
+        "proper:apache",
+        "proper:github",
+        "proper:linux",
+        "proper:rattle",
+        "proper:rust",
+        "version:2.0"
+      ],
+      "event_type": "research",
+      "product_key": "anthropic",
+      "version_key": "2.0",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_published": "2026-12-22",
+      "last_published": "2026-12-22",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "2d694fa1cf99f9eb"
+      ],
+      "source_urls": [
+        "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z"
+      ],
+      "normalized_urls": [
+        "https://infoq.cn/article/JEybc1fjWUhsmVKiNw7Z"
+      ],
+      "core_facts_hash": "e00a67b67e16071b",
+      "last_published_facts_hash": "e00a67b67e16071b",
+      "facts_text": "12 月 17 日 anthropic 在 github 上悄然开源了一门名为 rattle 的编程语言 apache 2 0 协议 rattle 定位是一门类 rust 的依赖类型系统编程语言 面向操作系统内核 驱动 语言运行时等底层基础设施 rattle 仓库直接打包了三块相互咬合的底层组件 包括 rattle 语言本体与自举编译器 自研依赖类型证明助手 antt x86 处理器与 linux 形式化模型 anthropic 在仓库顶部挂着醒目的警告 指出当前版本为研究预览版 不维护 未经安全审计 严禁用于生产",
+      "published_facts": [
+        "2abc756b02b3",
+        "4f6b9e211062",
+        "99a3727250a7",
+        "d911b83f0106"
+      ],
+      "published_fact_texts": [
+        "12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2.0 协议）。",
+        "Rattle 定位是一门类 Rust 的依赖类型系统编程语言，面向操作系统内核、驱动、语言运行时等底层基础设施。",
+        "Rattle 仓库直接打包了三块相互咬合的底层组件，包括 Rattle 语言本体与自举编译器、自研依赖类型证明助手 AnTT、x86 处理器与 Linux 形式化模型。",
+        "Anthropic 在仓库顶部挂着醒目的警告，指出当前版本为研究预览版、不维护、未经安全审计、严禁用于生产。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-22",
+          "tic_id": "TIC-D-20261222",
+          "status": "NEW",
+          "article_id": "2d694fa1cf99f9eb",
+          "new_facts": [],
+          "ts": "2026-12-22T00:34:11"
+        }
+      ],
+      "created_at": "2026-12-22T00:34:11",
+      "updated_at": "2026-12-22T00:34:11"
+    },
+    "EV-f0e94f842a0f12f5": {
+      "event_id": "EV-f0e94f842a0f12f5",
+      "event_title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "normalized_title": "华为盘古重写三大核心算子 昇腾上最高加速3 5倍 全开源了",
+      "domain": "AI",
+      "entities": [
+        "host:www.qbitai.com",
+        "proper:atlas",
+        "proper:fp32",
+        "proper:indexer",
+        "proper:sfa"
+      ],
+      "event_type": "announcement",
+      "product_key": "",
+      "version_key": "",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_published": "2026-12-22",
+      "last_published": "2026-12-22",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "c36cc0de04051067"
+      ],
+      "source_urls": [
+        "https://www.qbitai.com/2026/12/518186.html"
+      ],
+      "normalized_urls": [
+        "https://qbitai.com/2026/12/518186.html"
+      ],
+      "core_facts_hash": "e7063793ba3b5f08",
+      "last_published_facts_hash": "e7063793ba3b5f08",
+      "facts_text": "盘古团队将大模型主流的三个核心算子 indexer sfa 和 mhc 在昇腾生态上全部做了重写 在atlas a3上相较原有实现跑出了2到3 5的加速比 新一代昇腾950上 mhc相比三段式fp32方案的加速比达到了3 34 优化方案和代码已开源并逐步回馈社区 华为盘古算子团队在12月17日的直播分享中指出 新优化策略更关心在硬件上实现同样功能时如何让硬件付出的代价最小 利用矩阵计算单元的算力优势来覆盖引入的额外开销",
+      "published_facts": [
+        "06c15614197d",
+        "329025201fdf",
+        "719b1ef19243"
+      ],
+      "published_fact_texts": [
+        "盘古团队将大模型主流的三个核心算子 Indexer、SFA 和 mHC 在昇腾生态上全部做了重写，在Atlas A3上相较原有实现跑出了2到3.5的加速比。",
+        "新一代昇腾950上，mHC相比三段式FP32方案的加速比达到了3.34，优化方案和代码已开源并逐步回馈社区。",
+        "华为盘古算子团队在12月17日的直播分享中指出，新优化策略更关心在硬件上实现同样功能时如何让硬件付出的代价最小，利用矩阵计算单元的算力优势来覆盖引入的额外开销。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-22",
+          "tic_id": "TIC-D-20261222",
+          "status": "NEW",
+          "article_id": "c36cc0de04051067",
+          "new_facts": [],
+          "ts": "2026-12-22T00:34:11"
+        }
+      ],
+      "created_at": "2026-12-22T00:34:11",
+      "updated_at": "2026-12-22T00:34:11"
+    },
+    "EV-cea4b7212f04a1fa": {
+      "event_id": "EV-cea4b7212f04a1fa",
+      "event_title": "Publish GHSA-7574-87vg-px7c",
+      "normalized_title": "publish ghsa 7574 87vg px7c",
+      "domain": "Java",
+      "entities": [
+        "host:github.com",
+        "org:github",
+        "product:github/advisory-database",
+        "proper:advisory",
+        "proper:ghsa-7574-87vg-px7c",
+        "proper:github",
+        "proper:json",
+        "proper:maven",
+        "proper:publish",
+        "proper:url"
+      ],
+      "event_type": "security",
+      "product_key": "github/advisory-database",
+      "version_key": "",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_published": "2026-12-22",
+      "last_published": "2026-12-22",
+      "lifecycle": "ACTIVE",
+      "article_ids": [
+        "ddf0a8d5e81f7534"
+      ],
+      "source_urls": [
+        "https://github.com/github/advisory-database/commit/03630803cffa699d969e1cb342ad04cfe89f8550"
+      ],
+      "normalized_urls": [
+        "https://github.com/github/advisory-database/commit/03630803cffa699d969e1cb342ad04cfe89f8550"
+      ],
+      "core_facts_hash": "df0c71c2b84b5037",
+      "last_published_facts_hash": "df0c71c2b84b5037",
+      "facts_text": "github advisory db 发布了编号为 ghsa 7574 87vg px7c 的安全公告 并对相关 json 文件的修改时间进行了更新 受影响的 maven 生态组件包括 com vaadin vaadin 以及 com vaadin vaadin spreadsheet flow 公告中列出了相关的安全通告链接 https vaadin com security cve 2026 93547 以及多个来自 vaadin flow components 和 vaadin spreadsheet 的代码提交与拉取请求 url",
+      "published_facts": [
+        "2124ada4da17",
+        "7aefa401652c",
+        "c6cf91bc9a9b"
+      ],
+      "published_fact_texts": [
+        "GitHub Advisory DB 发布了编号为 GHSA-7574-87vg-px7c 的安全公告，并对相关 JSON 文件的修改时间进行了更新。",
+        "受影响的 Maven 生态组件包括 com.vaadin:vaadin 以及 com.vaadin:vaadin-spreadsheet-flow。",
+        "公告中列出了相关的安全通告链接 https://vaadin.com/security/cve-2026-93547 以及多个来自 vaadin/flow-components 和 vaadin/spreadsheet 的代码提交与拉取请求 URL。"
+      ],
+      "new_facts": [],
+      "publish_history": [
+        {
+          "run_date": "2026-12-22",
+          "tic_id": "TIC-D-20261222",
+          "status": "NEW",
+          "article_id": "ddf0a8d5e81f7534",
+          "new_facts": [],
+          "ts": "2026-12-22T00:34:11"
+        }
+      ],
+      "created_at": "2026-12-22T00:34:11",
+      "updated_at": "2026-12-22T00:34:11"
     }
   },
   "articles": {
@@ -12834,7 +13206,203 @@
       ],
       "event_id": "EV-c7fe6e541e1da47b",
       "last_seen": "2026-12-21"
+    },
+    "615ff7c55f9d4e56": {
+      "article_id": "615ff7c55f9d4e56",
+      "url": "https://github.com/apache/dubbo/releases/tag/3.3.8",
+      "normalized_url": "https://github.com/apache/dubbo/releases/tag/3.3.8",
+      "title": "Apache Dubbo Java 3.3.8",
+      "normalized_title": "apache dubbo java 3 3 8",
+      "domain": "Java",
+      "event_type": "release",
+      "product_key": "apache/dubbo",
+      "version_key": "0.8.0",
+      "entities": [
+        "host:github.com",
+        "org:apache",
+        "product:apache/dubbo",
+        "proper:admin",
+        "proper:apache",
+        "proper:content-type",
+        "proper:dubbo",
+        "proper:istio",
+        "proper:java",
+        "proper:triple",
+        "proper:workload",
+        "version:0.8.0"
+      ],
+      "content_hash": "19e6521ebf024153",
+      "published_time": "2026-12-21T02:29:15Z",
+      "fact_fps": [
+        "31dff7f95fd2",
+        "cc147ad3835c",
+        "d4cd0469504b"
+      ],
+      "event_id": "EV-c4002ff016e9fa39",
+      "last_seen": "2026-12-22"
+    },
+    "6be0b3442a757eb2": {
+      "article_id": "6be0b3442a757eb2",
+      "url": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
+      "normalized_url": "https://cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management",
+      "title": "Fluid-Sinapis: Intelligent cloud native cache management",
+      "normalized_title": "intelligent cloud native cache management",
+      "domain": "AI",
+      "event_type": "other",
+      "product_key": "fluid-sinapis",
+      "version_key": "",
+      "entities": [
+        "host:www.cncf.io",
+        "org:kubernetes",
+        "product:fluid-sinapis",
+        "proper:fluid",
+        "proper:fluid-sinapis",
+        "proper:intelligent",
+        "proper:kubernetes",
+        "proper:llm",
+        "proper:prometheus",
+        "proper:sinapis"
+      ],
+      "content_hash": "5c3e2a891b0571b5",
+      "published_time": "2026-12-21T12:00:00+00:00",
+      "fact_fps": [
+        "d4b5dd2993f8",
+        "c5edda405480",
+        "e4e3e9cdccef",
+        "662dec33e21e"
+      ],
+      "event_id": "EV-0d156334fffb6d72",
+      "last_seen": "2026-12-22"
+    },
+    "71eab9522006970f": {
+      "article_id": "71eab9522006970f",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "normalized_url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "title": "v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
+      "normalized_title": "v2 4 0 new oauth client skills extensions api and middleware",
+      "domain": "AI",
+      "event_type": "release",
+      "product_key": "modelcontextprotocol/python-sdk",
+      "version_key": "2.3.0",
+      "entities": [
+        "host:github.com",
+        "product:modelcontextprotocol/python-sdk",
+        "proper:api",
+        "proper:connectionclosederror",
+        "proper:mcperror",
+        "proper:new",
+        "proper:oauth",
+        "proper:python",
+        "proper:requesttimeouterror",
+        "proper:sessionnotfounderror",
+        "proper:skills",
+        "version:2.3.0"
+      ],
+      "content_hash": "d89edb951d9f75f1",
+      "published_time": "2026-12-18T23:33:21Z",
+      "fact_fps": [
+        "f651531db1b3",
+        "fd2d76a9642f",
+        "ff76f824e1cf"
+      ],
+      "event_id": "EV-916215355eed3ef1",
+      "last_seen": "2026-12-22"
+    },
+    "2d694fa1cf99f9eb": {
+      "article_id": "2d694fa1cf99f9eb",
+      "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z",
+      "normalized_url": "https://infoq.cn/article/JEybc1fjWUhsmVKiNw7Z",
+      "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "normalized_title": "终结 写给人看的代码 anthropic 开源新语言 rattle 目标是比 rust 快 10 倍",
+      "domain": "AI",
+      "event_type": "research",
+      "product_key": "anthropic",
+      "version_key": "2.0",
+      "entities": [
+        "host:www.infoq.cn",
+        "org:anthropic",
+        "org:apache",
+        "org:github",
+        "product:anthropic",
+        "proper:anthropic",
+        "proper:antt",
+        "proper:apache",
+        "proper:github",
+        "proper:linux",
+        "proper:rattle",
+        "proper:rust",
+        "version:2.0"
+      ],
+      "content_hash": "e00a67b67e16071b",
+      "published_time": "2026-12-21T17:50:48+00:00",
+      "fact_fps": [
+        "2abc756b02b3",
+        "d911b83f0106",
+        "4f6b9e211062",
+        "99a3727250a7"
+      ],
+      "event_id": "EV-1848c9ef0ef17466",
+      "last_seen": "2026-12-22"
+    },
+    "c36cc0de04051067": {
+      "article_id": "c36cc0de04051067",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "normalized_url": "https://qbitai.com/2026/12/518186.html",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "normalized_title": "华为盘古重写三大核心算子 昇腾上最高加速3 5倍 全开源了",
+      "domain": "AI",
+      "event_type": "announcement",
+      "product_key": "",
+      "version_key": "",
+      "entities": [
+        "host:www.qbitai.com",
+        "proper:atlas",
+        "proper:fp32",
+        "proper:indexer",
+        "proper:sfa"
+      ],
+      "content_hash": "e7063793ba3b5f08",
+      "published_time": "2026-12-20T13:10:09+00:00",
+      "fact_fps": [
+        "329025201fdf",
+        "719b1ef19243",
+        "06c15614197d"
+      ],
+      "event_id": "EV-f0e94f842a0f12f5",
+      "last_seen": "2026-12-22"
+    },
+    "ddf0a8d5e81f7534": {
+      "article_id": "ddf0a8d5e81f7534",
+      "url": "https://github.com/github/advisory-database/commit/03630803cffa699d969e1cb342ad04cfe89f8550",
+      "normalized_url": "https://github.com/github/advisory-database/commit/03630803cffa699d969e1cb342ad04cfe89f8550",
+      "title": "Publish GHSA-7574-87vg-px7c",
+      "normalized_title": "publish ghsa 7574 87vg px7c",
+      "domain": "Java",
+      "event_type": "security",
+      "product_key": "github/advisory-database",
+      "version_key": "",
+      "entities": [
+        "host:github.com",
+        "org:github",
+        "product:github/advisory-database",
+        "proper:advisory",
+        "proper:ghsa-7574-87vg-px7c",
+        "proper:github",
+        "proper:json",
+        "proper:maven",
+        "proper:publish",
+        "proper:url"
+      ],
+      "content_hash": "df0c71c2b84b5037",
+      "published_time": "2026-12-21T15:42:21+00:00",
+      "fact_fps": [
+        "2124ada4da17",
+        "7aefa401652c",
+        "c6cf91bc9a9b"
+      ],
+      "event_id": "EV-cea4b7212f04a1fa",
+      "last_seen": "2026-12-22"
     }
   },
-  "updated_at": "2026-12-21T00:32:22"
+  "updated_at": "2026-12-22T00:34:11"
 }
